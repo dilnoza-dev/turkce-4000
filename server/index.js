@@ -52,10 +52,13 @@ export default {
       return new Response(null, { status: 303, headers: { location: '/', 'set-cookie': setCookie(COOKIE, nt, 365) } });
     }
 
+    // Kutish sahifasi shu yerdan holatni soʻraydi (sahifa oʻzi yangilanadi)
+    if (p === '/holat') return json({ status: dev ? dev.status : 'none' });
+
     if (!dev || dev.status !== 'ok') {
       if (p.startsWith('/api/')) return json({ error: 'ruxsat yoʻq' }, 403);
       if (!dev) return html(askForm());
-      if (dev.status === 'pending') return html(`<h1>Soʻrovingiz yuborildi</h1><p>${esc(dev.name)}, ilova egasi tasdiqlashi bilan shu sahifani yangilang.</p>`);
+      if (dev.status === 'pending') return html(waitPage(dev.name));
       return html('<h1>Ruxsat berilmadi</h1><p>Ilova egasi bilan bogʻlaning.</p>', 403);
     }
 
@@ -104,18 +107,25 @@ async function admin(req, env, url) {
     const d = await getDev(env, t);
     if (d && ['ok', 'no'].includes(s)) await putDev(env, t, { ...d, status: s });
     if (d && s === 'del') await env.ACCESS.delete('dev:' + t);
-    return new Response(null, { status: 303, headers: { location: '/admin' } });
+    const msg = !d ? '' : { ok: `${d.name}: ruxsat berildi ✓`, no: `${d.name}: ruxsat yopildi`, del: `${d.name}: roʻyxatdan olindi` }[s] || '';
+    return new Response(null, { status: 303, headers: { location: '/admin' + (msg ? '?m=' + encodeURIComponent(msg) : '') } });
   }
   const list = await env.ACCESS.list({ prefix: 'dev:' });
   const rows = [];
   for (const k of list.keys) {
     const t = k.name.slice(4), d = await getDev(env, t); if (!d) continue;
     const used = +(await env.ACCESS.get(`cnt:${t}:${today()}`) || 0);
-    const btn = (s, l) => `<form method="post" action="/admin/holat"><input type="hidden" name="t" value="${t}"><button name="s" value="${s}">${l}</button></form>`;
-    rows.push(`<tr><td>${esc(d.name)}<br><small>${esc(d.note || '')}</small></td><td>${{ pending: 'kutmoqda', ok: 'ruxsat bor', no: 'rad etilgan' }[d.status]}</td><td>${used}</td><td class="b">${btn('ok', 'Ruxsat')}${btn('no', 'Rad / oʻchirish')}${btn('del', 'Roʻyxatdan olish')}</td></tr>`);
+    const btn = (s, l, c = '') => `<form method="post" action="/admin/holat"><input type="hidden" name="t" value="${t}"><button name="s" value="${s}" class="${c}">${l}</button></form>`;
+    const st = { pending: '<span class="st w">⏳ kutmoqda</span>', ok: '<span class="st y">✓ ruxsat bor</span>', no: '<span class="st n">✕ yopiq</span>' }[d.status] || esc(d.status);
+    const acts = d.status === 'ok' ? btn('no', 'Ruxsatni bekor qilish', 'g') + btn('del', 'Roʻyxatdan olish', 'g')
+      : d.status === 'no' ? btn('ok', 'Ruxsat berish') + btn('del', 'Roʻyxatdan olish', 'g')
+      : btn('ok', 'Ruxsat berish') + btn('no', 'Rad etish', 'g') + btn('del', 'Roʻyxatdan olish', 'g');
+    rows.push({ o: { pending: 0, ok: 1, no: 2 }[d.status] ?? 3, at: d.at || 0, h: `<tr><td>${esc(d.name)}<br><small>${esc(d.note || '')}</small></td><td>${st}</td><td>${used}</td><td class="b">${acts}</td></tr>` });
   }
+  rows.sort((a, b) => a.o - b.o || b.at - a.at);
   const usage = +(await env.ACCESS.get(`use:${today()}`) || 0);
-  return html(`<h1>Ruxsatlar</h1><p>Bugun jami AI tekshiruvlari: <b>${usage}</b></p><table><tr><th>Kim</th><th>Holat</th><th>Bugun</th><th></th></tr>${rows.join('') || '<tr><td colspan=4>Hali soʻrov yoʻq</td></tr>'}</table>`);
+  const m = url.searchParams.get('m');
+  return html(`<h1>Ruxsatlar</h1>${m ? `<p class="ok">${esc(m)}</p>` : ''}<p>Bugun jami AI tekshiruvlari: <b>${usage}</b></p><table><tr><th>Kim</th><th>Holat</th><th>Bugun</th><th></th></tr>${rows.map(r => r.h).join('') || '<tr><td colspan=4>Hali soʻrov yoʻq</td></tr>'}</table>`);
 }
 async function adminToken(env) { // paroldan hosil qilingan, parolni oʻzgartirsangiz eski kirishlar bekor boʻladi
   const h = await crypto.subtle.digest('SHA-256', enc.encode('adm:' + (env.ADMIN_PASSWORD || '')));
@@ -124,6 +134,20 @@ async function adminToken(env) { // paroldan hosil qilingan, parolni oʻzgartirs
 
 const askForm = (err = '') => `<h1>Türkçe 4000</h1><p>Ilovadan foydalanish uchun ruxsat soʻrang.</p>${err ? `<p class="e">${err}</p>` : ''}
 <form method="post" action="/ruxsat"><input name="name" placeholder="Ismingiz" maxlength="60" required><input name="note" placeholder="Kimdan eshitdingiz? (ixtiyoriy)" maxlength="200"><button>Ruxsat soʻrash</button></form>`;
+// Kutish sahifasi: ruxsat berilganini oʻzi bilib, ilovani ochadi.
+// Avval 15 soniyada, keyin sekinlashib (eng koʻpi 2 daqiqada) bir soʻraydi; 1 soatdan keyin toʻxtaydi.
+const waitPage = name => `<h1>Soʻrovingiz yuborildi ✓</h1><p>${esc(name)}, ilova egasi ruxsat berishi bilan ilova shu yerda <b>oʻzi ochiladi</b>. Sahifani yopmasangiz boʻldi.</p>
+<p id="w" class="mut">Ruxsat kutilmoqda…</p><button id="b" type="button">Hozir tekshirish</button>
+<script>(()=>{let d=15e3,t0=Date.now(),tm;const w=document.getElementById('w');
+async function chk(){clearTimeout(tm);try{const r=await fetch('/holat',{cache:'no-store'}),j=await r.json();
+if(j.status==='ok'){w.textContent='Ruxsat berildi! Ilova ochilmoqda…';location.replace('/');return}
+if(j.status==='no'){w.textContent='Ruxsat berilmadi. Ilova egasi bilan bogʻlaning.';return}
+if(j.status==='none'){location.replace('/');return}}catch(e){}
+w.textContent='Ruxsat hali berilmagan. Oxirgi tekshiruv: '+new Date().toLocaleTimeString('uz',{hour:'2-digit',minute:'2-digit'});
+if(Date.now()-t0<36e5){d=Math.min(d*1.5,12e4);tm=setTimeout(chk,d)}}
+document.getElementById('b').onclick=chk;
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)chk()});
+tm=setTimeout(chk,d)})()</script>`;
 const loginForm = (err = '') => `<h1>Boshqaruv</h1>${err ? `<p class="e">${err}</p>` : ''}<form method="post" action="/admin/kirish"><input type="password" name="pw" placeholder="Parol" required><button>Kirish</button></form>`;
 const page = b => `<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Türkçe 4000</title>
-<style>body{font:16px system-ui,sans-serif;background:#FBF6EF;color:#1C1F24;max-width:640px;margin:0 auto;padding:24px}h1{color:#6D1A2A}input,button{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid #EADCCD;margin:4px 0;width:100%;box-sizing:border-box}button{background:#7E1F30;color:#fff;border:0}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #EADCCD;text-align:left;vertical-align:top}td.b form{display:inline}td.b button{width:auto;padding:6px 10px;margin:2px}.e{color:#BE123C}</style></head><body>${b}</body></html>`;
+<style>body{font:16px system-ui,sans-serif;background:#FBF6EF;color:#1C1F24;max-width:640px;margin:0 auto;padding:24px}h1{color:#6D1A2A}input,button{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid #EADCCD;margin:4px 0;width:100%;box-sizing:border-box}button{background:#7E1F30;color:#fff;border:0}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #EADCCD;text-align:left;vertical-align:top}td.b form{display:inline}td.b button{width:auto;padding:6px 10px;margin:2px}.e{color:#BE123C}.ok{background:#E7F3EA;color:#1F6B3A;padding:10px 12px;border-radius:10px}.mut{color:#6B6F76}.st{white-space:nowrap;font-weight:600}.st.y{color:#1F6B3A}.st.w{color:#A16207}.st.n{color:#BE123C}button.g{background:#fff;color:#7E1F30;border:1px solid #EADCCD}</style></head><body>${b}</body></html>`;
