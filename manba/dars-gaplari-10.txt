@@ -1,0 +1,79 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+96|Doğa koruma hepimizin görevi.|Tabiatni muhofaza qilish hammamizning burchimiz.
+96|Büyük şehirlerde hava kirliliği çok.|Katta shaharlarda havo ifloslanishi kuchli.
+96|Plastik atıklar denizleri kirletiyor.|Plastik chiqindilar dengizlarni ifloslantiryapti.
+96|Elektrikten tasarruf etmeliyiz.|Elektrni tejashimiz kerak.
+96|Evimizin çatısında güneş enerjisi var.|Uyimiz tomida quyosh energiyasi bor.
+96|İklim değişikliği büyük bir sorun.|Iqlim oʻzgarishi katta muammo.
+96|Küresel ısınma buzulları eritiyor.|Global isish muzliklarni eritmoqda.
+96|Bu yıl kuraklık oldu.|Bu yil qurgʻoqchilik boʻldi.
+96|Orman yangınları çok tehlikeli.|Oʻrmon yongʻinlari juda xavfli.
+96|Bazı hayvanların nesli tükeniyor.|Baʼzi hayvonlar yoʻqolib ketyapti.
+96|Şehirde daha çok yeşil alan lazım.|Shaharda koʻproq yashil hudud kerak.
+96|Okulda fidan diktik.|Maktabda koʻchat ekdik.
+96|Her yıl bir ağaç dikiyoruz.|Har yili bitta daraxt ekamiz.
+96|Kirlilik sağlığımızı etkiliyor.|Ifloslanish sogʻligʻimizga taʼsir qilyapti.
+96|O çok çevreci bir insan.|U ekologiyaga juda eʼtiborli inson.
+97|Yılbaşında ailecek toplanırız.|Yangi yilda oila boʻlib yigʻilamiz.
+97|Nevruz baharın bayramıdır.|Navroʻz bahor bayramidir.
+97|Ramazan Bayramı'nda tatlı yeriz.|Ramazon hayitida shirinlik yeymiz.
+97|Bayramda akrabalarla bayramlaşırız.|Bayramda qarindoshlar bilan tabriklashamiz.
+97|Yılbaşında hediyeleşiyoruz.|Yangi yilda sovgʻa almashamiz.
+97|Pastanın üstüne mum koyduk.|Tortning ustiga sham qoʻydik.
+97|Akşam bir parti var.|Kechqurun bazm bor.
+97|Pazar günü pikniğe gidelim.|Yakshanba kuni piknikka boraylik.
+97|Bahçede mangal yaptık.|Bogʻda manqal qildik.
+97|Yarın izin günüm.|Ertaga dam olish kunim.
+97|Bayram resmi tatil.|Bayram rasmiy dam olish kuni.
+97|Yaz tatilinde Antalya'ya gittik.|Yozgi taʼtilda Antaliyaga bordik.
+97|Hafta içi çok çalışıyorum.|Ish kunlari koʻp ishlayman.
+97|Ailemle güzel vakit geçirdim.|Oilam bilan yaxshi vaqt oʻtkazdim.
+97|Bu akşam keyfim çok yerinde.|Bugun kechqurun kayfiyatim juda yaxshi.
+98|Aramızdaki ilişki çok iyi.|Oramizdagi munosabat juda yaxshi.
+98|Okulda yeni biriyle arkadaş oldum.|Maktabda yangi odam bilan doʻst boʻldim.
+98|Onun sevgilisi var mı?|Uning sevgilisi bormi?
+98|Mutlu bir evlilikleri var.|Ularning baxtli nikohi bor.
+98|Kardeşlerim yine kavga etti.|Ukalarim yana janjallashishdi.
+98|Kavgadan sonra barıştılar.|Janjaldan keyin yarashishdi.
+98|Lütfen beni affet.|Iltimos, meni kechir.
+98|Sözlerine çok gücendim.|Soʻzlaringdan juda ranjidim.
+98|Gönlünü kırma.|Uning koʻnglini ogʻritma.
+98|Köpekler sahibine sadıktır.|Itlar egasiga sodiq boʻladi.
+98|İhanet affedilmez.|Xiyonat kechirilmaydi.
+98|Komşular hep yardımlaşır.|Qoʻshnilar doim bir-biriga yordam beradi.
+98|Gerçek dostluk ömür boyu sürer.|Haqiqiy doʻstlik umr boʻyi davom etadi.
+98|Eski dostum beni aradı.|Eski doʻstim qoʻngʻiroq qildi.
+98|Düşmanını bile sevmelisin.|Hatto dushmaningni ham sevishing kerak.
+98|Anlayış her ilişkide önemli.|Har bir munosabatda bagʻrikenglik muhim.
+99|Asya dünyanın en büyük kıtası.|Osiyo dunyodagi eng katta qitʼa.
+99|Türkiye hem Asya'da hem Avrupa'da.|Turkiya ham Osiyoda, ham Yevropada.
+99|Özbekistan Orta Asya'da.|Oʻzbekiston Oʻrta Osiyoda.
+99|Kazakistan çok büyük bir ülke.|Qozogʻiston juda katta mamlakat.
+99|Kırgızistan'ın dağları çok güzel.|Qirgʻizistonning togʻlari juda chiroyli.
+99|Azerbaycan Türkçesi bize çok yakın.|Ozarbayjon tili bizga juda yaqin.
+99|Çin'in nüfusu çok fazla.|Xitoyning aholisi juda koʻp.
+99|Japonya'da teknoloji çok gelişmiş.|Yaponiyada texnologiya juda rivojlangan.
+99|Kore dizileri çok popüler.|Koreys seriallari juda mashhur.
+99|Hindistan'da çok dil konuşuluyor.|Hindistonda koʻp tillarda gaplashiladi.
+99|İngiltere'de çok yağmur yağar.|Angliyada koʻp yomgʻir yogʻadi.
+99|Fransa ve İtalya'yı gezmek istiyorum.|Fransiya va Italiyani aylanmoqchiman.
+99|Afrika'da çok sıcak.|Afrikada juda issiq.
+99|Türk dünyası çok geniş.|Turkiy dunyo juda keng.
+99|Türk dilleri birbirine benzer.|Turkiy tillar bir-biriga oʻxshash.
+99|Her bölgenin kendi lehçesi var.|Har bir hududning oʻz shevasi bor.
+100|Bir yandan çalışıyorum, öte yandan okuyorum.|Bir tomondan ishlayapman, boshqa tomondan oʻqiyapman.
+100|Bana kalırsa bu iyi bir fikir.|Menimcha, bu yaxshi fikr.
+100|Aslına bakarsan haklısın.|Aslini olganda, sen haqsan.
+100|Kısacası, gelmiyorum.|Qisqasi, kelmayman.
+100|Her halde trafik var.|Shekilli, tirbandlik bor.
+100|Ne olursa olsun pes etme.|Nima boʻlsa ham taslim boʻlma.
+100|En azından bir kez dene.|Hech boʻlmaganda bir marta urinib koʻr.
+100|Her ihtimale karşı şemsiye al.|Har ehtimolga qarshi soyabon ol.
+100|İlk önce ellerini yıka.|Eng avvalo qoʻllaringni yuv.
+100|Son olarak herkese teşekkür ederim.|Soʻnggida hammaga rahmat aytaman.
+100|Buna rağmen gülümsüyordu.|Shunga qaramay u jilmayardi.
+100|Sonuç olarak proje başarılı oldu.|Xulosa qilib aytganda, loyiha muvaffaqiyatli boʻldi.
+100|Genel olarak Türkçe kolay bir dil.|Umuman olganda, turk tili oson til.
+100|Bu nedenle erken çıktık.|Shu sababli erta chiqdik.
+100|Açıkçası bu filmi beğenmedim.|Ochigʻi, bu film menga yoqmadi.
+100|Kim bilir, belki bir gün İstanbul'da yaşarız.|Kim biladi, balki bir kun Istanbulda yasharmiz.

@@ -1,0 +1,630 @@
+# 121-dars: taʼlim 3
+eğitim sistemi|taʼlim tizimi|n
+müfredat|oʻquv dasturi|n
+okul öncesi|maktabgacha|a
+anaokulu|bogʻcha|n
+kreş|yasli|n
+ortaokul|oʻrta maktab|n
+yüksek lisans|magistratura|n
+doktora|doktorantura|n
+tez|dissertatsiya|n
+öğrenim ücreti|oʻqish toʻlovi|n
+not ortalaması|oʻrtacha baho|n
+devamsızlık|darsga kelmaslik|n
+sınava girmek|imtihon topshirmoq|v
+sınavı geçmek|imtihondan oʻtmoq|v
+sınıfta kalmak|sinfda qolmoq|v
+okul müdürü|maktab direktori|n
+rehber öğretmen|sinf rahbari|n
+özel ders|repetitorlik|n
+uzaktan eğitim|masofaviy taʼlim|n
+sertifika|sertifikat|n
+# 122-dars: sport 3
+olimpiyat|olimpiada|n
+turnuva|turnir|n
+lig|liga|n
+kupa|kubok|n
+final|final|n
+yarı final|yarim final|n
+hakem|hakam|n
+penaltı|penalti|n
+faul|qoida buzish|n
+sakatlanmak|jarohat olmoq|v
+sakatlık|jarohat|n
+rekor|rekord|n
+rekor kırmak|rekord yangilamoq|v
+sporcu|sportchi|n
+kaleci|darvozabon|n
+forvet|hujumchi|n
+taraftarlık|muxlislik|n
+deplasman|mehmonda oʻyin|n
+sezon|mavsum|n
+puan|ochko, ball|n
+# 123-dars: transport 2
+otomobil|avtomobil|n
+araç|transport vositasi; vosita|n
+kamyon|yuk mashinasi|n
+minibüs|marshrutka|n
+dolmuş|yoʻnalishli taksi|n
+vapur|paroxod|n
+feribot|parom|n
+tramvay|tramvay|n
+teleferik|osma yoʻl|n
+ehliyet|haydovchilik guvohnomasi|n
+trafik cezası|yoʻl harakati jarimasi|n
+hız sınırı|tezlik chegarasi|n
+benzin|benzin|n
+lastik|shina|n
+fren|tormoz|n
+direksiyon|rul|n
+park etmek|mashina qoʻymoq|v
+sollamak|quvib oʻtmoq|v
+çarpmak|urilmoq, toʻqnashmoq|v
+yolcu otobüsü|yoʻlovchi avtobusi|n
+# 124-dars: uy-roʻzgʻor 3
+ev aletleri|maishiy texnika|n
+mikrodalga|mikrotoʻlqinli pech|n
+aspiratör|havo soʻrgich|n
+su ısıtıcısı|elektr choynak|n
+blender|blender|n
+tost makinesi|toster|n
+saç kurutma makinesi|fen|n
+ampul|lampochka|n
+uzatma kablosu|uzaytirgich|n
+pil|batareya|n
+şarj aleti|zaryadlovchi|n
+kilit|qulf|n
+zil|qoʻngʻiroq (eshik)|n
+kapı zili|eshik qoʻngʻirogʻi|n
+raf|tokcha, javon|n
+çekmece|tortma|n
+gardırop|kiyim shkafi|n
+komodin|tumbochka|n
+kanepe|divan|n
+sehpa|kichik stol|n
+# 125-dars: feʼllar 12
+abartmak|boʻrttirmoq|v
+övmek|maqtamoq|v
+eleştirmek|tanqid qilmoq|v
+suçlamak|ayblamoq|v
+şaşırtmak|hayratga solmoq|v
+kızdırmak|jahlini chiqarmoq|v
+sevindirmek|xursand qilmoq|v
+üzmek|xafa qilmoq|v
+korkutmak|qoʻrqitmoq|v
+güldürmek|kuldirmoq|v
+ağlatmak|yigʻlatmoq|v
+utandırmak|uyaltirmoq|v
+rahatsız etmek|bezovta qilmoq|v
+sinirlendirmek|asabiylashtirmoq|v
+memnun etmek|mamnun qilmoq|v
+hayal kırıklığına uğratmak|hafsalasini pir qilmoq|v
+cesaretlendirmek|ruhlantirmoq|v
+teşvik etmek|ragʻbatlantirmoq|v
+ilham vermek|ilhom bermoq|v
+etkilenmek|taʼsirlanmoq|v
+# 126-dars: feʼllar 13
+araştırılmak|oʻrganilmoq|v
+incelemek|oʻrganib chiqmoq, tekshirmoq|v
+gözlemlemek|kuzatmoq|v
+ölçülmek|oʻlchanmoq|v
+kanıtlamak|isbotlamoq|v
+reddedilmek|rad etilmoq|v
+onaylanmak|tasdiqlanmoq|v
+değerlendirmek|baholamoq|v
+analiz etmek|tahlil qilmoq|v
+yorumlamak|sharhlamoq|v
+sınamak|sinamoq|v
+denetlenmek|nazorat qilinmoq|v
+planlanmak|rejalashtirilmoq|v
+uygulamak|qoʻllamoq, amalga oshirmoq|v
+uyarlamak|moslashtirmoq|v
+uyum sağlamak|moslashmoq|v
+gözden geçirmek|koʻrib chiqmoq|v
+dikkate almak|hisobga olmoq|v
+göz önünde bulundurmak|nazarda tutmoq|v
+sonuçlanmak|yakunlanmoq|v
+# 127-dars: sifatlar 8
+belirgin|aniq, yaqqol|a
+belirsiz|noaniq|a
+açık seçik|aniq-ravshan|a
+karışık|aralash; chalkash|a
+düzensiz|tartibsiz|a
+sistemli|tizimli|a
+etkili|samarali, taʼsirli|a
+etkisiz|samarasiz|a
+verimsiz|samarasiz|a
+yetersiz|yetarli emas|a
+uygunsuz|nomaqbul|a
+kabul edilebilir|maqbul|a
+mantıklı|mantiqiy|a
+mantıksız|mantiqsiz|a
+gerçekçi|realistik|a
+hayali|xayoliy|a
+somut|aniq, konkret|a
+soyut|mavhum|a
+göreceli|nisbiy|a
+kesin|aniq, qatʼiy|a
+# 128-dars: bogʻlovchilar 2
+dolayısıyla|binobarin|d
+bu sebeple|shu sabab|d
+bu bakımdan|bu jihatdan|d
+öyleyse|unday boʻlsa|c
+o halde|unday holda|c
+aksi halde|aks holda|d
+bununla birlikte|shu bilan birga|d
+buna karşın|bunga qaramay|d
+ne var ki|biroq|c
+gerçi|garchi|c
+her ne kadar|qanchalik … boʻlsa ham|c
+iken|ekan, -ganda|c
+diye|deb|c
+üstüne üstlük|ustiga-ustak|d
+ayrıyeten|alohida, qoʻshimcha|d
+bunun dışında|bundan tashqari|d
+nitekim|darhaqiqat|d
+esasen|asosan, aslida|d
+kaldı ki|qolaversa|c
+yeter ki|faqat … boʻlsa bas|c
+# 129-dars: atrof-muhit 2
+ekoloji|ekologiya|n
+ekosistem|ekotizim|n
+biyolojik çeşitlilik|biologik xilma-xillik|n
+yağış|yogʻingarchilik|n
+hava durumu|ob-havo holati|n
+buzul|muzlik|n
+deniz seviyesi|dengiz sathi|n
+çölleşme|choʻllanish|n
+erozyon|eroziya|n
+toprak kirliliği|tuproq ifloslanishi|n
+su kıtlığı|suv tanqisligi|n
+temiz su|toza suv|n
+yenilenebilir|qayta tiklanadigan|a
+fosil yakıt|qazilma yoqilgʻi|n
+karbon|uglerod|n
+emisyon|chiqindi gazlar|n
+doğal kaynak|tabiiy resurs|n
+sürdürülebilir|barqaror|a
+milli park|milliy bogʻ|n
+yaban hayatı|yovvoyi tabiat|n
+# 130-dars: biznes
+iş dünyası|biznes olami|n
+şirket kurmak|kompaniya ochmoq|v
+ortak|sherik; umumiy|n
+ortaklık|sheriklik|n
+yatırım yapmak|sarmoya kiritmoq|v
+kâr etmek|foyda koʻrmoq|v
+zarar etmek|zarar koʻrmoq|v
+müşteri memnuniyeti|mijoz mamnunligi|n
+tedarikçi|yetkazib beruvchi|n
+fatura kesmek|hisob-faktura yozmoq|v
+sözleşme imzalamak|shartnoma imzolamoq|v
+pazarlık etmek|savdolashmoq|v
+teklif vermek|taklif bermoq|v
+ihale|tender|n
+marka değeri|brend qiymati|n
+reklam vermek|reklama bermoq|v
+hedef kitle|maqsadli auditoriya|n
+büyüme|oʻsish|n
+gelir artışı|daromad oʻsishi|n
+yönetim|boshqaruv|n
+# 131-dars: musiqa va sanʼat 2
+beste|kuy, kompozitsiya|n
+besteci|bastakor|n
+şarkı sözü|qoʻshiq matni|n
+melodi|ohang|n
+ritim|ritm|n
+nota|nota|n
+koro|xor|n
+orkestra|orkestr|n
+piyano|pianino|n
+gitar|gitara|n
+keman|skripka|n
+davul|baraban|n
+saz|saz (cholgʻu)|n
+dans etmek|raqs tushmoq|v
+sahnelemek|sahnalashtirmoq|v
+oyun yazarı|dramaturg|n
+senaryo|ssenariy|n
+çekim|suratga olish|n
+ödül töreni|mukofotlash marosimi|n
+ödül|mukofot|n
+# 132-dars: vaqt va chastota
+her zaman|har doim|d
+çoğu zaman|koʻpincha|d
+arada sırada|ora-sira|d
+ara sıra|vaqti-vaqti bilan|d
+zaman zaman|gohida|d
+bir daha|boshqa (hech) qachon; yana bir bor|d
+ikide bir|tez-tez, har zamonda|d
+gün aşırı|kun ora|d
+haftada bir|haftada bir marta|d
+ayda bir|oyda bir marta|d
+yılda bir|yilda bir marta|d
+günlerce|kunlab|d
+haftalarca|haftalab|d
+aylarca|oylab|d
+yıllarca|yillab|d
+önceleri|ilgari, avvallari|d
+son zamanlarda|soʻnggi paytlarda|d
+bundan sonra|bundan keyin|d
+o günden beri|oʻsha kundan beri|d
+er geç|ertami-kechmi|d
+# 133-dars: matematika va sonlar
+toplama|qoʻshish|n
+çıkarma|ayirish|n
+çarpma|koʻpaytirish|n
+bölme|boʻlish|n
+eşittir|teng|x
+artı|plyus|x
+eksi|minus|x
+yüzde|foiz|n
+kesir|kasr|n
+ondalık|oʻnlik|a
+çift sayı|juft son|n
+tek sayı|toq son|n
+ortalama|oʻrtacha|n
+hesap makinesi|kalkulyator|n
+grafik|grafik|n
+tablo|jadval|n
+istatistik|statistika|n
+milyar|milliard|n
+dördüncü|toʻrtinchi|a
+beşinci|beshinchi|a
+# 134-dars: tana harakatlari
+el sıkışmak|qoʻl berib koʻrishmoq|v
+el sallamak|qoʻl silkitmoq|v
+başını sallamak|bosh irgʻamoq|v
+göz kırpmak|koʻz qisib qoʻymoq|v
+omuz silkmek|yelka qismoq|v
+kaşınmak|qichimoq|v
+esnemek|esnamoq|v
+hapşırmak|aksirmoq|v
+öksürmek|yoʻtalmoq|v
+terlemek|terlamoq|v
+üşümek|sovqotmoq|v
+bayılmak|hushidan ketmoq|v
+nefes almak|nafas olmoq|v
+yutmak|yutmoq|v
+çiğnemek|chaynamoq|v
+dokunmak|tegmoq|v
+okşamak|silamoq|v
+sürüklemek|sudramoq|v
+sallanmak|tebranmoq|v
+diz çökmek|tiz choʻkmoq|v
+# 135-dars: muloqot feʼllari
+haber almak|xabar olmoq|v
+iletişim kurmak|aloqa oʻrnatmoq|v
+iletişim|aloqa, kommunikatsiya|n
+mesaj atmak|xabar yozmoq|v
+geri dönmek|qayta qoʻngʻiroq qilmoq; qaytmoq|v
+telefonu açmak|telefonni koʻtarmoq|v
+telefonu kapatmak|telefonni qoʻymoq|v
+hat|liniya; chiziq|n
+sesli mesaj|ovozli xabar|n
+görüntülü arama|video qoʻngʻiroq|n
+tartışma|bahs, munozara|n
+münakaşa|janjal, tortishuv|n
+ikna|ishontirish|n
+müzakere|muzokara|n
+diyalog|muloqot, dialog|n
+monolog|monolog|n
+dile getirmek|tilga olmoq, aytmoq|v
+söz almak|soʻz olmoq|v
+sözünü kesmek|gapini boʻlmoq|v
+lafı dolandırmak|gapni aylantirmoq|v
+# 136-dars: ovqat 4
+mutfak eşyaları|oshxona anjomlari|n
+kepçe|choʻmich|n
+rende|qirgʻich|n
+süzgeç|suzgich|n
+oklava|oxlov|n
+kesme tahtası|taxta (oshxona)|n
+fırın tepsisi|pech laganchasi|n
+tencere kapağı|qozon qopqogʻi|n
+demlik|damlash choynagi|n
+ızgara yapmak|grilda pishirmoq|v
+buğulamak|bugʻda pishirmoq|v
+marine etmek|marinadlamoq|v
+çırpmak|koʻpirtirmoq|v
+rendelemek|qirgʻichdan oʻtkazmoq|v
+süzmek|suzmoq (suyuqlikni)|v
+yoğurmak|qormoq (xamir)|v
+mayalanmak|achimoq (xamir)|v
+pişmek|pishmoq|v
+tadına bakmak|tatib koʻrmoq|v
+taşmak|toshmoq|v
+# 137-dars: aql va fikrlash
+zeka|zakovat|n
+zeki|zukko|a
+mantık|mantiq|n
+fikir yürütmek|mulohaza yuritmoq|v
+sonuç çıkarmak|xulosa chiqarmoq|v
+varsaymak|faraz qilmoq|v
+varsayım|faraz|n
+kuram|nazariya|n
+teori|nazariya|n
+pratikte|amalda|d
+bakış açısı|nuqtai nazar|n
+görüş|fikr, qarash|n
+düşünür|mutafakkir|n
+farkındalık|xabardorlik|n
+anlayışlı|tushunadigan, fahmli|a
+yaratıcı|ijodkor|a
+yaratıcılık|ijodkorlik|n
+merak uyandırmak|qiziqish uygʻotmoq|v
+akla gelmek|xayolga kelmoq|v
+aklında tutmak|yodda tutmoq|v
+# 138-dars: jamiyat 3
+nüfus artışı|aholi oʻsishi|n
+kuşak|avlod|n
+yaşlı nüfus|keksa aholi|n
+eşitsizlik|tengsizlik|n
+yoksul|kambagʻal|a
+işsizlik|ishsizlik|n
+gönüllü|koʻngilli|n
+bağış|xayriya|n
+yardım kampanyası|xayriya aksiyasi|n
+sosyal yardım|ijtimoiy yordam|n
+hayır kurumu|xayriya tashkiloti|n
+toplumsal|ijtimoiy|a
+kültürel|madaniy|a
+gelenekçi|anʼanachi|a
+çağdaş|zamonaviy|a
+azınlık|ozchilik|n
+çoğunluk|koʻpchilik|n
+vatandaşlık|fuqarolik|n
+hak ve özgürlükler|huquq va erkinliklar|n
+sorumluluk|masʼuliyat|n
+# 139-dars: hayvonlar 2
+memeli|sutemizuvchi|n
+sürüngen|sudralib yuruvchi|n
+kertenkele|kaltakesak|n
+kelebek|kapalak|n
+sinek|pashsha|n
+sivrisinek|chivin|n
+karınca|chumoli|n
+örümcek|oʻrgimchak|n
+yengeç|qisqichbaqa|n
+köpekbalığı|akula|n
+yunus|delfin|n
+penguen|pingvin|n
+fil|fil|n
+zürafa|jirafa|n
+kaplan|yoʻlbars|n
+geyik|bugʻu|n
+sincap|olmaxon|n
+baykuş|boyqush|n
+papağan|toʻtiqush|n
+yuva|uya|n
+# 140-dars: tabiat 3
+doğal afet|tabiiy ofat|n
+volkan|vulqon|n
+çığ|qor koʻchkisi|n
+heyelan|surilma (tuproq)|n
+tsunami|sunami|n
+gelgit|suv koʻtarilishi-qaytishi|n
+şelale|sharshara|n
+mağara|gʻor|n
+kaya|qoya|n
+uçurum|jarlik|n
+zirve|choʻqqi|n
+yamaç|yonbagʻir|n
+ova|tekislik|n
+bataklık|botqoq|n
+kaynak suyu|buloq suvi|n
+dere|soy, irmoq|n
+körfez|qoʻltiq (dengiz)|n
+yarımada|yarimorol|n
+okyanus|okean|n
+akarsu|daryo, oqar suv|n
+# 141-dars: xarakter 2
+alçakgönüllü|kamtar|a
+kibirli|kibrli|a
+bencil|xudbin|a
+fedakar|fidoyi|a
+güvenilir|ishonchli|a
+sorumluluk sahibi|masʼuliyatli|a
+hırslı|shijoatli; ochkoʻz|a
+tutumlu|tejamkor|a
+savurgan|isrofgar|a
+hoşgörülü|bagʻrikeng|a
+merhametli|rahmdil|a
+acımasız|shafqatsiz|a
+kararlı|qatʼiyatli|a
+kararsız|ikkilanuvchi|a
+düşünceli|gʻamxoʻr; oʻychan|a
+düşüncesiz|oʻylamasdan ish qiladigan|a
+dikkat çekici|koʻzga tashlanadigan|a
+içten|samimiy|a
+sinsi|ayyor, makkor|a
+iyimser|optimist|a
+# 142-dars: idiomalar 1
+göz atmak|koʻz yugurtirib chiqmoq|v
+göz yummak|koʻz yummoq (eʼtibor bermaslik)|v
+kulak vermek|quloq solmoq|v
+kulak asmamak|quloq solmaslik|v
+el atmak|qoʻl urmoq|v
+elden ele geçmek|qoʻldan-qoʻlga oʻtmoq|v
+ağzı açık kalmak|ogʻzi ochilib qolmoq|v
+dil dökmek|shirin soʻz bilan koʻndirmoq|v
+burnu havada|burni koʻtarilgan|a
+gözden düşmek|eʼtibordan qolmoq|v
+içi rahat etmek|koʻngli tinchimoq|v
+canı sıkılmak|zerikmoq|v
+canı istemek|koʻngli tusamoq|v
+kafa yormak|bosh qotirmoq|v
+kafayı yemek|aqldan ozmoq|v
+aklı başında|aqli joyida|a
+ayağını denk almak|ehtiyot boʻlmoq|v
+eli açık|saxiy, qoʻli ochiq|a
+eli sıkı|xasis|a
+yüzü gülmek|yuzi kulmoq|v
+# 143-dars: idiomalar 2
+can sıkıcı|zerikarli, bezovta qiluvchi|a
+gönlü olmak|rozi boʻlmoq|v
+gönül vermek|koʻngil bermoq|v
+içini dökmek|dardini toʻkmoq|v
+yüz vermek|erkalatib yubormoq|v
+yüzüne vurmak|yuziga solmoq|v
+başı belaya girmek|boshi balo-qazoga qolmoq|v
+başına gelmek|boshiga tushmoq|v
+baş başa|yuzma-yuz|d
+göz göre göre|koʻz oʻngida|d
+el ele|qoʻlma-qoʻl|d
+dört gözle beklemek|intiq kutmoq|v
+eli kulağında|yaqinda boʻladi|a
+hayırdır|tinchlikmi|x
+pes etmek|taslim boʻlmoq|v
+iş işten geçmek|ish oʻtib ketmoq|v
+taş çatlasa|nari borsa|d
+ağzına geleni söylemek|ogʻziga kelganini gapirmoq|v
+kaş yapayım derken göz çıkarmak|yaxshilik qilaman deb battar qilmoq|v
+damlaya damlaya göl olur|tomchi-tomchi koʻl boʻlar|x
+# 144-dars: media 2
+haber ajansı|axborot agentligi|n
+basın|matbuot|n
+basın toplantısı|matbuot anjumani|n
+yayıncı|nashriyot; translyatsiya qiluvchi|n
+yayınevi|nashriyot|n
+köşe yazısı|kolumnist maqolasi|n
+köşe yazarı|sharhlovchi|n
+son dakika|tezkor xabar|n
+kamuoyu|jamoatchilik fikri|n
+anket|soʻrovnoma|n
+araştırmacı gazeteci|tergovchi jurnalist|n
+yalan haber|soxta xabar|n
+dezenformasyon|dezinformatsiya|n
+sansür|senzura|n
+ifade özgürlüğü|soʻz erkinligi|n
+izleyici|tomoshabin|n
+dinleyici|tinglovchi|n
+spiker|diktor|n
+canlı yayın|jonli efir|n
+haber bülteni|axborot dasturi|n
+# 145-dars: mavhum otlar 3
+olasılık|ehtimol|n
+ihtimal|ehtimol|n
+gereklilik|zarurat|n
+zorunluluk|majburiyat|n
+özellik|xususiyat|n
+nitelik|sifat (xususiyat)|n
+nicelik|miqdor|n
+benzerlik|oʻxshashlik|n
+farklılık|farqlilik|n
+bütünlük|yaxlitlik|n
+denge|muvozanat|n
+çelişki|ziddiyat|n
+uyum|uygʻunlik|n
+gerçeklik|voqelik|n
+varlık|borliq; mavjudlik|n
+yokluk|yoʻqlik|n
+eksiklik|kamchilik|n
+üstünlük|ustunlik|n
+avantaj|afzallik|n
+dezavantaj|kamchilik (salbiy tomon)|n
+# 146-dars: sogʻliq 3
+ruh sağlığı|ruhiy salomatlik|n
+psikolog|psixolog|n
+terapi|terapiya|n
+depresyon|depressiya|n
+kaygı|tashvish|n
+uykusuzluk|uyqusizlik|n
+bağımlılık|qaramlik|n
+alışkanlık edinmek|odat orttirmoq|v
+kronik|surunkali|a
+bulaşıcı|yuqumli|a
+belirti|alomat|n
+ilaç kullanmak|dori ichmoq|v
+yan etki|nojoʻya taʼsir|n
+iyileştirmek|davolamoq|v
+önlem almak|chora koʻrmoq|v
+hijyen|gigiyena|n
+el yıkamak|qoʻl yuvish|v
+maske|niqob|n
+karantina|karantin|n
+sağlık sigortası|tibbiy sugʻurta|n
+# 147-dars: ish va martaba 2
+iş ilanı|ish eʼloni|n
+iş başvurusu|ishga ariza|n
+iş tanımı|ish tavsifi|n
+nitelikli|malakali|a
+vasıfsız|malakasiz|a
+tam zamanlı|toʻliq stavkali|a
+yarı zamanlı|yarim stavkali|a
+uzaktan çalışmak|masofadan ishlash|v
+işveren|ish beruvchi|n
+işçi hakları|ishchi huquqlari|n
+sendika|kasaba uyushmasi|n
+grev|ish tashlash|n
+asgari ücret|eng kam ish haqi|n
+prim|mukofot puli|n
+kıdem|ish staji|n
+performans|samaradorlik, natija|n
+geri bildirim|qayta aloqa|n
+motivasyon|motivatsiya|n
+iş yükü|ish hajmi|n
+tükenmişlik|charchab adoyi tamom boʻlish|n
+# 148-dars: sayohat 4
+seyahat sigortası|sayohat sugʻurtasi|n
+konsolosluk|konsullik|n
+büyükelçilik|elchixona|n
+oturma izni|yashash ruxsatnomasi|n
+çalışma izni|ishlash ruxsatnomasi|n
+gümrük kontrolü|bojxona nazorati|n
+pasaport kontrolü|pasport nazorati|n
+uçuş numarası|reys raqami|n
+biniş kartı|bort taloni|n
+kapı numarası|chiqish raqami (aeroport)|n
+el bagajı|qoʻl yuki|n
+fazla bagaj|ortiqcha yuk|n
+döviz kuru|valyuta kursi|n
+para bozdurmak|pul maydalatmoq|v
+yol arkadaşı|yoʻl hamroh|n
+konaklamak|tunamoq, joylashmoq|v
+pansiyon|pansionat|n
+hostel|xostel|n
+yerel mutfak|mahalliy taomlar|n
+kültür şoku|madaniy shok|n
+# 149-dars: hissiyot 3
+heyecanlanmak|hayajonlanmoq|v
+şaşkınlık|hayrat|n
+şaşkın|hayron|a
+korkmuş|qoʻrqib ketgan|a
+sinirli olmak|asabiy boʻlmoq|v
+öfkelenmek|gʻazablanmoq|v
+hüzün|mungʻ|n
+hüzünlü|mahzun|a
+neşe|shodlik|n
+coşku|jush, ishtiyoq|n
+tutku|ehtiros|n
+nefret|nafrat|n
+acıma|achinish|n
+şefkat|mehr-shafqat|n
+minnet|minnatdorlik|n
+minnettar|minnatdor|a
+bıkkınlık|bezorlik, toʻyib ketish|n
+pişmanlık|pushaymonlik|n
+hayranlık|hayrat, maftunlik|n
+hayran|muxlis; maftun|a
+# 150-dars: akademik iboralar
+araştırmaya göre|tadqiqotga koʻra|d
+uzmanlara göre|mutaxassislarga koʻra|d
+bir başka deyişle|boshqacha qilib aytganda|d
+örnek olarak|misol tariqasida|d
+kısaca söylemek gerekirse|qisqacha aytganda|d
+belirtmek gerekir ki|taʼkidlash kerakki|d
+ikinci olarak|ikkinchidan|d
+sonuç itibariyle|natija eʼtibori bilan|d
+genel anlamda|umumiy maʼnoda|d
+bu açıdan|bu jihatdan|d
+bu bağlamda|shu munosabat bilan|d
+söz konusu|soʻz yuritilayotgan|a
+ele almak|koʻrib chiqmoq|v
+yer almak|oʻrin olmoq|v
+yer vermek|oʻrin bermoq|v
+önem taşımak|ahamiyatga ega boʻlmoq|v
+rol oynamak|rol oʻynamoq|v
+katkıda bulunmak|hissa qoʻshmoq|v
+etkisi olmak|taʼsiri boʻlmoq|v
+sonuç vermek|natija bermoq|v

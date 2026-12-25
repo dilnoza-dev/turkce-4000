@@ -1,0 +1,210 @@
+# 71-dars: zamonlar va hodisalar
+olay|voqea|n
+gelişme|rivojlanish|n
+kaza|avariya, baxtsiz hodisa|n
+yangın|yongʻin|n
+haber vermek|xabar bermoq|v
+meydana gelmek|sodir boʻlmoq|v
+olası|ehtimoliy|a
+gerçekleşmek|amalga oshmoq|v
+tören|marosim|n
+katılımcı|ishtirokchi|n
+etkinlik|tadbir|n
+festival|festival|n
+kutlama|bayram qilish, tantana|n
+yıl dönümü|yilligi|n
+tarihçi|tarixchi|n
+dönüm noktası|burilish nuqtasi|n
+şans eseri|tasodifan|d
+tesadüf|tasodif|n
+sürpriz|kutilmagan sovgʻa, syurpriz|n
+beklenmedik|kutilmagan|a
+# 72-dars: texnologiya 2
+cihaz|qurilma|n
+makine|mashina, apparat|n
+teknoloji|texnologiya|n
+dijital|raqamli|a
+klavye|klaviatura|n
+yazıcı|printer|n
+dosya|fayl; papka|n
+klasör|papka|n
+kaydetmek|saqlamoq; yozib olmoq|v
+silmek|oʻchirmoq|v
+yüklemek|yuklamoq|v
+güncellemek|yangilamoq|v
+çevrimiçi|onlayn|a
+bağlantı|ulanish; havola|n
+ağ|tarmoq|n
+site|sayt|n
+kullanıcı|foydalanuvchi|n
+giriş yapmak|kirmoq (tizimga)|v
+yapay zeka|sunʼiy intellekt|n
+robot|robot|n
+# 73-dars: feʼllar 6
+yaklaşmak|yaqinlashmoq|v
+anlaşılmak|tushunilmoq|v
+bilinmek|bilinmoq|v
+görüşmek|koʻrishmoq, uchrashmoq|v
+buluşmak|uchrashmoq|v
+karşılamak|kutib olmoq|v
+uğurlamak|kuzatib qoʻymoq|v
+ayrılmak|ajralmoq; ketmoq|v
+birleşmek|birlashmoq|v
+paylaşım|ulashish, post|n
+katlamak|buklamoq|v
+asmak|osmoq|v
+bağlamak|bogʻlamoq|v
+çözmek|yechmoq|v
+doldurmak|toʻldirmoq|v
+boşaltmak|boʻshatmoq|v
+itmek|itarmoq|v
+dökmek|toʻkmoq|v
+sarılmak|quchoqlamoq|v
+öpmek|oʻpmoq|v
+# 74-dars: feʼllar 7
+yaratmak|yaratmoq|v
+üretmek|ishlab chiqarmoq|v
+geliştirmek|rivojlantirmoq|v
+gelişmek|rivojlanmoq|v
+artırmak|oshirmoq|v
+azaltmak|kamaytirmoq|v
+önlemek|oldini olmoq|v
+engellemek|toʻsqinlik qilmoq|v
+desteklemek|qoʻllab-quvvatlamoq|v
+etkilemek|taʼsir qilmoq|v
+etki|taʼsir|n
+yönetmek|boshqarmoq|v
+düzenlemek|tartibga solmoq; tashkil qilmoq|v
+hazırlanmak|tayyorlanmoq|v
+başarmak|uddalamoq|v
+denetlemek|nazorat qilmoq|v
+kurtarmak|qutqarmoq|v
+saldırmak|hujum qilmoq|v
+savunmak|himoya qilmoq|v
+ödüllendirmek|mukofotlamoq|v
+# 75-dars: ravishlar va bogʻlovchilar
+hatta|hatto|d
+böylece|shunday qilib|d
+bu yüzden|shuning uchun|d
+o yüzden|shu sababli|d
+yine de|baribir|d
+oysa|holbuki|c
+halbuki|holbuki|c
+ise|esa|c
+hem de|hamda|c
+dahi|hatto|d
+üstelik|ustiga-ustak|d
+neyse|nima boʻlsa ham, xullas|x
+sonuçta|natijada|d
+aniden|toʻsatdan|d
+birden|birdan|d
+gittikçe|tobora|d
+giderek|borgan sari|d
+nihayet|nihoyat|d
+öncelikle|avvalo|d
+kısaca|qisqasi|d
+# 76-dars: sifatlar 4
+eşit|teng|a
+benzersiz|betakror|a
+sıradan|oddiy|a
+şaşırtıcı|hayratlanarli|a
+ilginç|qiziqarli|a
+sıkıcı|zerikarli|a
+eğlenceli|qiziqarli, kulgili|a
+garip|gʻalati|a
+tuhaf|gʻalati|a
+korkunç|dahshatli|a
+müthiş|zoʻr, ajoyib|a
+berbat|bemaza, juda yomon|a
+gerekli|zarur|a
+gereksiz|keraksiz|a
+yararlı|foydali|a
+kullanışlı|qulay (foydalanishga)|a
+pratik|amaliy, qulay|a
+karmaşık|murakkab|a
+basit|oddiy, sodda|a
+net|aniq|a
+# 77-dars: oʻlcham va masofa
+boyut|oʻlcham|n
+uzunluk|uzunlik|n
+genişlik|kenglik|n
+yükseklik|balandlik|n
+ağırlık|ogʻirlik|n
+mesafe|masofa|n
+hız|tezlik|n
+alan|maydon; soha|n
+yön|yoʻnalish|n
+kuzey|shimol|n
+güney|janub|n
+doğu|sharq|n
+batı|gʻarb|n
+merkezî|markaziy|a
+kenar|chekka, qirgʻoq|n
+sınırsız|cheksiz|a
+dev|ulkan|a
+minik|mitti|a
+kocaman|katta, ulkan|a
+devasa|juda ulkan|a
+# 78-dars: ovqat 3
+lokanta|oshxona (restoran)|n
+tatlıcı|qandolatchi|n
+porsiyon|porsiya|n
+çiğ|xom|a
+pişmiş|pishgan|a
+kızarmış|qovurilgan|a
+haşlanmış|qaynatilgan|a
+ızgara|grill, panjara|n
+fırınlamak|pechda pishirmoq|v
+tuzlu|shoʻr|a
+ekşi|nordon|a
+yağlı|yogʻli|a
+hafif yemek|yengil ovqat|n
+atıştırmalık|gazak|n
+vejetaryen|vegetarian|a
+mantı|manti|n
+lahmacun|lahmajun|n
+baklava|pahlava|n
+lokum|lokum (shirinlik)|n
+simit|simit (bubliklar)|n
+# 79-dars: kiyim va moda 2
+kumaş|mato|n
+yün|jun|n
+deri ceket|charm kurtka|n
+düğme|tugma|n
+fermuar|zamok (kiyimda)|n
+kemer|kamar|n
+kravat|galstuk|n
+takım elbise|kostyum|n
+pijama|pijama|n
+terlik|shippak|n
+bot|etik|n
+yüzük|uzuk|n
+kolye|marjon, kulon|n
+küpe|isirga|n
+eşarp|roʻmol, sharf|n
+dar gelmek|tor kelmoq|v
+bol|keng; moʻl|a
+beden ölçüsü|kiyim oʻlchami|n
+deneme kabini|kiyim almashtirish xonasi|n
+şık|zamonaviy, chiroyli kiyingan|a
+# 80-dars: sport 2
+antrenman|mashgʻulot|n
+antrenör|murabbiy|n
+oyuncu|oʻyinchi|n
+taraftar|muxlis|n
+stadyum|stadion|n
+saha|maydon|n
+gol|gol|n
+skor|hisob (oʻyinda)|n
+berabere|durang|a
+yenilmek|magʻlub boʻlmoq|v
+şampiyon|chempion|n
+madalya|medal|n
+koşu|yugurish|n
+güreş|kurash|n
+satranç|shaxmat|n
+voleybol|voleybol|n
+basketbol|basketbol|n
+tenis|tennis|n
+yürüyüş|piyoda yurish|n
+spor salonu|sport zali|n

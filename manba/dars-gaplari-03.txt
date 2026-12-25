@@ -1,0 +1,151 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+21|Bu ne kadar para?|Bu qancha pul?
+21|Fiyatı çok yüksek.|Narxi juda baland.
+21|Bu ayakkabı çok ucuz.|Bu poyabzal juda arzon.
+21|Saat çok pahalı.|Soat juda qimmat.
+21|Yakında bir dükkan var mı?|Yaqin atrofda doʻkon bormi?
+21|Marketten ekmek ve süt aldım.|Marketdan non va sut oldim.
+21|Kartla ödeyebilir miyim?|Karta bilan toʻlasam boʻladimi?
+21|Paran var mı?|Puling bormi?
+21|Satıcı bize indirim yaptı.|Sotuvchi bizga chegirma qildi.
+21|Kasa nerede?|Kassa qayerda?
+21|Fişi alabilir miyim?|Chekni olsam boʻladimi?
+21|Babam arabasını satıyor.|Otam mashinasini sotyapti.
+21|Bir kilo elma, üç tane ekmek lütfen.|Bir kilo olma, uchta non, iltimos.
+21|Cumartesi alışverişe gidiyoruz.|Shanba kuni xaridga boramiz.
+21|Yeni bir telefon satın aldım.|Yangi telefon sotib oldim.
+22|Ne iş yapıyorsunuz?|Qanday ishda ishlaysiz?
+22|Ben mühendisim.|Men muhandisman.
+22|Annem hastanede hemşire.|Onam kasalxonada hamshira.
+22|Doktor şimdi burada değil.|Shifokor hozir bu yerda emas.
+22|Polis geldi.|Politsiya keldi.
+22|Ağabeyim bir şirkette çalışıyor.|Akam bir kompaniyada ishlaydi.
+22|Garson, hesap lütfen!|Ofitsiant, hisob iltimos!
+22|Bu restoranın aşçısı çok iyi.|Bu restoranning oshpazi juda yaxshi.
+22|Maaşım az ama işimi seviyorum.|Maoshim oz, lekin ishimni yaxshi koʻraman.
+22|Babam avukat, amcam çiftçi.|Otam advokat, amakim fermer.
+22|Ofis saat dokuzda açılıyor.|Ofis soat toʻqqizda ochiladi.
+22|Patronum çok iyi bir insan.|Xoʻjayinim juda yaxshi inson.
+22|O ünlü bir yazar.|U mashhur yozuvchi.
+22|Diş hekimine gitmem lazım.|Tish shifokoriga borishim kerak.
+22|Mesleğin ne?|Kasbing nima?
+23|Bugün üç dersim var.|Bugun uchta darsim bor.
+23|Sınıfımızda yirmi beş öğrenci var.|Sinfimizda yigirma besh oʻquvchi bor.
+23|Kitabını aç.|Kitobingni och.
+23|Defterime yazıyorum.|Daftarimga yozyapman.
+23|Kalemin var mı?|Ruchkang bormi?
+23|Öğretmen tahtaya yazıyor.|Oʻqituvchi doskaga yozyapti.
+23|Bir sorum var.|Bitta savolim bor.
+23|Cevap doğru.|Javob toʻgʻri.
+23|Yarın sınavım var.|Ertaga imtihonim bor.
+23|Ödevini yaptın mı?|Uy vazifangni qildingmi?
+23|Sınavdan iyi not aldım.|Imtihondan yaxshi baho oldim.
+23|Bu kelimeyi bilmiyorum.|Bu soʻzni bilmayman.
+23|Türkçede kaç harf var?|Turk tilida nechta harf bor?
+23|Onuncu sayfayı açın.|Oʻninchi sahifani oching.
+23|Türk dilbilgisi çok zor değil.|Turk grammatikasi unchalik qiyin emas.
+24|Bu yol çok uzun.|Bu yoʻl juda uzun.
+24|Saçım kısa.|Sochim kalta.
+24|Bina çok yüksek.|Bino juda baland.
+24|Bu çanta çok ağır, o çanta hafif.|Bu sumka juda ogʻir, u sumka yengil.
+24|Sokak dar ama temiz.|Koʻcha tor, lekin toza.
+24|Bu kitap kalın, o defter ince.|Bu kitob qalin, u daftar yupqa.
+24|Araba çok hızlı gidiyor.|Mashina juda tez ketyapti.
+24|Lütfen yavaş konuşun.|Iltimos, sekin gapiring.
+24|Bu soru çok kolay.|Bu savol juda oson.
+24|Türkçe zor mu?|Turk tili qiyinmi?
+24|Ellerin kirli, yıka.|Qoʻllaring kir, yuv.
+24|Bardak dolu mu, boş mu?|Stakan toʻlami yoki boʻshmi?
+24|Cevabın yanlış.|Javobing notoʻgʻri.
+24|Bu oda geniş ve aydınlık.|Bu xona keng va yorugʻ.
+25|Bugün çok mutluyum.|Bugun juda baxtliman.
+25|Neden üzgünsün?|Nega xafasan?
+25|Çok yorgunum, uyumak istiyorum.|Juda charchadim, uxlamoqchiman.
+25|Kardeşim hasta.|Ukam kasal.
+25|Açım, yemek var mı?|Ochman, ovqat bormi?
+25|Teşekkürler, tokum.|Rahmat, toʻqman.
+25|O çok zengin bir adam.|U juda boy odam.
+25|Kızın çok akıllı.|Qizing juda aqlli.
+25|Ben tembel değilim, çalışkanım.|Men dangasa emasman, tirishqoqman.
+25|Öğretmenimiz çok nazik.|Oʻqituvchimiz juda xushmuomala.
+25|Bu çok önemli bir konu.|Bu juda muhim masala.
+25|İkimiz aynı okuldayız.|Ikkimiz bir maktabdamiz.
+25|Bu çok farklı bir yemek.|Bu juda boshqacha ovqat.
+25|Gece yalnız yürümek tehlikeli.|Kechasi yolgʻiz yurish xavfli.
+25|Mutlaka bize gel.|Albatta bizga kel.
+26|Hangi hayvanı seviyorsun?|Qaysi hayvonni yaxshi koʻrasan?
+26|Bizim bir köpeğimiz var.|Bizning bitta itimiz bor.
+26|Kedi süt içiyor.|Mushuk sut ichyapti.
+26|Dedemin atı ve ineği var.|Bobomning oti va sigiri bor.
+26|Köyde koyun ve keçi çok.|Qishloqda qoʻy va echki koʻp.
+26|Ağaçta bir kuş var.|Daraxtda bitta qush bor.
+26|Çocuklar tavşanı çok seviyor.|Bolalar quyonni juda yaxshi koʻradi.
+26|Aslan çok güçlü bir hayvan.|Sher juda kuchli hayvon.
+26|Ormanda ayı ve kurt yaşıyor.|Oʻrmonda ayiq va boʻri yashaydi.
+26|Mutfakta bir fare var!|Oshxonada sichqon bor!
+26|Yılandan korkuyorum.|Ilondan qoʻrqaman.
+26|Çölde develer yaşar.|Choʻlda tuyalar yashaydi.
+26|Arı bal yapar.|Ari asal qiladi.
+26|Horoz sabah erken ötüyor.|Xoʻroz ertalab erta qichqiradi.
+26|Tilki çok akıllı bir hayvan.|Tulki juda aqlli hayvon.
+27|Doğayı çok seviyorum.|Tabiatni juda yaxshi koʻraman.
+27|Yazın dağa gidiyoruz.|Yozda togʻga boramiz.
+27|Deniz çok güzel ve mavi.|Dengiz juda chiroyli va moviy.
+27|Göl evimizin yanında.|Koʻl uyimizning yonida.
+27|Nehirde balık var mı?|Daryoda baliq bormi?
+27|Ormanda çok ağaç var.|Oʻrmonda daraxt koʻp.
+27|Bahçede güzel çiçekler var.|Bogʻda chiroyli gullar bor.
+27|Çocuklar çimenlerde oynuyor.|Bolalar maysada oʻynayapti.
+27|Gece gökyüzünde yıldızlar var.|Kechasi osmonda yulduzlar bor.
+27|Dünya çok büyük.|Dunyo juda katta.
+27|Ateş çok sıcak, dikkat et!|Olov juda issiq, ehtiyot boʻl!
+27|Sahilde kum sıcak.|Sohilda qum issiq.
+27|Sonbaharda yapraklar sarı oluyor.|Kuzda barglar sargʻayadi.
+27|Bu adada kimse yaşamıyor.|Bu orolda hech kim yashamaydi.
+27|Odaya biraz ışık gelsin.|Xonaga biroz yorugʻlik kirsin.
+28|Sevgi her şeyden önemli.|Sevgi hammasidan muhim.
+28|Karanlıktan korkuyor musun?|Qorongʻidan qoʻrqasanmi?
+28|Bebek gülüyor.|Chaqaloq kulyapti.
+28|Film bitince ağladım.|Film tugaganda yigʻladim.
+28|Annemi çok özledim.|Onamni juda sogʻindim.
+28|Bu filmi çok beğendim.|Bu film menga juda yoqdi.
+28|Babam bana kızdı.|Otam menga jahli chiqdi.
+28|Bu habere çok sevindim.|Bu xabardan juda sevindim.
+28|Üzülme, her şey iyi olacak.|Xafa boʻlma, hammasi yaxshi boʻladi.
+28|Umudumu kaybetmiyorum.|Umidimni yoʻqotmayman.
+28|Sınavdan önce çok heyecanlıyım.|Imtihondan oldin juda hayajondaman.
+28|Bu koltuk çok rahat.|Bu kreslo juda qulay.
+28|Kendimi iyi hissetmiyorum.|Oʻzimni yaxshi his qilmayapman.
+28|Merak etme, ben iyiyim.|Xavotir olma, men yaxshiman.
+28|Onun aşkı çok büyük.|Uning ishqi juda katta.
+29|Sabah altıda uyanıyorum.|Ertalab soat oltida uygʻonaman.
+29|Önce yüzümü yıkıyorum.|Avval yuzimni yuvaman.
+29|Sonra dişlerimi fırçalıyorum.|Keyin tishlarimni tozalayman.
+29|Giyiniyorum ve kahvaltı yapıyorum.|Kiyinaman va nonushta qilaman.
+29|Annem kahvaltı hazırlıyor.|Onam nonushta tayyorlayapti.
+29|Akşam eve dönüyorum.|Kechqurun uyga qaytaman.
+29|Biraz dinlenmek istiyorum.|Biroz dam olmoqchiman.
+29|Anahtarımı kaybettim.|Kalitimni yoʻqotdim.
+29|Telefonumu bulamıyorum.|Telefonimni topa olmayapman.
+29|Çantanı masaya koy.|Sumkangni stolga qoʻy.
+29|Bana bir bardak su getir.|Menga bir stakan suv olib kel.
+29|Seni yarın ararım.|Ertaga senga qoʻngʻiroq qilaman.
+29|Adını unuttum, özür dilerim.|Ismingni unutibman, kechir.
+29|Bu yeri hatırlıyor musun?|Bu joy esingdami?
+29|Odamı her gün temizliyorum.|Xonamni har kuni tozalayman.
+29|Yeni okula alıştın mı?|Yangi maktabga oʻrganib qoldingmi?
+30|Telefonum nerede?|Telefonim qayerda?
+30|Bilgisayarım çok yavaş.|Kompyuterim juda sekin.
+30|Evde internet yok.|Uyda internet yoʻq.
+30|Sana bir mesaj gönderdim.|Senga xabar yubordim.
+30|E-posta adresin ne?|Elektron pochta manziling qanday?
+30|Akşam haberleri izliyoruz.|Kechqurun yangiliklarni koʻramiz.
+30|Televizyonda ne var?|Televizorda nima bor?
+30|Bu fotoğrafı çok beğendim.|Bu surat menga juda yoqdi.
+30|Şifreni kimseye söyleme.|Parolingni hech kimga aytma.
+30|Bu uygulamayı indir.|Bu ilovani yuklab ol.
+30|Videoyu arkadaşlarımla paylaştım.|Videoni doʻstlarim bilan ulashdim.
+30|Telefonumun şarjı bitti.|Telefonimning zaryadi tugadi.
+30|Mesajına hemen cevap verdim.|Xabaringga darhol javob berdim.
+30|Ekran çok küçük.|Ekran juda kichik.
+30|Sosyal medyada çok vakit geçiriyor.|Ijtimoiy tarmoqlarda koʻp vaqt oʻtkazadi.

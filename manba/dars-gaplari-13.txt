@@ -1,0 +1,157 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+121|Eğitim sistemi değişiyor.|Taʼlim tizimi oʻzgaryapti.
+121|Yeni müfredat çok yoğun.|Yangi oʻquv dasturi juda zich.
+121|Oğlum anaokuluna gidiyor.|Oʻgʻlim bogʻchaga boradi.
+121|Bebeğimiz kreşte.|Chaqalogʻimiz yaslida.
+121|Ortaokulda Türkçe öğrendim.|Oʻrta maktabda turk tilini oʻrgandim.
+121|Yüksek lisans yapmak istiyorum.|Magistraturada oʻqimoqchiman.
+121|Doktora tezimi yazıyorum.|Doktorlik dissertatsiyamni yozyapman.
+121|Öğrenim ücreti çok yüksek.|Oʻqish toʻlovi juda baland.
+121|Not ortalamam dört üzerinden üç buçuk.|Oʻrtacha bahom toʻrtdan uch yarim.
+121|Yarın üniversite sınavına giriyorum.|Ertaga universitet imtihonini topshiraman.
+121|Sınavı geçtim!|Imtihondan oʻtdim!
+121|Okul müdürü velilerle konuştu.|Maktab direktori ota-onalar bilan gaplashdi.
+121|Matematikten özel ders alıyorum.|Matematikadan repetitorga qatnayman.
+121|Uzaktan eğitim yaygınlaştı.|Masofaviy taʼlim keng tarqaldi.
+121|Türkçe sertifikası aldım.|Turk tili sertifikatini oldim.
+121|Devamsızlık yüzünden sınıfta kaldı.|Darsga kelmagani uchun sinfda qoldi.
+122|Olimpiyatlarda altın madalya kazandık.|Olimpiadada oltin medal yutdik.
+122|Turnuvaya on takım katıldı.|Turnirda oʻnta jamoa qatnashdi.
+122|Takımımız kupayı kazandı.|Jamoamiz kubokni yutdi.
+122|Yarı finalde kaybettik.|Yarim finalda yutqazdik.
+122|Hakem penaltı verdi.|Hakam penalti belgiladi.
+122|Oyuncu sakatlandı.|Oʻyinchi jarohat oldi.
+122|Yeni bir dünya rekoru kırdı.|Yangi jahon rekordini oʻrnatdi.
+122|Kaleci topu tuttu.|Darvozabon toʻpni ushladi.
+122|Forvet harika bir gol attı.|Hujumchi ajoyib gol urdi.
+122|Bu sezon çok başarılıyız.|Bu mavsumda juda muvaffaqiyatlimiz.
+122|Takımın kaç puanı var?|Jamoaning necha ochkosi bor?
+122|Deplasmanda kazanmak zor.|Mehmonda yutish qiyin.
+122|Bu lig çok güçlü.|Bu liga juda kuchli.
+122|O profesyonel bir sporcu.|U professional sportchi.
+123|Otomobil fiyatları arttı.|Avtomobil narxlari oshdi.
+123|Araçlar yavaş ilerliyor.|Transport vositalari sekin harakatlanyapti.
+123|Kamyon yolu kapattı.|Yuk mashinasi yoʻlni toʻsib qoʻydi.
+123|Minibüsle işe gidiyorum.|Marshrutkada ishga boraman.
+123|Dolmuş nereden kalkıyor?|Yoʻnalishli taksi qayerdan joʻnaydi?
+123|Vapurla karşıya geçtik.|Paroxodda narigi qirgʻoqqa oʻtdik.
+123|Ehliyetim yok.|Haydovchilik guvohnomam yoʻq.
+123|Trafik cezası ödedim.|Yoʻl harakati jarimasini toʻladim.
+123|Hız sınırı saatte elli kilometre.|Tezlik chegarasi soatiga ellik kilometr.
+123|Benzin bitti.|Benzin tugadi.
+123|Lastik patladı.|Shina yorildi.
+123|Frene bas!|Tormozni bos!
+123|Arabayı nereye park ettin?|Mashinani qayerga qoʻyding?
+123|Kamyonu sollamak tehlikeli.|Yuk mashinasini quvib oʻtish xavfli.
+123|Araba ağaca çarptı.|Mashina daraxtga urildi.
+123|Tramvayla merkeze gittik.|Tramvayda markazga bordik.
+124|Ev aletleri pahalı.|Maishiy texnika qimmat.
+124|Yemeği mikrodalgada ısıt.|Ovqatni mikrotoʻlqinli pechda isit.
+124|Su ısıtıcısını çalıştır.|Elektr choynakni yoq.
+124|Saç kurutma makinesi bozuk.|Fen buzilgan.
+124|Ampul yandı, değiştirmek lazım.|Lampochka kuyib qoldi, almashtirish kerak.
+124|Kumandanın pilleri bitti.|Pultning batareyalari tugadi.
+124|Şarj aletimi unuttum.|Zaryadlovchimni unutib qoʻydim.
+124|Kapının kilidi bozuk.|Eshikning qulfi buzilgan.
+124|Kapı zili çaldı.|Eshik qoʻngʻirogʻi chalindi.
+124|Kitapları rafa koy.|Kitoblarni javonga qoʻy.
+124|Belgeler çekmecede.|Hujjatlar tortmada.
+124|Gardırop çok büyük.|Kiyim shkafi juda katta.
+124|Kanepede uyuya kaldım.|Divanda uxlab qolibman.
+124|Çayı sehpaya koydu.|Choyni kichik stolga qoʻydi.
+124|Tost makinesinde ekmek kızarttım.|Tosterda non qizartirdim.
+124|Mutfakta aspiratör çalışıyor.|Oshxonada havo soʻrgich ishlayapti.
+125|Abartma, o kadar kötü değil.|Boʻrttirma, unchalik yomon emas.
+125|Öğretmen beni övdü.|Oʻqituvchi meni maqtadi.
+125|Herkes hükümeti eleştiriyor.|Hamma hukumatni tanqid qilyapti.
+125|Beni suçlama!|Meni ayblama!
+125|Bu haber beni çok şaşırttı.|Bu xabar meni juda hayratga soldi.
+125|Kardeşimi kızdırdım.|Ukamning jahlini chiqardim.
+125|Hediye onu çok sevindirdi.|Sovgʻa uni juda xursand qildi.
+125|Seni üzmek istemedim.|Seni xafa qilmoqchi emasdim.
+125|Köpek çocuğu korkuttu.|It bolani qoʻrqitdi.
+125|Bu film bizi çok güldürdü.|Bu film bizni juda kuldirdi.
+125|Rahatsız ettiğim için özür dilerim.|Bezovta qilganim uchun uzr.
+125|Öğretmenim beni hep cesaretlendirdi.|Ustozim meni doim ruhlantirdi.
+125|Bu kitap bana ilham verdi.|Bu kitob menga ilhom berdi.
+125|Filmden çok etkilendim.|Filmdan juda taʼsirlandim.
+125|Beni hayal kırıklığına uğratma.|Hafsalamni pir qilma.
+125|Çocukları okumaya teşvik etmeliyiz.|Bolalarni oʻqishga ragʻbatlantirishimiz kerak.
+126|Bu konu yıllardır araştırılıyor.|Bu mavzu yillardan beri oʻrganilmoqda.
+126|Raporu dikkatlice inceledim.|Hisobotni diqqat bilan koʻrib chiqdim.
+126|Kuşları gözlemlemeyi seviyorum.|Qushlarni kuzatishni yoqtiraman.
+126|Bunu kanıtlayabilir misin?|Buni isbotlay olasanmi?
+126|Teklifimiz reddedildi.|Taklifimiz rad etildi.
+126|Proje onaylandı.|Loyiha tasdiqlandi.
+126|Öğretmen ödevlerimizi değerlendirdi.|Oʻqituvchi vazifalarimizni baholadi.
+126|Verileri analiz ettik.|Maʼlumotlarni tahlil qildik.
+126|Bu şiiri nasıl yorumluyorsun?|Bu sheʼrni qanday sharhlaysan?
+126|Yeni kuralı uygulamaya başladık.|Yangi qoidani qoʻllashni boshladik.
+126|Yeni şehre uyum sağlamak zaman alır.|Yangi shaharga moslashish vaqt oladi.
+126|Belgeleri bir kez daha gözden geçir.|Hujjatlarni yana bir bor koʻrib chiq.
+126|Fikrimi dikkate aldılar.|Fikrimni hisobga olishdi.
+126|Hava durumunu göz önünde bulundurmalıyız.|Ob-havoni nazarda tutishimiz kerak.
+126|Görüşmeler olumlu sonuçlandı.|Muzokaralar ijobiy yakunlandi.
+126|Kitabı filme uyarladılar.|Kitobni filmga moslashtirishdi.
+127|Aralarında belirgin bir fark var.|Ularning orasida yaqqol farq bor.
+127|Gelecek belirsiz.|Kelajak noaniq.
+127|Kafam çok karışık.|Boshim juda chalkash.
+127|Odası çok düzensiz.|Uning xonasi juda tartibsiz.
+127|Sistemli çalışmak başarı getirir.|Tizimli ishlash muvaffaqiyat keltiradi.
+127|Bu ilaç çok etkili.|Bu dori juda samarali.
+127|Bilgimiz yetersiz.|Bilimimiz yetarli emas.
+127|Bu davranış uygunsuz.|Bu xatti-harakat nomaqbul.
+127|Bu fiyat kabul edilebilir.|Bu narx maqbul.
+127|Söylediğin çok mantıklı.|Aytganing juda mantiqiy.
+127|Gerçekçi bir plan yapalım.|Realistik reja tuzaylik.
+127|Somut bir örnek verir misin?|Aniq misol keltira olasanmi?
+127|Bu çok soyut bir kavram.|Bu juda mavhum tushuncha.
+127|Kesin bir cevap istiyorum.|Aniq javob istayman.
+127|Mutluluk göreceli bir kavram.|Baxt nisbiy tushuncha.
+127|Karışık meyve suyu aldım.|Aralash meva sharbati oldim.
+128|Hastaydım, dolayısıyla gelemedim.|Kasal edim, binobarin kela olmadim.
+128|Bu sebeple toplantı ertelendi.|Shu sababli yigʻilish keyinga qoldirildi.
+128|Öyleyse yarın görüşelim.|Unday boʻlsa, ertaga koʻrishaylik.
+128|O halde hemen başlayalım.|Unday holda darhol boshlaylik.
+128|Acele et, aksi halde geç kalırız.|Shoshil, aks holda kechikamiz.
+128|Bununla birlikte bazı sorunlar var.|Shu bilan birga baʼzi muammolar bor.
+128|Çok çalıştı, buna karşın kazanamadı.|Koʻp harakat qildi, bunga qaramay yuta olmadi.
+128|Güzel bir ev, ne var ki çok pahalı.|Chiroyli uy, biroq juda qimmat.
+128|Gerçi yorgunum ama geleceğim.|Garchi charchagan boʻlsam ham, kelaman.
+128|Öğrenci iken çok kitap okurdum.|Talaba ekanman, koʻp kitob oʻqirdim.
+128|Gelecek diye bekledim.|Keladi deb kutdim.
+128|Yemek soğuk, üstüne üstlük tuzsuz.|Ovqat sovuq, ustiga-ustak tuzsiz.
+128|Bunun dışında bir sorun yok.|Bundan tashqari muammo yoʻq.
+128|Kaldı ki ben de haklıyım.|Qolaversa, men ham haqman.
+128|Gel, yeter ki geç kalma.|Kel, faqat kechikmasang bas.
+128|Her ne kadar zor olsa da başaracağız.|Qanchalik qiyin boʻlsa ham, uddalaymiz.
+129|Ekoloji derslerini seviyorum.|Ekologiya darslarini yoqtiraman.
+129|Ekosistem çok hassastır.|Ekotizim juda nozik.
+129|Bu yıl yağış az oldu.|Bu yil yogʻingarchilik kam boʻldi.
+129|Buzullar eriyor.|Muzliklar eriyapti.
+129|Deniz seviyesi yükseliyor.|Dengiz sathi koʻtarilyapti.
+129|Aral Gölü'nde çölleşme başladı.|Orol dengizida choʻllanish boshlandi.
+129|Su kıtlığı büyük bir sorun.|Suv tanqisligi katta muammo.
+129|Herkesin temiz suya hakkı var.|Hammaning toza suvga huquqi bor.
+129|Yenilenebilir enerji geleceğimizdir.|Qayta tiklanadigan energiya kelajagimiz.
+129|Fosil yakıtlar havayı kirletiyor.|Qazilma yoqilgʻilar havoni ifloslantiryapti.
+129|Karbon emisyonunu azaltmalıyız.|Uglerod chiqindilarini kamaytirishimiz kerak.
+129|Doğal kaynaklar sınırlıdır.|Tabiiy resurslar cheklangan.
+129|Milli parkta yaban hayatını gözlemledik.|Milliy bogʻda yovvoyi tabiatni kuzatdik.
+129|Sürdürülebilir bir gelecek istiyoruz.|Barqaror kelajak istaymiz.
+129|Yarınki hava durumu nasıl?|Ertangi ob-havo qanday?
+130|İş dünyasında rekabet çok sert.|Biznes olamida raqobat juda keskin.
+130|Arkadaşımla bir şirket kurduk.|Doʻstim bilan kompaniya ochdik.
+130|O benim iş ortağım.|U mening biznes sherigim.
+130|Teknolojiye yatırım yaptık.|Texnologiyaga sarmoya kiritdik.
+130|Şirket bu yıl kâr etti.|Kompaniya bu yil foyda koʻrdi.
+130|Müşteri memnuniyeti her şeyden önemli.|Mijoz mamnunligi hammasidan muhim.
+130|Yeni bir tedarikçi bulduk.|Yangi yetkazib beruvchi topdik.
+130|Yarın sözleşme imzalayacağız.|Ertaga shartnoma imzolaymiz.
+130|Firma ihaleyi kazandı.|Firma tenderda gʻolib boʻldi.
+130|Hedef kitlemiz gençler.|Maqsadli auditoriyamiz — yoshlar.
+130|Şirket hızlı bir büyüme yaşıyor.|Kompaniya tez oʻsishni boshdan kechiryapti.
+130|Yönetim yeni bir karar aldı.|Boshqaruv yangi qaror qabul qildi.
+130|Bize daha iyi bir teklif verdiler.|Bizga yaxshiroq taklif berishdi.
+130|Televizyona reklam verdik.|Televizorga reklama berdik.
+130|Marka değeri arttı.|Brend qiymati oshdi.

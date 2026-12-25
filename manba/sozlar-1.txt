@@ -1,0 +1,211 @@
+# Har qator: turkcha|oʻzbekcha|turkum (n ot, v feʼl, a sifat, d ravish, p olmosh, r koʻmakchi, c bogʻlovchi, x undov/boshqa)
+# 1-dars: salomlashish, olmoshlar
+ben|men|p
+sen|sen|p
+o|u|p
+biz|biz|p
+siz|siz|p
+onlar|ular|p
+merhaba|salom|x
+evet|ha|x
+hayır|yoʻq|x
+teşekkürler|rahmat|x
+lütfen|iltimos|d
+ad|ism|n
+ne|nima|p
+kim|kim|p
+bu|bu|p
+şu|anavi, shu|p
+iyi|yaxshi|a
+nasıl|qanday|d
+öğrenci|talaba, oʻquvchi|n
+öğretmen|oʻqituvchi|n
+# 2-dars: asosiy soʻzlar
+var|bor|a
+yok|yoʻq|a
+ve|va|c
+ama|lekin|c
+çok|juda; koʻp|d
+az|oz|a
+değil|emas|x
+mi|-mi (savol yuklamasi)|x
+da|ham; -da|c
+ile|bilan|r
+için|uchun|r
+gibi|kabi, -dek|r
+kötü|yomon|a
+güzel|chiroyli; yaxshi|a
+büyük|katta|a
+küçük|kichik|a
+yeni|yangi|a
+eski|eski|a
+tamam|boʻpti, xoʻp|x
+günaydın|xayrli tong|x
+# 3-dars: raqamlar 0–12
+sıfır|nol|n
+bir|bir|n
+iki|ikki|n
+üç|uch|n
+dört|toʻrt|n
+beş|besh|n
+altı|olti|n
+yedi|yetti|n
+sekiz|sakkiz|n
+dokuz|toʻqqiz|n
+on|oʻn|n
+yirmi|yigirma|n
+otuz|oʻttiz|n
+kırk|qirq|n
+elli|ellik|n
+yüz|yuz (100); yuz (bet)|n
+bin|ming|n
+kaç|nechta|d
+sayı|son, raqam|n
+numara|raqam|n
+# 4-dars: savol soʻzlari va yoʻnalish
+nerede|qayerda|d
+nereye|qayerga|d
+nereden|qayerdan|d
+ne zaman|qachon|d
+neden|nega|d
+niçin|nima uchun|d
+hangi|qaysi|p
+burada|bu yerda|d
+orada|u yerda|d
+şurada|anavi yerda|d
+şimdi|hozir|d
+sonra|keyin|d
+önce|oldin|d
+bugün|bugun|d
+yarın|ertaga|d
+dün|kecha|d
+hep|doim|d
+bazen|baʼzan|d
+asla|hech qachon|d
+belki|balki|d
+# 5-dars: oila
+aile|oila|n
+anne|ona|n
+baba|ota|n
+kardeş|aka-uka, opa-singil|n
+abla|opa|n
+ağabey|aka|n
+oğul|oʻgʻil|n
+kız|qiz|n
+çocuk|bola|n
+bebek|chaqaloq|n
+dede|bobo|n
+nine|buvi|n
+eş|turmush oʻrtoq|n
+koca|er (turmush oʻrtoq)|n
+karı|xotin|n
+amca|amaki|n
+teyze|xola|n
+akraba|qarindosh|n
+arkadaş|doʻst, oʻrtoq|n
+komşu|qoʻshni|n
+# 6-dars: odamlar
+insan|inson|n
+adam|odam; erkak|n
+kadın|ayol|n
+erkek|erkak|n
+kişi|kishi|n
+herkes|hamma|p
+genç|yosh|a
+yaşlı|keksa|a
+bay|janob|n
+bayan|xonim|n
+isim|ism|n
+soyadı|familiya|n
+yaş|yosh (umr)|n
+doğum günü|tugʻilgan kun|n
+evli|uylangan, turmush qurgan|a
+bekar|boʻydoq|a
+arkadaşlık|doʻstlik|n
+tanışmak|tanishmoq|v
+memnun|mamnun|a
+hoş geldiniz|xush kelibsiz|x
+# 7-dars: tana
+vücut|tana|n
+baş|bosh|n
+göz|koʻz|n
+kulak|quloq|n
+burun|burun|n
+ağız|ogʻiz|n
+diş|tish|n
+saç|soch|n
+alın|peshona|n
+el|qoʻl (kaft)|n
+kol|qoʻl (bilak)|n
+parmak|barmoq|n
+ayak|oyoq|n
+bacak|son, oyoq|n
+kalp|yurak|n
+sırt|orqa|n
+karın|qorin|n
+boyun|boʻyin|n
+dil|til|n
+kan|qon|n
+# 8-dars: uy
+ev|uy|n
+oda|xona|n
+kapı|eshik|n
+pencere|deraza|n
+mutfak|oshxona|n
+banyo|hammom, vanna|n
+tuvalet|hojatxona|n
+yatak|karavot|n
+masa|stol|n
+sandalye|stul|n
+koltuk|kreslo|n
+dolap|shkaf|n
+duvar|devor|n
+kat|qavat|n
+bahçe|bogʻ, hovli|n
+anahtar|kalit|n
+lamba|chiroq|n
+halı|gilam|n
+ayna|koʻzgu|n
+apartman|koʻp qavatli uy|n
+# 9-dars: ovqat
+yemek|ovqat; yemoq|n
+ekmek|non|n
+su|suv|n
+çay|choy|n
+kahve|qahva|n
+süt|sut|n
+et|goʻsht|n
+tavuk|tovuq|n
+balık|baliq|n
+pirinç|guruch|n
+pilav|palov|n
+çorba|shoʻrva|n
+yumurta|tuxum|n
+peynir|pishloq|n
+şeker|shakar|n
+tuz|tuz|n
+yağ|yogʻ|n
+meyve|meva|n
+sebze|sabzavot|n
+kahvaltı|nonushta|n
+# 10-dars: meva-sabzavot va ichimlik
+elma|olma|n
+armut|nok|n
+üzüm|uzum|n
+portakal|apelsin|n
+muz|banan|n
+karpuz|tarvuz|n
+kavun|qovun|n
+domates|pomidor|n
+patates|kartoshka|n
+soğan|piyoz|n
+havuç|sabzi|n
+salatalık|bodring|n
+salata|salat|n
+meyve suyu|sharbat|n
+öğle yemeği|tushlik|n
+akşam yemeği|kechki ovqat|n
+tatlı|shirin; shirinlik|a
+acı|achchiq|a
+sıcak|issiq|a
+soğuk|sovuq|a

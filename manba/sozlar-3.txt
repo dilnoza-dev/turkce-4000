@@ -1,0 +1,336 @@
+# 21-dars: xarid
+para|pul|n
+fiyat|narx|n
+ucuz|arzon|a
+pahalı|qimmat|a
+dükkan|doʻkon|n
+market|market, doʻkon|n
+çarşı|bozor (rasta)|n
+satmak|sotmoq|v
+satın almak|sotib olmoq|v
+ödemek|toʻlamoq|v
+lira|lira|n
+kuruş|qurush (tiyin)|n
+indirim|chegirma|n
+kasa|kassa|n
+fiş|chek|n
+müşteri|xaridor, mijoz|n
+satıcı|sotuvchi|n
+alışveriş|xarid|n
+kilo|kilogramm|n
+tane|dona|n
+# 22-dars: ish va kasblar
+iş|ish|n
+meslek|kasb|n
+doktor|shifokor|n
+diş hekimi|tish shifokori|n
+hemşire|hamshira|n
+mühendis|muhandis|n
+avukat|advokat|n
+polis|politsiya, militsioner|n
+aşçı|oshpaz|n
+garson|ofitsiant|n
+işçi|ishchi|n
+patron|xoʻjayin|n
+memur|xizmatchi|n
+çiftçi|dehqon, fermer|n
+sanatçı|sanʼatkor|n
+yazar|yozuvchi|n
+ofis|ofis|n
+şirket|kompaniya, firma|n
+maaş|maosh|n
+iş yeri|ish joyi|n
+# 23-dars: maktab va taʼlim
+ders|dars|n
+sınıf|sinf|n
+kitap|kitob|n
+defter|daftar|n
+kalem|ruchka, qalam|n
+kurşun kalem|qalam|n
+silgi|oʻchirgʻich|n
+tahta|doska, taxta|n
+soru|savol|n
+cevap|javob|n
+sınav|imtihon|n
+ödev|uy vazifasi|n
+not|baho; eslatma|n
+dilbilgisi|grammatika|n
+kelime|soʻz|n
+cümle|gap, jumla|n
+harf|harf|n
+sayfa|sahifa|n
+eğitim|taʼlim|n
+bilgi|bilim, maʼlumot|n
+# 24-dars: sifatlar 1
+uzun|uzun|a
+kısa|qisqa|a
+yüksek|baland|a
+alçak|past|a
+geniş|keng|a
+dar|tor|a
+ağır|ogʻir|a
+hafif|yengil|a
+kalın|qalin|a
+ince|ingichka, yupqa|a
+hızlı|tez|a
+yavaş|sekin|a
+kolay|oson|a
+zor|qiyin|a
+temiz|toza|a
+kirli|kir, iflos|a
+dolu|toʻla|a
+boş|boʻsh|a
+doğru|toʻgʻri|a
+yanlış|notoʻgʻri, xato|a
+# 25-dars: sifatlar 2
+mutlu|baxtli|a
+üzgün|xafa, gʻamgin|a
+yorgun|charchagan|a
+hasta|kasal|a
+aç|och|a
+tok|toʻq|a
+zengin|boy|a
+fakir|kambagʻal|a
+akıllı|aqlli|a
+tembel|dangasa|a
+çalışkan|tirishqoq|a
+nazik|xushmuomala, nozik|a
+sakin|tinch, xotirjam|a
+mutlaka|albatta|d
+önemli|muhim|a
+farklı|boshqacha, farqli|a
+aynı|bir xil|a
+gerçek|haqiqiy; haqiqat|a
+özel|maxsus, xususiy|a
+tehlikeli|xavfli|a
+# 26-dars: hayvonlar
+hayvan|hayvon|n
+köpek|it|n
+kedi|mushuk|n
+at|ot|n
+inek|sigir|n
+koyun|qoʻy|n
+keçi|echki|n
+kuş|qush|n
+tavşan|quyon|n
+aslan|sher|n
+ayı|ayiq|n
+kurt|boʻri|n
+fare|sichqon|n
+yılan|ilon|n
+eşek|eshak|n
+deve|tuya|n
+böcek|hasharot|n
+arı|ari|n
+tilki|tulki|n
+horoz|xoʻroz|n
+# 27-dars: tabiat
+doğa|tabiat|n
+dağ|togʻ|n
+deniz|dengiz|n
+göl|koʻl|n
+nehir|daryo|n
+orman|oʻrmon|n
+ağaç|daraxt|n
+çiçek|gul|n
+çimen|maysa|n
+taş|tosh|n
+toprak|tuproq|n
+kum|qum|n
+ateş|olov|n
+ışık|yorugʻlik, nur|n
+yıldız|yulduz|n
+dünya|dunyo|n
+ada|orol|n
+çöl|choʻl|n
+sahil|qirgʻoq, sohil|n
+yaprak|barg|n
+# 28-dars: his-tuygʻu va holat
+sevgi|sevgi|n
+aşk|ishq|n
+mutluluk|baxt|n
+korku|qoʻrquv|n
+öfke|gʻazab|n
+umut|umid|n
+merak|qiziqish|n
+korkmak|qoʻrqmoq|v
+gülmek|kulmoq|v
+ağlamak|yigʻlamoq|v
+üzülmek|xafa boʻlmoq|v
+sevinmek|sevinmoq|v
+kızmak|jahli chiqmoq|v
+özlemek|sogʻinmoq|v
+hissetmek|his qilmoq|v
+beğenmek|yoqtirmoq|v
+nefret etmek|nafratlanmoq|v
+endişe|xavotir|n
+heyecan|hayajon|n
+rahat|qulay, tinch|a
+# 29-dars: kundalik ishlar
+uyanmak|uygʻonmoq|v
+yıkamak|yuvmoq|v
+yıkanmak|yuvinmoq|v
+temizlemek|tozalamoq|v
+hazırlamak|tayyorlamoq|v
+giyinmek|kiyinmoq|v
+dinlenmek|dam olmoq|v
+alışmak|oʻrganib qolmoq|v
+taramak|taramoq|v
+fırçalamak|choʻtkalamoq|v
+ütülemek|dazmollamoq|v
+dönmek|qaytmoq; aylanmoq|v
+getirmek|olib kelmoq|v
+götürmek|olib ketmoq|v
+koymak|qoʻymoq|v
+bulmak|topmoq|v
+kaybetmek|yoʻqotmoq|v
+aramak|qidirmoq; qoʻngʻiroq qilmoq|v
+unutmak|unutmoq|v
+hatırlamak|eslamoq|v
+# 30-dars: aloqa va texnologiya
+telefon|telefon|n
+bilgisayar|kompyuter|n
+internet|internet|n
+mesaj|xabar, SMS|n
+e-posta|elektron pochta|n
+haber|yangilik, xabar|n
+televizyon|televizor|n
+radyo|radio|n
+fotoğraf|surat|n
+video|video|n
+şifre|parol|n
+uygulama|ilova|n
+ekran|ekran|n
+göndermek|yubormoq|v
+indirmek|yuklab olmoq; tushirmoq|v
+paylaşmak|ulashmoq|v
+yazılım|dasturiy taʼminot|n
+sosyal medya|ijtimoiy tarmoqlar|n
+şarj|zaryad|n
+cevaplamak|javob bermoq|v
+# 31-dars: eng koʻp ishlatiladigan soʻzlar 1
+şey|narsa|n
+yer|joy; yer|n
+kendi|oʻz|p
+başka|boshqa|a
+diğer|boshqa, qolgan|a
+daha|yana; -roq|d
+en|eng|d
+sadece|faqat|d
+artık|endi|d
+hiç|hech|d
+bile|hatto|d
+kadar|qadar, -gacha|r
+göre|-ga koʻra|r
+gerek|kerak|a
+lazım|kerak, lozim|a
+biraz|biroz|d
+hemen|darhol|d
+yine|yana|d
+tekrar|takror, yana|d
+zaten|baribir, allaqachon|d
+# 32-dars: eng koʻp ishlatiladigan soʻzlar 2
+çünkü|chunki|c
+eğer|agar|c
+veya|yoki|c
+ya da|yoki|c
+fakat|lekin, ammo|c
+ancak|biroq; faqat|c
+ki|-ki (bogʻlovchi)|c
+böyle|bunday|d
+öyle|unday, shunday|d
+şöyle|mana bunday|d
+bütün|butun, hamma|a
+tüm|barcha|a
+bazı|baʼzi|a
+birkaç|bir nechta|a
+çoğu|koʻpchilik, koʻpi|p
+fazla|ortiqcha; koʻp|a
+tam|toʻliq; xuddi|a
+aslında|aslida|d
+henüz|hali (inkor bilan)|d
+gerçekten|haqiqatan|d
+# 33-dars: sogʻliq
+sağlık|sogʻliq|n
+hastalık|kasallik|n
+ilaç|dori|n
+ağrı|ogʻriq|n
+hap|tabletka|n
+grip|gripp|n
+öksürük|yoʻtal|n
+nezle|tumov|n
+yara|yara|n
+muayene|tekshiruv (shifokorda)|n
+randevu|qabul vaqti, uchrashuv|n
+ambulans|tez yordam|n
+ağrımak|ogʻrimoq|v
+iyileşmek|tuzalmoq|v
+geçmiş olsun|tezroq tuzaling|x
+sağlıklı|sogʻlom|a
+dinlenme|dam olish|n
+uyku|uyqu|n
+spor|sport|n
+vitamin|vitamin|n
+# 34-dars: restoran va kafe
+kafe|kafe|n
+menü|menyu|n
+hesap|hisob|n
+sipariş|buyurtma|n
+tabak|likopcha|n
+bardak|stakan|n
+fincan|piyola, finjon|n
+çatal|vilka|n
+kaşık|qoshiq|n
+bıçak|pichoq|n
+peçete|salfetka|n
+lezzetli|mazali|a
+afiyet olsun|yoqimli ishtaha|x
+içecek|ichimlik|n
+börek|boʻrek (somsa turi)|n
+dondurma|muzqaymoq|n
+pasta|tort|n
+kebap|kabob|n
+ayran|ayron|n
+bahşiş|choychaqa|n
+# 35-dars: sport va dam olish
+futbol|futbol|n
+top|toʻp|n
+takım|jamoa|n
+oyun|oʻyin|n
+maç|oʻyin, match|n
+kazanmak|yutmoq; topmoq (pul)|v
+yüzmek|suzmoq|v
+dans|raqs|n
+müzik|musiqa|n
+şarkı|qoʻshiq|n
+film|film|n
+sinema|kino|n
+tiyatro|teatr|n
+konser|konsert|n
+hobi|xobbi|n
+resim|rasm|n
+boş zaman|boʻsh vaqt|n
+eğlence|koʻngilochar, dam olish|n
+eğlenmek|maza qilmoq|v
+yarışma|musobaqa|n
+# 36-dars: sayohat va mehmonxona
+pasaport|pasport|n
+vize|viza|n
+bavul|chamadon|n
+rezervasyon|band qilish|n
+tur|tur, sayohat|n
+resepsiyon|qabulxona|n
+harita|xarita|n
+turist|sayyoh|n
+rehber|gid, yoʻlboshchi|n
+deniz kenarı|dengiz boʻyi|n
+plaj|plyaj|n
+manzara|manzara|n
+hediye|sovgʻa|n
+hatıra|xotira; esdalik|n
+fotoğraf çekmek|surat olmoq|v
+otogar|avtovokzal|n
+konaklama|yashash, joylashish|n
+yabancı|chet ellik, begona|a
+gümrük|bojxona|n
+döviz|valyuta|n

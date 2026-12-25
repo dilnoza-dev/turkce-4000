@@ -1,0 +1,420 @@
+# 51-dars: muhim soʻzlar 1
+kabul etmek|qabul qilmoq|v
+sahip|ega, egasi|n
+kimse|hech kim|p
+takip etmek|kuzatmoq, ergashmoq|v
+dikkat|diqqat|n
+bence|menimcha|d
+pek|unchalik; juda|d
+yoksa|aks holda; yoki|c
+niye|nega|d
+oldukça|ancha, juda|d
+ait|tegishli|a
+bağlı|bogʻliq|a
+destek|yordam, koʻmak|n
+ses|ovoz|n
+fark|farq|n
+uygun|mos, munosib|a
+ayrı|alohida|a
+sürekli|doimiy; doim|a
+hareket|harakat|n
+sıra|navbat; qator|n
+# 52-dars: muhim soʻzlar 2
+harika|ajoyib|a
+mükemmel|mukammal|a
+ciddi|jiddiy|a
+temel|asosiy; asos|a
+acaba|qiziq, …mikan|d
+sanırım|menimcha, shekilli|d
+zorunda|majbur|a
+değer|qadr, qiymat|n
+mümkün|mumkin|a
+ziyaret etmek|ziyorat qilmoq, borib koʻrmoq|v
+güç|kuch|n
+güçlü|kuchli|a
+savaş|urush|n
+barış|tinchlik|n
+hizmet|xizmat|n
+ünlü|mashhur|a
+başarılı|muvaffaqiyatli|a
+belli|maʼlum, aniq|a
+sanki|goʻyo|c
+herhangi|har qanday|p
+# 53-dars: muhim soʻzlar 3
+yaklaşık|taxminan|d
+tamamen|butunlay|d
+grup|guruh|n
+genel|umumiy|a
+ana|asosiy; ona|a
+ikinci|ikkinchi|a
+üçüncü|uchinchi|a
+çeşitli|turli|a
+normal|oddiy, normal|a
+resmi|rasmiy|a
+günlük|kundalik|a
+yıllık|yillik|a
+canlı|jonli|a
+doğal|tabiiy|a
+uluslararası|xalqaro|a
+milli|milliy|a
+yerel|mahalliy|a
+toplum|jamiyat|n
+sosyal|ijtimoiy|a
+siyasi|siyosiy|a
+# 54-dars: aqliy feʼllar
+anlam|maʼno|n
+anlamına gelmek|anglatmoq|v
+fark etmek|payqamoq|v
+farketmez|farqi yoʻq|x
+öğrenim|oʻqish, taʼlim|n
+hayal|xayol, orzu|n
+hayal etmek|tasavvur qilmoq|v
+rüya|tush (uyqudagi)|n
+düş|orzu, tush|n
+planlamak|rejalashtirmoq|v
+tahmin etmek|taxmin qilmoq|v
+emin|ishonchli, amin|a
+şüphe|shubha|n
+kuşku|shubha|n
+inanç|eʼtiqod, ishonch|n
+fikir vermek|fikr bildirmoq|v
+katılmak|qatnashmoq; qoʻshilmoq|v
+karşılaştırmak|solishtirmoq|v
+açıklamak|tushuntirmoq; eʼlon qilmoq|v
+anımsamak|eslamoq|v
+# 55-dars: xarakter
+karakter|xarakter, fe'l-atvor|n
+kişilik|shaxsiyat|n
+cesur|jasur|a
+korkak|qoʻrqoq|a
+dürüst|halol|a
+yalancı|yolgʻonchi|n
+cömert|saxiy|a
+cimri|xasis|a
+kibar|odobli|a
+kaba|qoʻpol|a
+sabırlı|sabrli|a
+sabır|sabr|n
+neşeli|xushchaqchaq|a
+ciddiyet|jiddiylik|n
+utangaç|uyatchan|a
+kıskanç|rashkchi, hasadgoʻy|a
+inatçı|qaysar|a
+sevimli|yoqimli, sevimli|a
+komik|kulgili|a
+sakar|beparvo, qoʻli qaltiroq|a
+# 56-dars: tashqi koʻrinish
+boy|boʻy|n
+uzun boylu|baland boʻyli|a
+kısa boylu|past boʻyli|a
+şişman|semiz|a
+zayıf|ozgʻin; zaif|a
+yakışıklı|kelishgan (erkak)|a
+çirkin|xunuk|a
+sakal|soqol|n
+bıyık|moʻylov|n
+kel|kal|a
+kıvırcık|jingalak|a
+düz saçlı|toʻgʻri sochli|a
+sarışın|sariq sochli|a
+esmer|qoramagʻiz|a
+gözlük|koʻzoynak|n
+görünmek|koʻrinmoq|v
+görünüş|koʻrinish|n
+benzer|oʻxshash|a
+tanınmak|tanilmoq|v
+fotoğraf makinesi|fotoapparat|n
+# 57-dars: uy va uy-joy
+ev sahibi|uy egasi|n
+kiracı|ijarachi|n
+oturma odası|mehmonxona (uyda)|n
+yatak odası|yotoqxona|n
+salon|zal, mehmonxona|n
+balkon|balkon|n
+merdiven|zina|n
+asansör|lift|n
+çatı|tom|n
+zemin|pol; zamin|n
+tavan|shift|n
+bodrum|yertoʻla|n
+ısıtma|isitish|n
+klima|konditsioner|n
+musluk|jumrak|n
+elektrik|elektr|n
+doğalgaz|tabiiy gaz|n
+tamir etmek|taʼmirlamoq|v
+taşınma|koʻchish|n
+mobilya|mebel|n
+# 58-dars: oshxona va pishirish
+tarif|retsept|n
+malzeme|masalliq, material|n
+haşlamak|qaynatmoq (suvda)|v
+kızartmak|qovurmoq|v
+kaynatmak|qaynatmoq|v
+karıştırmak|aralashtirmoq|v
+doğramak|toʻgʻramoq|v
+soymak|archmoq, poʻstini olmoq|v
+eklemek|qoʻshmoq|v
+tatmak|tatib koʻrmoq|v
+un|un|n
+hamur|xamir|n
+baharat|ziravor|n
+biber|qalampir|n
+sarımsak|sarimsoq|n
+limon|limon|n
+bal|asal|n
+reçel|murabbo|n
+zeytin|zaytun|n
+mercimek|yasmiq|n
+# 59-dars: shahar hayoti
+kalabalık|gavjum; olomon|a
+gürültü|shovqin|n
+sessiz|jimjit|a
+nüfus|aholi|n
+mimari|meʼmorchilik|n
+tarihi|tarixiy|a
+modern|zamonaviy|a
+gökdelen|osmonoʻpar bino|n
+çevre|atrof-muhit|n
+temizlik|tozalik|n
+ulaşım|transport, qatnov|n
+toplu taşıma|jamoat transporti|n
+belediye başkanı|shahar hokimi|n
+mahalleli|mahalla aholisi|n
+bölge|hudud, mintaqa|n
+ilçe|tuman|n
+il|viloyat|n
+komşuluk|qoʻshnichilik|n
+yaşam|hayot, turmush|n
+banliyö|shahar chekkasi|n
+# 60-dars: sayohat 2
+gezi|sayr, ekskursiya|n
+tatil köyü|kurort|n
+kamp|lager, kemping|n
+çadır|chodir|n
+sırt çantası|ryukzak|n
+rota|yoʻnalish, marshrut|n
+varış|yetib kelish|n
+kalkış|joʻnash, uchish|n
+gecikme|kechikish|n
+iptal|bekor qilish|n
+aktarma|oʻtirib oʻtish (reys)|n
+pencere kenarı|deraza yoni|n
+koridor|yoʻlak|n
+emniyet kemeri|xavfsizlik kamari|n
+pilot|uchuvchi|n
+hostes|styuardessa|n
+bagaj|bagaj|n
+kayıp|yoʻqolgan; yoʻqotish|a
+kaybolmak|adashmoq, yoʻqolmoq|v
+macera|sarguzasht|n
+# 61-dars: sogʻliq 2
+hastalanmak|kasal boʻlmoq|v
+tedavi|davolash|n
+ameliyat|operatsiya|n
+reçete|retsept (dori)|n
+iğne|igna; ukol|n
+kırık|siniq|a
+yanık|kuyish, kuygan joy|n
+kanamak|qonamoq|v
+bulantı|koʻngil aynishi|n
+kusmak|qusmoq|v
+baş dönmesi|bosh aylanishi|n
+alerji|allergiya|n
+tansiyon|qon bosimi|n
+şeker hastası|qandli diabet bemori|n
+sigara|sigaret|n
+zararlı|zararli|a
+faydalı|foydali|a
+diyet|parhez|n
+kilo vermek|ozmoq|v
+kilo almak|semirmoq|v
+# 62-dars: tana 2
+omuz|yelka|n
+dirsek|tirsak|n
+bilek|bilak|n
+diz|tizza|n
+topuk|tovon|n
+göğüs|koʻkrak|n
+bel|bel|n
+mide|oshqozon|n
+akciğer|oʻpka|n
+böbrek|buyrak|n
+beyin|miya|n
+kemik|suyak|n
+kas|muskul|n
+deri|teri|n
+tırnak|tirnoq|n
+kaş|qosh|n
+dudak|lab|n
+çene|iyak|n
+yanak|yonoq|n
+nefes|nafas|n
+# 63-dars: maktab 2
+lise|litsey (oʻrta maktab)|n
+ilkokul|boshlangʻich maktab|n
+fakülte|fakultet|n
+bölüm|boʻlim; fakultet yoʻnalishi|n
+öğrenci yurdu|talabalar yotoqxonasi|n
+burs|stipendiya|n
+diploma|diplom|n
+mezun olmak|bitirmoq (oʻqishni)|v
+kaydolmak|roʻyxatdan oʻtmoq|v
+devam|davom; qatnashish|n
+başarı|muvaffaqiyat|n
+başarısız|muvaffaqiyatsiz|a
+ders çalışmak|dars tayyorlamoq|v
+ezberlemek|yodlamoq|v
+tekrarlamak|takrorlamoq|v
+alıştırma|mashq|n
+sınıf arkadaşı|sinfdosh|n
+okuma|oʻqish|n
+yazma|yozish|n
+dinleme|tinglash|n
+# 64-dars: ish 2
+iş arkadaşı|hamkasb|n
+müdür|direktor, boshqaruvchi|n
+yönetici|rahbar, menejer|n
+sorumlu|masʼul|a
+deneyim|tajriba|n
+tecrübe|tajriba|n
+yetenek|qobiliyat|n
+kariyer|karyera|n
+mülakat|suhbat (ishga)|n
+sözleşme|shartnoma|n
+izin|ruxsat; taʼtil|n
+emekli|nafaqaxoʻr|a
+mesai|ish vaqti|n
+fazla mesai|qoʻshimcha ish vaqti|n
+terfi|lavozim oshishi|n
+istifa etmek|isteʼfo bermoq|v
+işe almak|ishga olmoq|v
+kovmak|haydamoq (ishdan)|v
+çalışma saatleri|ish soatlari|n
+ekip|jamoa|n
+# 65-dars: pul va bank
+hesap açmak|hisob ochmoq|v
+para çekmek|pul yechmoq|v
+para yatırmak|pul qoʻymoq|v
+bankamatik|bankomat|n
+faiz|foiz|n
+taksit|boʻlib toʻlash|n
+bütçe|byudjet|n
+gelir|daromad|n
+gider|xarajat|n
+kazanç|foyda, daromad|n
+zarar|zarar|n
+ucuzluk|arzonlik|n
+pahalılık|qimmatchilik|n
+bozuk para|mayda pul|n
+cüzdan|hamyon|n
+değerli|qimmatli|a
+zenginlik|boylik|n
+yoksulluk|qashshoqlik|n
+yatırım|investitsiya, sarmoya|n
+sigorta|sugʻurta|n
+# 66-dars: aloqa 2
+konuşma|suhbat, nutq|n
+sohbet|suhbat|n
+tartışmak|bahslashmoq|v
+anlaşmak|kelishmoq|v
+anlaşma|kelishuv|n
+öneri|taklif|n
+önermek|taklif qilmoq|v
+istek|istak|n
+rica etmek|iltimos qilmoq|v
+teşekkür etmek|minnatdorchilik bildirmoq|v
+özür|uzr|n
+selam|salom|n
+selamlamak|salomlashmoq|v
+bağırmak|baqirmoq|v
+fısıldamak|shivirlamoq|v
+susmak|jim boʻlmoq|v
+şaka|hazil|n
+dedikodu|gʻiybat|n
+yalan|yolgʻon|n
+itiraf etmek|tan olmoq|v
+# 67-dars: tabiat 2
+iklim|iqlim|n
+fırtına|boʻron|n
+sel|sel, toshqin|n
+deprem|zilzila|n
+sis|tuman (havo)|n
+kasırga|dovul|n
+gök gürültüsü|momaqaldiroq|n
+şimşek|chaqmoq|n
+gökkuşağı|kamalak|n
+nem|namlik|n
+kuru|quruq|a
+ıslak|hoʻl|a
+serin|salqin|a
+ılık|iliq|a
+donmak|muzlamoq|v
+erimek|erimoq|v
+buz|muz|n
+dalga|toʻlqin|n
+vadi|vodiy|n
+tepe|tepalik|n
+# 68-dars: hayvonlar va oʻsimliklar
+bitki|oʻsimlik|n
+tohum|urugʻ|n
+kök|ildiz|n
+dal|shox|n
+gül|atirgul|n
+lale|lola|n
+ot|oʻt, oʻt-oʻlan|n
+buğday|bugʻdoy|n
+bahçıvan|bogʻbon|n
+tarla|dala|n
+ekin|ekin, hosil|n
+toplamak|yigʻmoq|v
+sulamak|sugʻormoq|v
+kanat|qanot|n
+tüy|pat, tuk|n
+balina|kit|n
+kartal|burgut|n
+güvercin|kaptar|n
+kaplumbağa|toshbaqa|n
+maymun|maymun|n
+# 69-dars: hissiyot 2
+duygu|tuygʻu|n
+his|his|n
+yalnızlık|yolgʻizlik|n
+kıskançlık|rashk|n
+gurur|gʻurur|n
+utanç|uyat|n
+pişman|pushaymon|a
+memnuniyet|mamnunlik|n
+hayal kırıklığı|hafsalasi pir boʻlish|n
+stres|stress|n
+sinirli|asabiy|a
+endişelenmek|xavotirlanmoq|v
+rahatlamak|yengil tortmoq|v
+sakinleşmek|tinchlanmoq|v
+güvenmek|ishonmoq|v
+güven|ishonch|n
+saygı|hurmat|n
+saygı duymak|hurmat qilmoq|v
+özlem|sogʻinch|n
+huzur|osoyishtalik|n
+# 70-dars: oila 2
+akrabalık|qarindoshlik|n
+kuzen|amakivachcha, xolavachcha|n
+yeğen|jiyan|n
+torun|nevara|n
+kayınvalide|qaynona|n
+kayınpeder|qaynota|n
+gelin|kelin|n
+damat|kuyov|n
+nişanlı|unashtirilgan; qallik|n
+boşanmak|ajrashmoq|v
+yetim|yetim|n
+ikiz|egizak|n
+evlat|farzand|n
+çocukluk|bolalik|n
+gençlik|yoshlik|n
+yaşlılık|qarilik|n
+nesil|avlod|n
+soy|nasl, urugʻ|n
+ebeveyn|ota-ona|n
+bakım|parvarish, qarov|n

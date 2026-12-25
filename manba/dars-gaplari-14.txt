@@ -1,0 +1,160 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+131|Bu besteyi kim yaptı?|Bu kuyni kim yaratgan?
+131|Ünlü bir besteci konser verdi.|Mashhur bastakor konsert berdi.
+131|Şarkı sözlerini ezberledim.|Qoʻshiq matnini yodladim.
+131|Melodi çok güzel.|Ohang juda chiroyli.
+131|Bu şarkının ritmi hızlı.|Bu qoʻshiqning ritmi tez.
+131|Okul korosunda şarkı söylüyorum.|Maktab xorida qoʻshiq aytaman.
+131|Orkestra çalmaya başladı.|Orkestr chalishni boshladi.
+131|Kızım piyano çalıyor.|Qizim pianino chaladi.
+131|Gitar çalmayı öğreniyorum.|Gitara chalishni oʻrganyapman.
+131|Keman çok zor bir çalgı.|Skripka juda qiyin cholgʻu.
+131|Davul sesi uzaktan geliyordu.|Baraban ovozi uzoqdan kelardi.
+131|Düğünde saz çalındı.|Toʻyda saz chalindi.
+131|Bu filmin senaryosu çok iyi.|Bu filmning ssenariysi juda yaxshi.
+131|Ödül töreni yarın yapılacak.|Mukofotlash marosimi ertaga oʻtkaziladi.
+131|Film en iyi film ödülünü aldı.|Film eng yaxshi film mukofotini oldi.
+131|Oyunu genç bir yönetmen sahneledi.|Spektaklni yosh rejissor sahnalashtirdi.
+132|Her zaman yanındayım.|Har doim yoningdaman.
+132|Çoğu zaman evde çalışıyorum.|Koʻpincha uyda ishlayman.
+132|Arada sırada sinemaya gideriz.|Ora-sira kinoga boramiz.
+132|Zaman zaman köyü özlüyorum.|Gohida qishloqni sogʻinaman.
+132|Bir daha bunu yapma!|Boshqa bunday qilma!
+132|İkide bir telefon ediyor.|Har zamonda qoʻngʻiroq qilib turadi.
+132|Gün aşırı spor yapıyorum.|Kun ora sport qilaman.
+132|Haftada bir annemi ziyaret ederim.|Haftada bir marta onamni koʻrgani boraman.
+132|Yılda bir tatile çıkıyoruz.|Yilda bir marta taʼtilga chiqamiz.
+132|Günlerce yağmur yağdı.|Kunlab yomgʻir yogʻdi.
+132|Yıllarca bu şirkette çalıştı.|Yillab bu kompaniyada ishladi.
+132|Son zamanlarda çok yoruluyorum.|Soʻnggi paytlarda juda charchayapman.
+132|Bundan sonra daha dikkatli olacağım.|Bundan keyin ehtiyotkorroq boʻlaman.
+132|O günden beri onu görmedim.|Oʻsha kundan beri uni koʻrmadim.
+132|Er geç gerçeği öğrenecek.|Ertami-kechmi haqiqatni biladi.
+132|Önceleri burada bir bahçe vardı.|Ilgari bu yerda bogʻ bor edi.
+133|İki artı iki eşittir dört.|Ikki qoʻshuv ikki teng toʻrt.
+133|On eksi üç yedi eder.|Oʻn ayiruv uch yetti boʻladi.
+133|Çarpma ve bölme öğreniyoruz.|Koʻpaytirish va boʻlishni oʻrganyapmiz.
+133|Fiyatlar yüzde on arttı.|Narxlar oʻn foizga oshdi.
+133|Yarım bir kesirdir.|Yarim — bu kasr.
+133|İki, dört ve altı çift sayıdır.|Ikki, toʻrt va olti juft sonlar.
+133|Bir, üç ve beş tek sayıdır.|Bir, uch va besh toq sonlar.
+133|Sınıfın ortalaması yetmiş beş.|Sinfning oʻrtachasi yetmish besh.
+133|Hesap makinesi kullanabilir miyim?|Kalkulyatordan foydalansam boʻladimi?
+133|Grafikte satışlar görülüyor.|Grafikda sotuvlar koʻrinyapti.
+133|Tabloyu doldurun.|Jadvalni toʻldiring.
+133|İstatistiklere göre nüfus artıyor.|Statistikaga koʻra aholi oshyapti.
+133|Dünya nüfusu sekiz milyar.|Dunyo aholisi sakkiz milliard.
+133|Dördüncü katta oturuyoruz.|Toʻrtinchi qavatda yashaymiz.
+133|Beşinci soruyu anlamadım.|Beshinchi savolni tushunmadim.
+134|Yeni tanıştığımız kişiyle el sıkıştık.|Yangi tanishgan kishi bilan qoʻl berib koʻrishdik.
+134|Çocuk bize el salladı.|Bola bizga qoʻl silkitdi.
+134|Evet anlamında başını salladı.|«Ha» degan maʼnoda bosh irgʻadi.
+134|Bana göz kırptı.|Menga koʻz qisib qoʻydi.
+134|Omuz silkip gitti.|Yelka qisib ketdi.
+134|Sivrisinek ısırdı, kolum kaşınıyor.|Chivin chaqdi, qoʻlim qichiyapti.
+134|Derste esnemek ayıp.|Darsda esnash uyat.
+134|Toz yüzünden hapşırıyorum.|Chang sababli aksiryapman.
+134|Bütün gece öksürdüm.|Butun tun yoʻtaldim.
+134|Sıcakta çok terledim.|Issiqda juda terladim.
+134|Ellerim üşüyor.|Qoʻllarim sovqotyapti.
+134|Kalabalıkta bir kadın bayıldı.|Olomonda bir ayol hushidan ketdi.
+134|Yemeği iyice çiğne.|Ovqatni yaxshilab chayna.
+134|Bu tabloya dokunmayın.|Bu kartinaga tegmang.
+134|Kedimi okşamayı severim.|Mushugimni silashni yoqtiraman.
+134|Namazda diz çöktü.|Namozda tiz choʻkdi.
+135|Senden uzun zamandır haber alamadım.|Sendan uzoq vaqtdan beri xabar ololmadim.
+135|Onlarla iletişim kurmak zor.|Ular bilan aloqa oʻrnatish qiyin.
+135|Sana mesaj attım.|Senga xabar yozdim.
+135|Müsait olunca sana geri dönerim.|Boʻshaganimda senga qayta qoʻngʻiroq qilaman.
+135|Neden telefonu açmıyorsun?|Nega telefonni koʻtarmayapsan?
+135|Konuşma bitince telefonu kapattım.|Suhbat tugagach, telefonni qoʻydim.
+135|Sana sesli mesaj bıraktım.|Senga ovozli xabar qoldirdim.
+135|Annemle görüntülü arama yaptık.|Onam bilan video qoʻngʻiroq qildik.
+135|Toplantıda uzun bir tartışma oldu.|Yigʻilishda uzoq munozara boʻldi.
+135|İki ülke müzakerelere başladı.|Ikki mamlakat muzokaralarni boshladi.
+135|Sorunları diyalogla çözelim.|Muammolarni muloqot orqali hal qilaylik.
+135|Düşüncelerini dile getirdi.|Fikrlarini aytdi.
+135|Toplantıda söz aldım.|Yigʻilishda soʻz oldim.
+135|Birinin sözünü kesmek ayıptır.|Birovning gapini boʻlish odobsizlik.
+135|Lafı dolandırma, doğrudan söyle.|Gapni aylantirma, toʻgʻridan-toʻgʻri ayt.
+135|Telefon hattı meşgul.|Telefon liniyasi band.
+136|Mutfak eşyalarını yıkadım.|Oshxona anjomlarini yuvdim.
+136|Çorbayı kepçeyle koy.|Shoʻrvani choʻmich bilan sol.
+136|Peyniri rendele.|Pishloqni qirgʻichdan oʻtkaz.
+136|Makarnayı süzgeçten geçir.|Makaronni suzgichdan oʻtkaz.
+136|Ninem hamuru oklavayla açtı.|Buvim xamirni oxlov bilan yoydi.
+136|Soğanı kesme tahtasında doğra.|Piyozni taxtada toʻgʻra.
+136|Demlikte çay demlendi.|Damlash choynagida choy damlandi.
+136|Balığı ızgara yaptık.|Baliqni grilda pishirdik.
+136|Sebzeleri buğulamak daha sağlıklı.|Sabzavotlarni bugʻda pishirish foydaliroq.
+136|Eti bir gece marine ettim.|Goʻshtni bir kecha marinadladim.
+136|Yumurtaları çırp.|Tuxumlarni koʻpirtir.
+136|Hamuru iyice yoğur.|Xamirni yaxshilab qor.
+136|Hamur mayalandı mı?|Xamir achidimi?
+136|Pilav pişti mi?|Palov pishdimi?
+136|Süt taştı!|Sut toshib ketdi!
+136|Yemeğin tadına baktın mı?|Ovqatni tatib koʻrdingmi?
+137|Onun zekası çok yüksek.|Uning zakovati juda yuqori.
+137|Çok zeki bir çocuk.|Juda zukko bola.
+137|Bu mantığa göre hepimiz haklıyız.|Bu mantiqqa koʻra hammamiz haqmiz.
+137|Bu verilerden bir sonuç çıkardık.|Bu maʼlumotlardan xulosa chiqardik.
+137|Onun haklı olduğunu varsayalım.|Uni haq deb faraz qilaylik.
+137|Bu sadece bir varsayım.|Bu shunchaki faraz.
+137|Teoride kolay, pratikte zor.|Nazariyada oson, amalda qiyin.
+137|Farklı bir bakış açısı lazım.|Boshqacha nuqtai nazar kerak.
+137|Senin görüşün ne?|Sening fikring qanday?
+137|Ünlü bir düşünürün kitabını okudum.|Mashhur mutafakkirning kitobini oʻqidim.
+137|Çok anlayışlı bir öğretmenimiz var.|Juda tushunadigan oʻqituvchimiz bor.
+137|Yaratıcı bir insansın.|Sen ijodkor insonsan.
+137|Birden aklıma geldi.|Birdan xayolimga keldi.
+137|Bunu aklında tut.|Buni yodda tut.
+137|Çevre farkındalığı artıyor.|Atrof-muhit haqida xabardorlik oshyapti.
+137|Bu bir kuram değil, bir gerçek.|Bu nazariya emas, haqiqat.
+138|Nüfus artışı yavaşladı.|Aholi oʻsishi sekinlashdi.
+138|Genç kuşak teknolojiyi seviyor.|Yosh avlod texnologiyani yaxshi koʻradi.
+138|Gelir eşitsizliği artıyor.|Daromad tengsizligi oshyapti.
+138|Yoksul ailelere yardım ettik.|Kambagʻal oilalarga yordam berdik.
+138|İşsizlik gençlerin en büyük sorunu.|Ishsizlik yoshlarning eng katta muammosi.
+138|Gönüllü olarak çalışıyorum.|Koʻngilli boʻlib ishlayman.
+138|Hastaneye bağış yaptık.|Kasalxonaga xayriya qildik.
+138|Bu hayır kurumu çocuklara yardım ediyor.|Bu xayriya tashkiloti bolalarga yordam beradi.
+138|Toplumsal sorunlar konuşulmalı.|Ijtimoiy muammolar muhokama qilinishi kerak.
+138|Kültürel çeşitlilik bir zenginliktir.|Madaniy xilma-xillik boylikdir.
+138|Çağdaş sanatı anlamıyorum.|Zamonaviy sanʼatni tushunmayman.
+138|Çoğunluk bu fikre katıldı.|Koʻpchilik bu fikrga qoʻshildi.
+138|Azınlıkların hakları korunmalı.|Ozchilikning huquqlari himoya qilinishi kerak.
+138|Her vatandaşın sorumlulukları var.|Har bir fuqaroning masʼuliyatlari bor.
+138|Türk vatandaşlığı aldı.|Turkiya fuqaroligini oldi.
+139|Balina bir memelidir.|Kit sutemizuvchidir.
+139|Yılan bir sürüngendir.|Ilon sudralib yuruvchidir.
+139|Bahçede kelebekler uçuyor.|Bogʻda kapalaklar uchyapti.
+139|Sinekler çok rahatsız edici.|Pashshalar juda bezovta qiladi.
+139|Gece sivrisinekler uyutmadı.|Kechasi chivinlar uxlatmadi.
+139|Karıncalar çok çalışkan.|Chumolilar juda mehnatkash.
+139|Örümcekten korkarım.|Oʻrgimchakdan qoʻrqaman.
+139|Denizde köpekbalığı gördük!|Dengizda akula koʻrdik!
+139|Yunuslar çok zeki hayvanlar.|Delfinlar juda aqlli hayvonlar.
+139|Penguenler soğuk yerlerde yaşar.|Pingvinlar sovuq joylarda yashaydi.
+139|Fil en büyük kara hayvanıdır.|Fil eng katta quruqlik hayvoni.
+139|Zürafanın boynu çok uzun.|Jirafaning boʻyni juda uzun.
+139|Kaplan çok hızlı koşar.|Yoʻlbars juda tez yuguradi.
+139|Parkta bir sincap gördüm.|Parkda olmaxon koʻrdim.
+139|Baykuş geceleri uyanıktır.|Boyqush kechalari uygʻoq boʻladi.
+139|Papağan konuşmayı öğrendi.|Toʻtiqush gapirishni oʻrgandi.
+139|Kuşlar ağaçta yuva yaptı.|Qushlar daraxtda uya qurdi.
+140|Deprem büyük bir doğal afettir.|Zilzila katta tabiiy ofat.
+140|Volkan patladı.|Vulqon otildi.
+140|Dağda çığ düştü.|Togʻda qor koʻchkisi tushdi.
+140|Yağmurdan sonra heyelan oldu.|Yomgʻirdan keyin surilma boʻldi.
+140|Şelale çok yüksekten akıyor.|Sharshara juda balanddan oqyapti.
+140|Mağaranın içi çok karanlık.|Gʻorning ichi juda qorongʻi.
+140|Kayaların üstüne oturduk.|Qoyalar ustiga oʻtirdik.
+140|Uçurumun kenarına yaklaşma.|Jarlik chekkasiga yaqinlashma.
+140|Dağın zirvesine çıktık.|Togʻ choʻqqisiga chiqdik.
+140|Ovada büyük tarlalar var.|Tekislikda katta dalalar bor.
+140|Dere kenarında piknik yaptık.|Soy boʻyida piknik qildik.
+140|Akdeniz bir okyanus değil, denizdir.|Oʻrta yer dengizi okean emas, dengiz.
+140|Körfezde gemiler var.|Qoʻltiqda kemalar bor.
+140|Kırım bir yarımadadır.|Qrim yarimoroldir.
+140|Kaynak suyu çok temiz.|Buloq suvi juda toza.
+140|Bataklıkta sivrisinek çok.|Botqoqda chivin koʻp.

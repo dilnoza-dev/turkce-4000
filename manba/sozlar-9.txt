@@ -1,0 +1,420 @@
+# 101-dars: mavhum otlar 1
+mücadele|kurash|n
+ifade|ifoda|n
+ihtiyaç|ehtiyoj|n
+ilgi|qiziqish; eʼtibor|n
+önem|ahamiyat|n
+mesele|masala|n
+esas|asos; asosiy|n
+biçim|shakl, tarz|n
+tarz|uslub, tarz|n
+çeşit|tur, xil|n
+oran|nisbat, daraja|n
+nokta|nuqta|n
+madde|modda; band|n
+seviye|daraja|n
+düzey|daraja, saviya|n
+kavram|tushuncha|n
+unsur|unsur|n
+yöntem|usul|n
+süreç|jarayon|n
+koşul|shart|n
+# 102-dars: mavhum otlar 2
+talep|talab|n
+tepki|munosabat, reaksiya|n
+baskı|bosim; nashr|n
+engel|toʻsiq|n
+tehdit|tahdid|n
+şiddet|zoʻravonlik|n
+cesaret|jasorat|n
+onur|shon-sharaf|n
+zafer|gʻalaba|n
+yenilgi|magʻlubiyat|n
+emek|mehnat|n
+zevk|zavq|n
+akıl|aql|n
+ruh|ruh|n
+vicdan|vijdon|n
+ahlak|axloq|n
+erdem|fazilat|n
+kader|taqdir|n
+ümit|umid|n
+hayal gücü|tasavvur kuchi|n
+# 103-dars: sifatlar 6
+muhteşem|ajoyib, hashamatli|a
+gizli|maxfiy, yashirin|a
+aktif|faol|a
+kapalı|yopiq|a
+ulusal|milliy|a
+profesyonel|professional|a
+yoğun|zich; band|a
+aşırı|haddan tashqari|a
+mevcut|mavjud|a
+bağımsız|mustaqil|a
+özgür|erkin|a
+kutsal|muqaddas|a
+masum|begunoh|a
+olumlu|ijobiy|a
+olumsuz|salbiy|a
+yaygın|keng tarqalgan|a
+olağanüstü|favqulodda|a
+imkansız|imkonsiz|a
+orijinal|asl, original|a
+sahte|soxta|a
+# 104-dars: sifatlar 7
+klasik|klassik|a
+popüler|ommabop|a
+sabit|doimiy, qoʻzgʻalmas|a
+ters|teskari|a
+saf|toza, sof; soddadil|a
+pis|iflos|a
+deli|jinni|a
+aptal|ahmoq|a
+fena|yomon|a
+ufak|mayda, kichik|a
+gayet|juda, ancha|d
+akademik|akademik|a
+psikolojik|psixologik|a
+tıbbi|tibbiy|a
+ticari|tijoriy|a
+elektronik|elektron|a
+otomatik|avtomatik|a
+standart|standart|a
+alternatif|muqobil|a
+engelli|nogironligi bor|a
+# 105-dars: ravishlar 2
+muhtemelen|ehtimol|d
+cidden|jiddiy; rostdan|d
+resmen|rasman|d
+daima|doimo|d
+sırf|faqat, shunchaki|d
+yeterince|yetarlicha|d
+tıpkı|xuddi|d
+aksine|aksincha|d
+zira|chunki|c
+madem|modomiki|c
+keşke|qani endi, koshki|x
+umarım|umid qilamanki|x
+şükür|shukr|x
+hariç|bundan tashqari, -dan boshqa|r
+dek|-gacha|r
+civarında|atrofida|r
+itibaren|-dan boshlab|r
+üzerinden|orqali; ustidan|r
+aracılığıyla|vositasida|r
+durmadan|tinimsiz|d
+# 106-dars: siyosat va jamiyat 2
+siyaset|siyosat|n
+iktidar|hokimiyat|n
+muhalefet|muxolifat|n
+üye|aʼzo|n
+lider|rahbar, lider|n
+demokrasi|demokratiya|n
+temsil etmek|vakillik qilmoq|v
+temsilci|vakil|n
+vali|gubernator, viloyat hokimi|n
+milletvekili|deputat|n
+kamu|davlat, jamoat|n
+sivil|fuqaroviy|a
+idari|maʼmuriy|a
+göç|migratsiya, koʻch|n
+göçmen|muhojir|n
+protesto|norozilik|n
+isyan|qoʻzgʻolon|n
+örgüt|tashkilot|n
+dernek|jamiyat, uyushma|n
+işbirliği|hamkorlik|n
+# 107-dars: huquq
+hukuk|huquq|n
+dava|sud ishi, daʼvo|n
+yargı|sud hokimiyati|n
+avukatlık|advokatlik|n
+tanık|guvoh|n
+sanık|ayblanuvchi|n
+hırsız|oʻgʻri|n
+hırsızlık|oʻgʻrilik|n
+çalınmak|oʻgʻirlanmoq|v
+dolandırıcı|firibgar|n
+tutuklamak|qamoqqa olmoq|v
+hapis|qamoq|n
+cezaevi|qamoqxona|n
+suçlu|aybdor, jinoyatchi|a
+suçsuz|aybsiz|a
+kanıt|dalil|n
+şikayet|shikoyat|n
+şikayet etmek|shikoyat qilmoq|v
+yasal|qonuniy|a
+yasadışı|noqonuniy|a
+# 108-dars: iqtisod 2
+piyasa|bozor (iqtisod)|n
+artış|oʻsish, koʻpayish|n
+enflasyon|inflyatsiya|n
+kriz|inqiroz|n
+ihracat|eksport|n
+ithalat|import|n
+sanayi|sanoat|n
+tarım|qishloq xoʻjaligi|n
+üretici|ishlab chiqaruvchi|n
+mal|tovar; mol-mulk|n
+sektör|soha, sektor|n
+yatırımcı|investor|n
+hisse|ulush, aksiya|n
+kâr|foyda|n
+iflas|bankrotlik|n
+rekabet|raqobat|n
+pay|ulush|n
+ekonomik|iqtisodiy|a
+mali|moliyaviy|a
+bedava|tekin|a
+# 109-dars: tibbiyot
+tıp|tibbiyot|n
+hekim|shifokor, hakim|n
+uzman|mutaxassis|n
+cerrah|jarroh|n
+hastalık izni|kasallik taʼtili|n
+acil|shoshilinch; tez yordam boʻlimi|a
+acil servis|shoshilinch yordam boʻlimi|n
+teşhis|tashxis|n
+tahlil|tahlil|n
+kan tahlili|qon tahlili|n
+röntgen|rentgen|n
+ateş ölçer|termometr|n
+virüs|virus|n
+mikrop|mikrob|n
+aşı|emlash, vaksina|n
+salgın|epidemiya|n
+bağışıklık|immunitet|n
+iyileşme|tuzalish|n
+ağrı kesici|ogʻriq qoldiruvchi|n
+vefat etmek|vafot etmoq|v
+# 110-dars: fan va texnologiya 2
+uzay|koinot|n
+gezegen|sayyora|n
+uydu|sunʼiy yoʻldosh|n
+roket|raketa|n
+astronot|kosmonavt|n
+enerji kaynağı|energiya manbai|n
+elektrikli|elektrli|a
+motor|motor|n
+çelik|poʻlat|n
+metal|metall|n
+sıvı|suyuqlik|n
+gaz|gaz|n
+molekül|molekula|n
+atom|atom|n
+nükleer|yadroviy|a
+kamera|kamera|n
+tasarım|dizayn|n
+mühendislik|muhandislik|n
+yazılımcı|dasturchi|n
+veri|maʼlumot (data)|n
+# 111-dars: inson va ruhiyat
+kişisel|shaxsiy|a
+bireysel|individual|a
+davranış|xulq|n
+davranmak|oʻzini tutmoq|v
+tutum|munosabat, pozitsiya|n
+alışılmış|odatiy|a
+bilinç|ong|n
+bilinçli|ongli|a
+bilinçaltı|ong osti|n
+hafıza|xotira|n
+unutkan|esi past|a
+dikkatli|ehtiyotkor|a
+dikkatsiz|eʼtiborsiz|a
+sinir|asab|n
+sinirlenmek|asabiylashmoq|v
+bunalım|tushkunlik|n
+mutsuz|baxtsiz|a
+huzursuz|bezovta|a
+özgüven|oʻziga ishonch|n
+kendine güvenmek|oʻziga ishonmoq|v
+# 112-dars: feʼllar 10
+ihtiyaç duymak|ehtiyoj sezmoq|v
+ifade etmek|ifodalamoq|v
+tespit etmek|aniqlamoq|v
+tercih etmek|afzal koʻrmoq|v
+terk etmek|tark etmoq|v
+inşa etmek|qurmoq|v
+mücadele etmek|kurashmoq|v
+müdahale etmek|aralashmoq|v
+maruz kalmak|duchor boʻlmoq|v
+peşinde olmak|ortidan quvmoq|v
+talep etmek|talab qilmoq|v
+idare etmek|boshqarmoq; eplamoq|v
+veda etmek|xayrlashmoq|v
+hak etmek|loyiq boʻlmoq|v
+iddia etmek|daʼvo qilmoq|v
+yemin etmek|qasam ichmoq|v
+dua etmek|duo qilmoq|v
+şüphelenmek|shubhalanmoq|v
+kıskanmak|rashk qilmoq|v
+hissettirmek|his qildirmoq|v
+# 113-dars: feʼllar 11
+güvenilmek|ishonilmoq|v
+gerçekleştirmek|amalga oshirmoq|v
+oluşturmak|tashkil qilmoq, yaratmoq|v
+belirlemek|belgilamoq|v
+sağlanmak|taʼminlanmoq|v
+kaldırmak|koʻtarmoq; bekor qilmoq|v
+yükselmek|koʻtarilmoq|v
+düşürmek|tushirmoq; yiqitmoq|v
+genişletmek|kengaytirmoq|v
+daraltmak|toraytirmoq|v
+güçlendirmek|kuchaytirmoq|v
+zayıflatmak|zaiflashtirmoq|v
+tamamlamak|yakunlamoq|v
+sürdürmek|davom ettirmoq|v
+ertelemek|kechiktirmoq, keyinga qoldirmoq|v
+iptal etmek|bekor qilmoq|v
+yayılmak|tarqalmoq|v
+yaymak|tarqatmoq|v
+çoğalmak|koʻpaymoq|v
+eksilmek|kamaymoq|v
+# 114-dars: din va maʼnaviyat
+inançlı|imonli|a
+Allah|Alloh|n
+peygamber|paygʻambar|n
+Kuran|Qurʼon|n
+mescit|masjid (kichik)|n
+imam|imom|n
+hac|haj|n
+zekat|zakot|n
+sadaka|sadaqa|n
+günah|gunoh|n
+sevap|savob|n
+cennet|jannat|n
+cehennem|doʻzax|n
+melek|farishta|n
+şeytan|shayton|n
+ibadet|ibodat|n
+hoca|ustoz; hoji, mulla|n
+manevi|maʼnaviy|a
+maddi|moddiy|a
+hoşgörü|bagʻrikenglik|n
+# 115-dars: tarix
+tarihsel|tarixiy|a
+imparatorluk|imperiya|n
+Osmanlı|Usmonli|n
+padişah|podshoh|n
+sultan|sulton|n
+kral|qirol|n
+kraliçe|qirolicha|n
+saltanat|saltanat|n
+fetih|zabt etish|n
+fethetmek|zabt etmoq|v
+cumhuriyet|respublika|n
+kuruluş|tashkil topish|n
+kurucu|asoschi|n
+bağımsızlık|mustaqillik|n
+işgal|bosqin|n
+şehit|shahid|n
+kahraman|qahramon|n
+efsane|afsona|n
+antik|qadimiy|a
+miras|meros|n
+# 116-dars: ish va kasblar 3
+meslektaş|hamkasb (kasbdosh)|n
+uzmanlık|mutaxassislik|n
+mimar|meʼmor|n
+eczacı|farmatsevt|n
+veteriner|veterinar|n
+pilotluk|uchuvchilik|n
+itfaiyeci|oʻt oʻchiruvchi|n
+kasiyer|kassir|n
+temizlikçi|farrosh|n
+güvenlik görevlisi|qoʻriqchi|n
+tercüman|tarjimon|n
+emlakçı|rieltor|n
+fotoğrafçı|fotograf|n
+terzi|tikuvchi|n
+kasap|qassob|n
+manav|meva-sabzavot sotuvchisi|n
+balıkçı|baliqchi|n
+şoförlük|haydovchilik|n
+girişimci|tadbirkor|n
+iş insanı|ishbilarmon|n
+# 117-dars: shahar infratuzilmasi
+altyapı|infratuzilma|n
+kanalizasyon|kanalizatsiya|n
+su şebekesi|suv tarmogʻi|n
+otoyol|avtomagistral|n
+kavşak|chorraha|n
+tünel|tunnel|n
+viyadük|estakada|n
+yaya geçidi|piyodalar oʻtish joyi|n
+bisiklet yolu|velosiped yoʻlagi|n
+park yeri|avtoturargoh joyi|n
+toplu konut|koʻp qavatli turar-joy majmuasi|n
+inşaat|qurilish|n
+şantiye|qurilish maydoni|n
+vinç|kran|n
+beton|beton|n
+tuğla|gʻisht|n
+kent|shahar|n
+kentsel|shahar (sifat)|a
+kırsal|qishloq (sifat)|a
+yerleşim|aholi punkti|n
+# 118-dars: aloqa va internet
+paylaşılmak|ulashilmoq|v
+yorum yapmak|izoh qoldirmoq|v
+beğeni|layk|n
+takipçi|obunachi|n
+abone|obunachi, abonent|n
+abone olmak|obuna boʻlmoq|v
+gönderi|post|n
+oturum açmak|tizimga kirmoq|v
+profil|profil|n
+şifrelemek|shifrlamoq|v
+güvenlik|xavfsizlik|n
+gizlilik|maxfiylik|n
+siber|kiber|a
+virüslü|virusli|a
+yedeklemek|zaxira nusxa olmoq|v
+bulut depolama|bulutli saqlash|n
+sunucu|server|n
+arama motoru|qidiruv tizimi|n
+tarayıcı|brauzer|n
+bildirim|bildirishnoma|n
+# 119-dars: oziq-ovqat va dehqonchilik
+gıda|oziq-ovqat|n
+besin|ozuqa|n
+hasat|hosil yigʻimi|n
+yetiştirmek|yetishtirmoq|v
+çiftlik|ferma|n
+ahır|ogʻil|n
+traktör|traktor|n
+sulama|sugʻorish|n
+gübre|oʻgʻit|n
+bağ|uzumzor|n
+bostan|poliz|n
+pamukçuluk|paxtachilik|n
+hayvancılık|chorvachilik|n
+süt ürünleri|sut mahsulotlari|n
+taze sebze|yangi sabzavot|n
+konserve|konserva|n
+dondurulmuş|muzlatilgan|a
+son kullanma tarihi|yaroqlilik muddati|n
+katkı maddesi|qoʻshimcha modda|n
+helal|halol|a
+# 120-dars: muloqot iboralari 3
+ne demek|nima degani|x
+ne demek istiyorsun|nima demoqchisan|x
+bak işte|mana koʻrdingmi|x
+şaka yapıyorum|hazillashyapman|x
+ciddi misin|jiddiymisan|x
+ne fark eder|nima farqi bor|x
+olsun|mayli, boʻlaversin|x
+ne yapalım|nima ham qilardik|x
+idare eder|yomon emas, oʻtadi|x
+fena değil|yomon emas|x
+çok şükür|xudoga shukr|x
+Allah korusun|xudo saqlasin|x
+hoş bulduk|xush koʻrdik (javob)|x
+elinize sağlık|qoʻlingiz dard koʻrmasin|x
+afiyet şeker olsun|osh boʻlsin|x
+sağ ol|rahmat (samimiy)|x
+eyvah|voy, attang|x
+yazık|attang, achinarli|x
+oh be|oh, rohat|x
+hay Allah|e Xudo|x

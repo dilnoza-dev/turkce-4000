@@ -1,0 +1,4000 @@
+ben|/ben/
+sen|/sen/
+o|/o/
+biz|/biz/
+siz|/siz/
+onlar|/onˈlaɾ/
+merhaba|/ˈmeɾhaba/
+evet|/eˈvet/
+hayır|/ˈhajɯɾ/
+teşekkürler|/teʃekkyɾˈleɾ/
+lütfen|/ˈlytfen/
+ad|/ad/
+ne|/ne/
+kim|/kim/
+bu|/bu/
+şu|/ʃu/
+iyi|/iˈji/
+nasıl|/ˈnasɯl/
+öğrenci|/œːɾenˈdʒi/
+öğretmen|/œːɾetˈmen/
+var|/vaɾ/
+yok|/jok/
+ve|/ve/
+ama|/ˈama/
+çok|/tʃok/
+az|/az/
+değil|/deˈil/
+mi|/mi/
+da|/da/
+ile|/iˈle/
+için|/iˈtʃin/
+gibi|/giˈbi/
+kötü|/kœˈty/
+güzel|/gyˈzel/
+büyük|/byˈjyk/
+küçük|/kyˈtʃyk/
+yeni|/jeˈni/
+eski|/esˈki/
+tamam|/ˈtamam/
+günaydın|/gynajˈdɯn/
+sıfır|/sɯˈfɯɾ/
+bir|/biɾ/
+iki|/iˈki/
+üç|/ytʃ/
+dört|/dœɾt/
+beş|/beʃ/
+altı|/alˈtɯ/
+yedi|/jeˈdi/
+sekiz|/seˈkiz/
+dokuz|/doˈkuz/
+on|/on/
+yirmi|/jiɾˈmi/
+otuz|/oˈtuz/
+kırk|/kɯɾk/
+elli|/elˈli/
+yüz|/jyz/
+bin|/bin/
+kaç|/katʃ/
+sayı|/saˈjɯ/
+numara|/numaˈɾa/
+nerede|/ˈneɾede/
+nereye|/ˈneɾeje/
+nereden|/ˈneɾeden/
+ne zaman|/ne zaˈman/
+neden|/neˈden/
+niçin|/niˈtʃin/
+hangi|/hanˈgi/
+burada|/ˈbuɾada/
+orada|/ˈoɾada/
+şurada|/ˈʃuɾada/
+şimdi|/ˈʃimdi/
+sonra|/ˈsonɾa/
+önce|/ˈœndʒe/
+bugün|/buˈgyn/
+yarın|/ˈjaɾɯn/
+dün|/dyn/
+hep|/hep/
+bazen|/ˈbazen/
+asla|/asˈla/
+belki|/ˈbelki/
+aile|/aiˈle/
+anne|/ˈanne/
+baba|/ˈbaba/
+kardeş|/kaɾˈdeʃ/
+abla|/ˈabla/
+ağabey|/aaˈbej/
+oğul|/oˈul/
+kız|/kɯz/
+çocuk|/tʃoˈdʒuk/
+bebek|/beˈbek/
+dede|/ˈdede/
+nine|/ˈnine/
+eş|/eʃ/
+koca|/koˈdʒa/
+karı|/kaˈɾɯ/
+amca|/ˈamdʒa/
+teyze|/ˈtejze/
+akraba|/akɾaˈba/
+arkadaş|/aɾkaˈdaʃ/
+komşu|/komˈʃu/
+insan|/inˈsan/
+adam|/aˈdam/
+kadın|/kaˈdɯn/
+erkek|/eɾˈkek/
+kişi|/kiˈʃi/
+herkes|/heɾˈkes/
+genç|/gentʃ/
+yaşlı|/jaʃˈlɯ/
+bay|/baj/
+bayan|/baˈjan/
+isim|/iˈsim/
+soyadı|/sojaˈdɯ/
+yaş|/jaʃ/
+doğum günü|/doˈum gyˈny/
+evli|/evˈli/
+bekar|/beˈkaɾ/
+arkadaşlık|/aɾkadaʃˈlɯk/
+tanışmak|/tanɯʃˈmak/
+memnun|/memˈnun/
+hoş geldiniz|/hoʃ geldiˈniz/
+vücut|/vyˈdʒut/
+baş|/baʃ/
+göz|/gœz/
+kulak|/kuˈlak/
+burun|/buˈɾun/
+ağız|/aˈɯz/
+diş|/diʃ/
+saç|/satʃ/
+alın|/aˈlɯn/
+el|/el/
+kol|/kol/
+parmak|/paɾˈmak/
+ayak|/aˈjak/
+bacak|/baˈdʒak/
+kalp|/kalp/
+sırt|/sɯɾt/
+karın|/kaˈɾɯn/
+boyun|/boˈjun/
+dil|/dil/
+kan|/kan/
+ev|/ev/
+oda|/oˈda/
+kapı|/kaˈpɯ/
+pencere|/pendʒeˈɾe/
+mutfak|/mutˈfak/
+banyo|/banˈjo/
+tuvalet|/tuvaˈlet/
+yatak|/jaˈtak/
+masa|/ˈmasa/
+sandalye|/sandalˈje/
+koltuk|/kolˈtuk/
+dolap|/doˈlap/
+duvar|/duˈvaɾ/
+kat|/kat/
+bahçe|/bahˈtʃe/
+anahtar|/anahˈtaɾ/
+lamba|/ˈlamba/
+halı|/haˈlɯ/
+ayna|/ajˈna/
+apartman|/apaɾtˈman/
+yemek|/jeˈmek/
+ekmek|/ekˈmek/
+su|/su/
+çay|/tʃaj/
+kahve|/ˈkahve/
+süt|/syt/
+et|/et/
+tavuk|/taˈvuk/
+balık|/baˈlɯk/
+pirinç|/piˈɾintʃ/
+pilav|/piˈlav/
+çorba|/tʃoɾˈba/
+yumurta|/jumuɾˈta/
+peynir|/pejˈniɾ/
+şeker|/ʃeˈkeɾ/
+tuz|/tuz/
+yağ|/jaː/
+meyve|/mejˈve/
+sebze|/sebˈze/
+kahvaltı|/kahvalˈtɯ/
+elma|/elˈma/
+armut|/aɾˈmut/
+üzüm|/yˈzym/
+portakal|/poɾˈtakal/
+muz|/muz/
+karpuz|/kaɾˈpuz/
+kavun|/kaˈvun/
+domates|/doˈmates/
+patates|/paˈtates/
+soğan|/soˈan/
+havuç|/haˈvutʃ/
+salatalık|/salataˈlɯk/
+salata|/salaˈta/
+meyve suyu|/mejˈve suˈju/
+öğle yemeği|/œːˈle jemeˈi/
+akşam yemeği|/akˈʃam jemeˈi/
+tatlı|/tatˈlɯ/
+acı|/aˈdʒɯ/
+sıcak|/sɯˈdʒak/
+soğuk|/soˈuk/
+zaman|/zaˈman/
+saat|/saˈat/
+dakika|/dakiˈka/
+saniye|/saniˈje/
+gün|/gyn/
+hafta|/hafˈta/
+ay|/aj/
+yıl|/jɯl/
+sabah|/saˈbah/
+öğle|/œːˈle/
+akşam|/akˈʃam/
+gece|/geˈdʒe/
+hafta sonu|/hafˈta soˈnu/
+erken|/eɾˈken/
+geç|/getʃ/
+yarım|/jaˈɾɯm/
+çeyrek|/tʃejˈɾek/
+her|/heɾ/
+gelecek|/geleˈdʒek/
+geçen|/geˈtʃen/
+pazartesi|/pazaɾteˈsi/
+salı|/saˈlɯ/
+çarşamba|/tʃaɾʃamˈba/
+perşembe|/peɾʃemˈbe/
+cuma|/dʒuˈma/
+cumartesi|/dʒumaɾteˈsi/
+pazar|/paˈzaɾ/
+mevsim|/mevˈsim/
+ilkbahar|/ilkbaˈhaɾ/
+yaz|/jaz/
+sonbahar|/sonbaˈhaɾ/
+kış|/kɯʃ/
+hava|/haˈva/
+güneş|/gyˈneʃ/
+yağmur|/jaːˈmuɾ/
+kar|/kaɾ/
+rüzgar|/ɾyzˈgaɾ/
+bulut|/buˈlut/
+sıcaklık|/sɯdʒakˈlɯk/
+derece|/deɾeˈdʒe/
+ocak|/oˈdʒak/
+şubat|/ʃuˈbat/
+mart|/maɾt/
+nisan|/niˈsan/
+mayıs|/maˈjɯs/
+haziran|/haziˈɾan/
+temmuz|/temˈmuz/
+ağustos|/ausˈtos/
+eylül|/ejˈlyl/
+ekim|/eˈkim/
+kasım|/kaˈsɯm/
+aralık|/aɾaˈlɯk/
+tarih|/taˈɾih/
+takvim|/takˈvim/
+bayram|/bajˈɾam/
+tatil|/taˈtil/
+doğmak|/doːˈmak/
+ilk|/ilk/
+son|/son/
+yeniden|/jeniˈden/
+olmak|/olˈmak/
+yapmak|/japˈmak/
+etmek|/etˈmek/
+gelmek|/gelˈmek/
+gitmek|/gitˈmek/
+vermek|/veɾˈmek/
+almak|/alˈmak/
+bilmek|/bilˈmek/
+görmek|/gœɾˈmek/
+demek|/deˈmek/
+söylemek|/sœjleˈmek/
+istemek|/isteˈmek/
+bakmak|/bakˈmak/
+çıkmak|/tʃɯkˈmak/
+girmek|/giɾˈmek/
+kalmak|/kalˈmak/
+başlamak|/baʃlaˈmak/
+bitmek|/bitˈmek/
+sevmek|/sevˈmek/
+anlamak|/anlaˈmak/
+pişirmek|/piʃiɾˈmek/
+içmek|/itʃˈmek/
+uyumak|/ujuˈmak/
+kalkmak|/kalkˈmak/
+oturmak|/otuɾˈmak/
+yürümek|/jyɾyˈmek/
+koşmak|/koʃˈmak/
+okumak|/okuˈmak/
+yazmak|/jazˈmak/
+konuşmak|/konuʃˈmak/
+dinlemek|/dinleˈmek/
+duymak|/dujˈmak/
+öğrenmek|/œːɾenˈmek/
+öğretmek|/œːɾetˈmek/
+çalışmak|/tʃalɯʃˈmak/
+oynamak|/ojnaˈmak/
+beklemek|/bekleˈmek/
+açmak|/atʃˈmak/
+kapatmak|/kapatˈmak/
+yaşamak|/jaʃaˈmak/
+şehir|/ʃeˈhiɾ/
+köy|/kœj/
+ülke|/ylˈke/
+sokak|/soˈkak/
+cadde|/dʒadˈde/
+yol|/jol/
+köprü|/kœpˈɾy/
+park|/paɾk/
+meydan|/mejˈdan/
+mahalle|/mahalˈle/
+bina|/biˈna/
+okul|/oˈkul/
+üniversite|/yniveɾsiˈte/
+hastane|/hastaˈne/
+eczane|/edʒzaˈne/
+banka|/ˈbanka/
+otel|/oˈtel/
+restoran|/ɾestoˈɾan/
+cami|/dʒaˈmi/
+müze|/myˈze/
+araba|/aɾaˈba/
+otobüs|/ˈotobys/
+tren|/tɾen/
+uçak|/uˈtʃak/
+taksi|/ˈtaksi/
+metro|/ˈmetɾo/
+gemi|/geˈmi/
+bisiklet|/bisikˈlet/
+durak|/duˈɾak/
+istasyon|/istasˈjon/
+havalimanı|/havalimaˈnɯ/
+bilet|/biˈlet/
+yolcu|/jolˈdʒu/
+şoför|/ʃoˈfœɾ/
+binmek|/binˈmek/
+inmek|/inˈmek/
+sürmek|/syɾˈmek/
+yolculuk|/joldʒuˈluk/
+seyahat|/sejaˈhat/
+gezmek|/gezˈmek/
+sağ|/saː/
+sol|/sol/
+düz|/dyz/
+ileri|/ileˈɾi/
+geri|/geˈɾi/
+yukarı|/jukaˈɾɯ/
+aşağı|/aʃaˈɯ/
+iç|/itʃ/
+dış|/dɯʃ/
+ön|/œn/
+arka|/aɾˈka/
+yan|/jan/
+üst|/yst/
+alt|/alt/
+ara|/aˈɾa/
+orta|/oɾˈta/
+karşı|/ˈkaɾʃɯ/
+yakın|/jaˈkɯn/
+uzak|/uˈzak/
+köşe|/kœˈʃe/
+renk|/ɾenk/
+beyaz|/beˈjaz/
+siyah|/siˈjah/
+kara|/kaˈɾa/
+kırmızı|/kɯɾmɯˈzɯ/
+mavi|/maˈvi/
+yeşil|/jeˈʃil/
+sarı|/saˈɾɯ/
+turuncu|/tuɾunˈdʒu/
+mor|/moɾ/
+pembe|/pemˈbe/
+kahverengi|/kahveɾenˈgi/
+gri|/gɾi/
+açık|/aˈtʃɯk/
+koyu|/koˈju/
+parlak|/paɾˈlak/
+renkli|/ɾenkˈli/
+boya|/boˈja/
+boyamak|/bojaˈmak/
+gökyüzü|/gœkjyˈzy/
+giysi|/gijˈsi/
+elbise|/elbiˈse/
+gömlek|/gœmˈlek/
+pantolon|/pantoˈlon/
+etek|/eˈtek/
+ceket|/dʒeˈket/
+mont|/mont/
+ayakkabı|/ajakkaˈbɯ/
+çorap|/tʃoˈɾap/
+şapka|/ʃapˈka/
+eldiven|/eldiˈven/
+kazak|/kaˈzak/
+tişört|/tiˈʃœɾt/
+çanta|/tʃanˈta/
+cep|/dʒep/
+giymek|/gijˈmek/
+çıkarmak|/tʃɯkaɾˈmak/
+beden|/beˈden/
+moda|/moˈda/
+yakışmak|/jakɯʃˈmak/
+para|/paˈɾa/
+fiyat|/fiˈjat/
+ucuz|/uˈdʒuz/
+pahalı|/pahaˈlɯ/
+dükkan|/dykˈkan/
+market|/maɾˈket/
+çarşı|/tʃaɾˈʃɯ/
+satmak|/satˈmak/
+satın almak|/saˈtɯn alˈmak/
+ödemek|/œdeˈmek/
+lira|/liˈɾa/
+kuruş|/kuˈɾuʃ/
+indirim|/indiˈɾim/
+kasa|/kaˈsa/
+fiş|/fiʃ/
+müşteri|/myʃteˈɾi/
+satıcı|/satɯˈdʒɯ/
+alışveriş|/alɯʃveˈɾiʃ/
+kilo|/kiˈlo/
+tane|/taˈne/
+iş|/iʃ/
+meslek|/mesˈlek/
+doktor|/dokˈtoɾ/
+diş hekimi|/diʃ hekiˈmi/
+hemşire|/hemʃiˈɾe/
+mühendis|/myhenˈdis/
+avukat|/avuˈkat/
+polis|/poˈlis/
+aşçı|/aʃˈtʃɯ/
+garson|/gaɾˈson/
+işçi|/iʃˈtʃi/
+patron|/patˈɾon/
+memur|/meˈmuɾ/
+çiftçi|/tʃiftˈtʃi/
+sanatçı|/sanatˈtʃɯ/
+yazar|/jaˈzaɾ/
+ofis|/oˈfis/
+şirket|/ʃiɾˈket/
+maaş|/maˈaʃ/
+iş yeri|/iʃ jeˈɾi/
+ders|/deɾs/
+sınıf|/sɯˈnɯf/
+kitap|/kiˈtap/
+defter|/defˈteɾ/
+kalem|/kaˈlem/
+kurşun kalem|/kuɾˈʃun kaˈlem/
+silgi|/silˈgi/
+tahta|/tahˈta/
+soru|/soˈɾu/
+cevap|/dʒeˈvap/
+sınav|/sɯˈnav/
+ödev|/œˈdev/
+not|/not/
+dilbilgisi|/dilbilgiˈsi/
+kelime|/keliˈme/
+cümle|/dʒymˈle/
+harf|/haɾf/
+sayfa|/sajˈfa/
+eğitim|/eiˈtim/
+bilgi|/bilˈgi/
+uzun|/uˈzun/
+kısa|/kɯˈsa/
+yüksek|/jykˈsek/
+alçak|/alˈtʃak/
+geniş|/geˈniʃ/
+dar|/daɾ/
+ağır|/aˈɯɾ/
+hafif|/haˈfif/
+kalın|/kaˈlɯn/
+ince|/inˈdʒe/
+hızlı|/hɯzˈlɯ/
+yavaş|/jaˈvaʃ/
+kolay|/koˈlaj/
+zor|/zoɾ/
+temiz|/teˈmiz/
+kirli|/kiɾˈli/
+dolu|/doˈlu/
+boş|/boʃ/
+doğru|/doːˈɾu/
+yanlış|/janˈlɯʃ/
+mutlu|/mutˈlu/
+üzgün|/yzˈgyn/
+yorgun|/joɾˈgun/
+hasta|/hasˈta/
+aç|/atʃ/
+tok|/tok/
+zengin|/zenˈgin/
+fakir|/faˈkiɾ/
+akıllı|/akɯlˈlɯ/
+tembel|/temˈbel/
+çalışkan|/tʃalɯʃˈkan/
+nazik|/naˈzik/
+sakin|/saˈkin/
+mutlaka|/mutlaˈka/
+önemli|/œnemˈli/
+farklı|/faɾkˈlɯ/
+aynı|/ajˈnɯ/
+gerçek|/geɾˈtʃek/
+özel|/œˈzel/
+tehlikeli|/tehlikeˈli/
+hayvan|/hajˈvan/
+köpek|/kœˈpek/
+kedi|/keˈdi/
+at|/at/
+inek|/iˈnek/
+koyun|/koˈjun/
+keçi|/keˈtʃi/
+kuş|/kuʃ/
+tavşan|/tavˈʃan/
+aslan|/asˈlan/
+ayı|/aˈjɯ/
+kurt|/kuɾt/
+fare|/faˈɾe/
+yılan|/jɯˈlan/
+eşek|/eˈʃek/
+deve|/deˈve/
+böcek|/bœˈdʒek/
+arı|/aˈɾɯ/
+tilki|/tilˈki/
+horoz|/hoˈɾoz/
+doğa|/doˈa/
+dağ|/daː/
+deniz|/deˈniz/
+göl|/gœl/
+nehir|/neˈhiɾ/
+orman|/oɾˈman/
+ağaç|/aˈatʃ/
+çiçek|/tʃiˈtʃek/
+çimen|/tʃiˈmen/
+taş|/taʃ/
+toprak|/topˈɾak/
+kum|/kum/
+ateş|/aˈteʃ/
+ışık|/ɯˈʃɯk/
+yıldız|/jɯlˈdɯz/
+dünya|/dynˈja/
+ada|/aˈda/
+çöl|/tʃœl/
+sahil|/saˈhil/
+yaprak|/japˈɾak/
+sevgi|/sevˈgi/
+aşk|/aʃk/
+mutluluk|/mutluˈluk/
+korku|/koɾˈku/
+öfke|/œfˈke/
+umut|/uˈmut/
+merak|/meˈɾak/
+korkmak|/koɾkˈmak/
+gülmek|/gylˈmek/
+ağlamak|/aːlaˈmak/
+üzülmek|/yzylˈmek/
+sevinmek|/sevinˈmek/
+kızmak|/kɯzˈmak/
+özlemek|/œzleˈmek/
+hissetmek|/hissetˈmek/
+beğenmek|/beenˈmek/
+nefret etmek|/nefˈɾet etˈmek/
+endişe|/endiˈʃe/
+heyecan|/hejeˈdʒan/
+rahat|/ɾaˈhat/
+uyanmak|/ujanˈmak/
+yıkamak|/jɯkaˈmak/
+yıkanmak|/jɯkanˈmak/
+temizlemek|/temizleˈmek/
+hazırlamak|/hazɯɾlaˈmak/
+giyinmek|/gijinˈmek/
+dinlenmek|/dinlenˈmek/
+alışmak|/alɯʃˈmak/
+taramak|/taɾaˈmak/
+fırçalamak|/fɯɾtʃalaˈmak/
+ütülemek|/ytyleˈmek/
+dönmek|/dœnˈmek/
+getirmek|/getiɾˈmek/
+götürmek|/gœtyɾˈmek/
+koymak|/kojˈmak/
+bulmak|/bulˈmak/
+kaybetmek|/kajbetˈmek/
+aramak|/aɾaˈmak/
+unutmak|/unutˈmak/
+hatırlamak|/hatɯɾlaˈmak/
+telefon|/teˈlefon/
+bilgisayar|/bilgisaˈjaɾ/
+internet|/ˈinteɾnet/
+mesaj|/meˈsaʒ/
+e-posta|/e posˈta/
+haber|/haˈbeɾ/
+televizyon|/televizˈjon/
+radyo|/ˈɾadjo/
+fotoğraf|/fotoːˈɾaf/
+video|/ˈvideo/
+şifre|/ʃifˈɾe/
+uygulama|/ujgulaˈma/
+ekran|/ekˈɾan/
+göndermek|/gœndeɾˈmek/
+indirmek|/indiɾˈmek/
+paylaşmak|/pajlaʃˈmak/
+yazılım|/jazɯˈlɯm/
+sosyal medya|/sosˈjal medˈja/
+şarj|/ʃaɾʒ/
+cevaplamak|/dʒevaplaˈmak/
+şey|/ʃej/
+yer|/jeɾ/
+kendi|/kenˈdi/
+başka|/baʃˈka/
+diğer|/diˈeɾ/
+daha|/daˈha/
+en|/en/
+sadece|/ˈsadedʒe/
+artık|/ˈaɾtɯk/
+hiç|/hitʃ/
+bile|/ˈbile/
+kadar|/ˈkadaɾ/
+göre|/ˈgœɾe/
+gerek|/geˈɾek/
+lazım|/laˈzɯm/
+biraz|/biˈɾaz/
+hemen|/ˈhemen/
+yine|/ˈjine/
+tekrar|/tekˈɾaɾ/
+zaten|/ˈzaten/
+çünkü|/ˈtʃynky/
+eğer|/eˈeɾ/
+veya|/veˈja/
+ya da|/ja da/
+fakat|/ˈfakat/
+ancak|/ˈandʒak/
+ki|/ki/
+böyle|/ˈbœjle/
+öyle|/ˈœjle/
+şöyle|/ˈʃœjle/
+bütün|/byˈtyn/
+tüm|/tym/
+bazı|/baˈzɯ/
+birkaç|/biɾˈkatʃ/
+çoğu|/tʃoˈu/
+fazla|/fazˈla/
+tam|/tam/
+aslında|/ˈaslɯnda/
+henüz|/ˈhenyz/
+gerçekten|/geɾˈtʃekten/
+sağlık|/saːˈlɯk/
+hastalık|/hastaˈlɯk/
+ilaç|/iˈlatʃ/
+ağrı|/aːˈɾɯ/
+hap|/hap/
+grip|/gɾip/
+öksürük|/œksyˈɾyk/
+nezle|/nezˈle/
+yara|/jaˈɾa/
+muayene|/muajeˈne/
+randevu|/ɾandeˈvu/
+ambulans|/ambuˈlans/
+ağrımak|/aːɾɯˈmak/
+iyileşmek|/ijileʃˈmek/
+geçmiş olsun|/getʃˈmiʃ olˈsun/
+sağlıklı|/saːlɯkˈlɯ/
+dinlenme|/dinlenˈme/
+uyku|/ujˈku/
+spor|/spoɾ/
+vitamin|/vitaˈmin/
+kafe|/ˈkafe/
+menü|/meˈny/
+hesap|/heˈsap/
+sipariş|/sipaˈɾiʃ/
+tabak|/taˈbak/
+bardak|/baɾˈdak/
+fincan|/finˈdʒan/
+çatal|/tʃaˈtal/
+kaşık|/kaˈʃɯk/
+bıçak|/bɯˈtʃak/
+peçete|/petʃeˈte/
+lezzetli|/lezzetˈli/
+afiyet olsun|/afiˈjet olˈsun/
+içecek|/itʃeˈdʒek/
+börek|/bœˈɾek/
+dondurma|/donduɾˈma/
+pasta|/pasˈta/
+kebap|/keˈbap/
+ayran|/ajˈɾan/
+bahşiş|/bahˈʃiʃ/
+futbol|/ˈfutbol/
+top|/top/
+takım|/taˈkɯm/
+oyun|/oˈjun/
+maç|/matʃ/
+kazanmak|/kazanˈmak/
+yüzmek|/jyzˈmek/
+dans|/dans/
+müzik|/myˈzik/
+şarkı|/ʃaɾˈkɯ/
+film|/film/
+sinema|/ˈsinema/
+tiyatro|/tiˈjatɾo/
+konser|/konˈseɾ/
+hobi|/hoˈbi/
+resim|/ɾeˈsim/
+boş zaman|/boʃ zaˈman/
+eğlence|/eːlenˈdʒe/
+eğlenmek|/eːlenˈmek/
+yarışma|/jaɾɯʃˈma/
+pasaport|/pasaˈpoɾt/
+vize|/viˈze/
+bavul|/baˈvul/
+rezervasyon|/ɾezeɾvasˈjon/
+tur|/tuɾ/
+resepsiyon|/ɾesepsiˈjon/
+harita|/haɾiˈta/
+turist|/tuˈɾist/
+rehber|/ɾehˈbeɾ/
+deniz kenarı|/deˈniz kenaˈɾɯ/
+plaj|/plaʒ/
+manzara|/manzaˈɾa/
+hediye|/hediˈje/
+hatıra|/hatɯˈɾa/
+fotoğraf çekmek|/fotoːˈɾaf tʃekˈmek/
+otogar|/otoˈgaɾ/
+konaklama|/konaklaˈma/
+yabancı|/jabanˈdʒɯ/
+gümrük|/gymˈɾyk/
+döviz|/dœˈviz/
+düşünmek|/dyʃynˈmek/
+inanmak|/inanˈmak/
+sanmak|/sanˈmak/
+sormak|/soɾˈmak/
+cevap vermek|/dʒeˈvap veɾˈmek/
+anlatmak|/anlatˈmak/
+göstermek|/gœsteɾˈmek/
+yardım etmek|/jaɾˈdɯm etˈmek/
+denemek|/deneˈmek/
+karar vermek|/kaˈɾaɾ veɾˈmek/
+seçmek|/setʃˈmek/
+değiştirmek|/deiʃtiɾˈmek/
+değişmek|/deiʃˈmek/
+kullanmak|/kullanˈmak/
+tanımak|/tanɯˈmak/
+benzemek|/benzeˈmek/
+bırakmak|/bɯɾakˈmak/
+taşımak|/taʃɯˈmak/
+tutmak|/tutˈmak/
+çekmek|/tʃekˈmek/
+düşmek|/dyʃˈmek/
+atmak|/atˈmak/
+kesmek|/kesˈmek/
+kırmak|/kɯɾˈmak/
+kırılmak|/kɯɾɯlˈmak/
+yapılmak|/japɯlˈmak/
+bulunmak|/bulunˈmak/
+geçmek|/getʃˈmek/
+ulaşmak|/ulaʃˈmak/
+varmak|/vaɾˈmak/
+gülümsemek|/gylymseˈmek/
+izlemek|/izleˈmek/
+seyretmek|/sejɾetˈmek/
+yanmak|/janˈmak/
+kaçmak|/katʃˈmak/
+saklamak|/saklaˈmak/
+korumak|/koɾuˈmak/
+durmak|/duɾˈmak/
+devam etmek|/deˈvam etˈmek/
+bitirmek|/bitiɾˈmek/
+eşya|/eʃˈja/
+buzdolabı|/buzdolaˈbɯ/
+fırın|/fɯˈɾɯn/
+ütü|/yˈty/
+çamaşır makinesi|/tʃamaˈʃɯɾ makineˈsi/
+süpürge|/sypyɾˈge/
+yastık|/jasˈtɯk/
+battaniye|/battaniˈje/
+havlu|/havˈlu/
+sabun|/saˈbun/
+diş fırçası|/diʃ fɯɾtʃaˈsɯ/
+tencere|/tendʒeˈɾe/
+tava|/taˈva/
+çaydanlık|/tʃajdanˈlɯk/
+kutu|/kuˈtu/
+şişe|/ʃiˈʃe/
+poşet|/poˈʃet/
+çöp|/tʃœp/
+priz|/pɾiz/
+perde|/peɾˈde/
+postane|/postaˈne/
+mektup|/mekˈtup/
+paket|/paˈket/
+adres|/adˈɾes/
+polis karakolu|/poˈlis kaɾakoˈlu/
+belediye|/belediˈje/
+kütüphane|/kytyphaˈne/
+alışveriş merkezi|/alɯʃveˈɾiʃ meɾkeˈzi/
+fırıncı|/fɯɾɯnˈdʒɯ/
+kuaför|/kuaˈfœɾ/
+berber|/beɾˈbeɾ/
+benzinlik|/benzinˈlik/
+otopark|/otoˈpaɾk/
+trafik|/tɾaˈfik/
+trafik ışığı|/tɾaˈfik ɯʃɯˈɯ/
+yaya|/jaˈja/
+kaldırım|/kaldɯˈɾɯm/
+merkez|/meɾˈkez/
+semt|/semt/
+kuyruk|/kujˈɾuk/
+şu an|/ʃu an/
+o zaman|/o zaˈman/
+bu sabah|/bu saˈbah/
+bu akşam|/bu akˈʃam/
+her gün|/heɾ gyn/
+genellikle|/genellikˈle/
+sık sık|/sɯk sɯk/
+nadiren|/nadiˈɾen/
+hiçbir zaman|/ˈhitʃbiɾ zaˈman/
+bir gün|/biɾ gyn/
+sonunda|/sonunˈda/
+başında|/baʃɯnˈda/
+hâlâ|/haːˈlaː/
+şimdiden|/ʃimdiˈden/
+yakında|/jakɯnˈda/
+az önce|/az ˈœndʒe/
+uzun zaman|/uˈzun zaˈman/
+süre|/syˈɾe/
+an|/an/
+dönem|/dœˈnem/
+yarısı|/jaɾɯˈsɯ/
+çift|/tʃift/
+parça|/paɾˈtʃa/
+miktar|/mikˈtaɾ/
+metre|/metˈɾe/
+kilometre|/kilometˈɾe/
+litre|/litˈɾe/
+gram|/gɾam/
+ölçü|/œlˈtʃy/
+ölçmek|/œltʃˈmek/
+artmak|/aɾtˈmak/
+azalmak|/azalˈmak/
+toplam|/topˈlam/
+hepsi|/hepˈsi/
+hiçbiri|/hitʃbiˈɾi/
+birçok|/biɾˈtʃok/
+yeterli|/jeteɾˈli/
+eksik|/ekˈsik/
+fazladan|/fazlaˈdan/
+milyon|/milˈjon/
+kültür|/kylˈtyɾ/
+gelenek|/geleˈnek/
+din|/din/
+dua|/duˈa/
+namaz|/naˈmaz/
+oruç|/oˈɾutʃ/
+Ramazan|/ɾamaˈzan/
+Kurban Bayramı|/kuɾˈban bajɾaˈmɯ/
+düğün|/dyˈyn/
+nişan|/niˈʃan/
+misafir|/misaˈfiɾ/
+davet|/daˈvet/
+davet etmek|/daˈvet etˈmek/
+kutlamak|/kutlaˈmak/
+tebrik ederim|/tebˈɾik edeˈɾim/
+ezan|/eˈzan/
+millet|/milˈlet/
+halk|/halk/
+Türk|/tyɾk/
+Özbek|/œzˈbek/
+Türkiye|/ˈtyɾkije/
+Özbekistan|/œzbeˈkistan/
+Türkçe|/tyɾkˈtʃe/
+Özbekçe|/œzbekˈtʃe/
+İngilizce|/ingilizˈdʒe/
+Rusça|/ɾusˈtʃa/
+Arapça|/aɾapˈtʃa/
+Almanya|/alˈmanja/
+Rusya|/ˈɾusja/
+Amerika|/aˈmeɾika/
+İstanbul|/isˈtanbul/
+Ankara|/ˈankaɾa/
+Taşkent|/ˈtaʃkent/
+Semerkant|/ˈsemeɾkant/
+başkent|/baʃˈkent/
+sınır|/sɯˈnɯɾ/
+devlet|/devˈlet/
+vatandaş|/vatanˈdaʃ/
+yabancı dil|/jabanˈdʒɯ dil/
+çevirmek|/tʃeviɾˈmek/
+şekil|/ʃeˈkil/
+yuvarlak|/juvaɾˈlak/
+kare|/kaˈɾe/
+demir|/deˈmiɾ/
+altın|/alˈtɯn/
+gümüş|/gyˈmyʃ/
+cam|/dʒam/
+kağıt|/kaˈɯt/
+plastik|/plasˈtik/
+ahşap|/ahˈʃap/
+pamuk|/paˈmuk/
+ipek|/iˈpek/
+yumuşak|/jumuˈʃak/
+sert|/seɾt/
+keskin|/kesˈkin/
+düzgün|/dyzˈgyn/
+eğri|/eːˈɾi/
+derin|/deˈɾin/
+sığ|/sɯː/
+taze|/taˈze/
+özür dilerim|/œˈzyɾ dileˈɾim/
+affedersiniz|/afˈfedeɾsiniz/
+pardon|/paɾˈdon/
+rica ederim|/ɾiˈdʒa edeˈɾim/
+görüşürüz|/gœɾyʃyˈɾyz/
+hoşça kal|/hoʃˈtʃa kal/
+güle güle|/gyˈle gyˈle/
+iyi geceler|/iˈji gedʒeˈleɾ/
+iyi günler|/iˈji gynˈleɾ/
+kolay gelsin|/koˈlaj gelˈsin/
+buyurun|/ˈbujuɾun/
+peki|/ˈpeki/
+tabii|/ˈtabii/
+maalesef|/maˈalesef/
+inşallah|/inˈʃallah/
+maşallah|/maˈʃallah/
+hadi|/ˈhadi/
+aferin|/ˈafeɾin/
+anladım|/anlaˈdɯm/
+bilmiyorum|/bilmijoˈɾum/
+çalışan|/tʃalɯˈʃan/
+işsiz|/iʃˈsiz/
+iş bulmak|/iʃ bulˈmak/
+başvuru|/baʃvuˈɾu/
+toplantı|/toplanˈtɯ/
+proje|/pɾoˈʒe/
+görev|/gœˈɾev/
+plan|/plan/
+vergi|/veɾˈgi/
+kredi kartı|/kɾeˈdi kaɾˈtɯ/
+nakit|/naˈkit/
+borç|/boɾtʃ/
+fatura|/fatuˈɾa/
+kira|/kiˈɾa/
+kiralamak|/kiɾalaˈmak/
+harcamak|/haɾdʒaˈmak/
+biriktirmek|/biɾiktiɾˈmek/
+ekonomi|/ekonoˈmi/
+ticaret|/tidʒaˈɾet/
+pazarlık|/pazaɾˈlɯk/
+sağlamak|/saːlaˈmak/
+oluşmak|/oluʃˈmak/
+kurmak|/kuɾˈmak/
+yetişmek|/jetiʃˈmek/
+büyümek|/byjyˈmek/
+ölmek|/œlˈmek/
+öldürmek|/œldyɾˈmek/
+izin vermek|/iˈzin veɾˈmek/
+söz vermek|/sœz veɾˈmek/
+kontrol etmek|/kontˈɾol etˈmek/
+hazır|/haˈzɯɾ/
+acele etmek|/adʒeˈle etˈmek/
+geç kalmak|/getʃ kalˈmak/
+evlenmek|/evlenˈmek/
+taşınmak|/taʃɯnˈmak/
+şaşırmak|/ʃaʃɯɾˈmak/
+utanmak|/utanˈmak/
+merak etmek|/meˈɾak etˈmek/
+ilgilenmek|/ilgilenˈmek/
+tanıştırmak|/tanɯʃtɯɾˈmak/
+hayat|/haˈjat/
+ölüm|/œˈlym/
+durum|/duˈɾum/
+fikir|/fiˈkiɾ/
+düşünce|/dyʃynˈdʒe/
+konu|/koˈnu/
+sorun|/soˈɾun/
+çözüm|/tʃœˈzym/
+neden olmak|/neˈden olˈmak/
+sebep|/seˈbep/
+sonuç|/soˈnutʃ/
+amaç|/aˈmatʃ/
+yardım|/jaɾˈdɯm/
+hata|/haˈta/
+şans|/ʃans/
+fırsat|/fɯɾˈsat/
+haklı|/hakˈlɯ/
+hak|/hak/
+kural|/kuˈɾal/
+örnek|/œɾˈnek/
+olarak|/olaˈɾak/
+arasında|/aɾasɯnˈda/
+hakkında|/hakkɯnˈda/
+yerine|/jeɾiˈne/
+rağmen|/ɾaːˈmen/
+beri|/beˈɾi/
+boyunca|/bojunˈdʒa/
+karşın|/kaɾˈʃɯn/
+dolayı|/ˈdolajɯ/
+sayesinde|/sajesinˈde/
+birlikte|/ˈbiɾlikte/
+beraber|/beˈɾabeɾ/
+yalnız|/ˈjalnɯz/
+ayrıca|/ajɾɯˈdʒa/
+özellikle|/œˈzellikle/
+yani|/ˈjani/
+mesela|/meˈsela/
+örneğin|/œɾneˈin/
+kesinlikle|/ˈkesinlikle/
+galiba|/gaˈliba/
+kabul etmek|/kaˈbul etˈmek/
+sahip|/saˈhip/
+kimse|/kimˈse/
+takip etmek|/taˈkip etˈmek/
+dikkat|/dikˈkat/
+bence|/benˈdʒe/
+pek|/pek/
+yoksa|/jokˈsa/
+niye|/niˈje/
+oldukça|/oldukˈtʃa/
+ait|/aˈit/
+bağlı|/baːˈlɯ/
+destek|/desˈtek/
+ses|/ses/
+fark|/faɾk/
+uygun|/ujˈgun/
+ayrı|/ajˈɾɯ/
+sürekli|/syɾekˈli/
+hareket|/haɾeˈket/
+sıra|/sɯˈɾa/
+harika|/haɾiˈka/
+mükemmel|/mykemˈmel/
+ciddi|/dʒidˈdi/
+temel|/teˈmel/
+acaba|/adʒaˈba/
+sanırım|/sanɯˈɾɯm/
+zorunda|/zoɾunˈda/
+değer|/deˈeɾ/
+mümkün|/mymˈkyn/
+ziyaret etmek|/zijaˈɾet etˈmek/
+güç|/gytʃ/
+güçlü|/gytʃˈly/
+savaş|/saˈvaʃ/
+barış|/baˈɾɯʃ/
+hizmet|/hizˈmet/
+ünlü|/ynˈly/
+başarılı|/baʃaɾɯˈlɯ/
+belli|/belˈli/
+sanki|/sanˈki/
+herhangi|/heɾhanˈgi/
+yaklaşık|/jaklaˈʃɯk/
+tamamen|/tamaˈmen/
+grup|/gɾup/
+genel|/geˈnel/
+ana|/aˈna/
+ikinci|/ikinˈdʒi/
+üçüncü|/ytʃynˈdʒy/
+çeşitli|/tʃeʃitˈli/
+normal|/noɾˈmal/
+resmi|/ɾesˈmi/
+günlük|/gynˈlyk/
+yıllık|/jɯlˈlɯk/
+canlı|/dʒanˈlɯ/
+doğal|/doˈal/
+uluslararası|/uluslaɾaɾaˈsɯ/
+milli|/milˈli/
+yerel|/jeˈɾel/
+toplum|/topˈlum/
+sosyal|/sosˈjal/
+siyasi|/sijaˈsi/
+anlam|/anˈlam/
+anlamına gelmek|/anlamɯˈna gelˈmek/
+fark etmek|/faɾk etˈmek/
+farketmez|/faɾketˈmez/
+öğrenim|/œːɾeˈnim/
+hayal|/haˈjal/
+hayal etmek|/haˈjal etˈmek/
+rüya|/ɾyˈja/
+düş|/dyʃ/
+planlamak|/planlaˈmak/
+tahmin etmek|/tahˈmin etˈmek/
+emin|/eˈmin/
+şüphe|/ʃypˈhe/
+kuşku|/kuʃˈku/
+inanç|/iˈnantʃ/
+fikir vermek|/fiˈkiɾ veɾˈmek/
+katılmak|/katɯlˈmak/
+karşılaştırmak|/kaɾʃɯlaʃtɯɾˈmak/
+açıklamak|/atʃɯklaˈmak/
+anımsamak|/anɯmsaˈmak/
+karakter|/kaɾakˈteɾ/
+kişilik|/kiʃiˈlik/
+cesur|/dʒeˈsuɾ/
+korkak|/koɾˈkak/
+dürüst|/dyˈɾyst/
+yalancı|/jalanˈdʒɯ/
+cömert|/dʒœˈmeɾt/
+cimri|/dʒimˈɾi/
+kibar|/kiˈbaɾ/
+kaba|/kaˈba/
+sabırlı|/sabɯɾˈlɯ/
+sabır|/saˈbɯɾ/
+neşeli|/neʃeˈli/
+ciddiyet|/dʒiddiˈjet/
+utangaç|/utanˈgatʃ/
+kıskanç|/kɯsˈkantʃ/
+inatçı|/inatˈtʃɯ/
+sevimli|/sevimˈli/
+komik|/koˈmik/
+sakar|/saˈkaɾ/
+boy|/boj/
+uzun boylu|/uˈzun bojˈlu/
+kısa boylu|/kɯˈsa bojˈlu/
+şişman|/ʃiʃˈman/
+zayıf|/zaˈjɯf/
+yakışıklı|/jakɯʃɯkˈlɯ/
+çirkin|/tʃiɾˈkin/
+sakal|/saˈkal/
+bıyık|/bɯˈjɯk/
+kel|/kel/
+kıvırcık|/kɯvɯɾˈdʒɯk/
+düz saçlı|/dyz satʃˈlɯ/
+sarışın|/saɾɯˈʃɯn/
+esmer|/esˈmeɾ/
+gözlük|/gœzˈlyk/
+görünmek|/gœɾynˈmek/
+görünüş|/gœɾyˈnyʃ/
+benzer|/benˈzeɾ/
+tanınmak|/tanɯnˈmak/
+fotoğraf makinesi|/fotoːˈɾaf makineˈsi/
+ev sahibi|/ev sahiˈbi/
+kiracı|/kiɾaˈdʒɯ/
+oturma odası|/otuɾˈma odaˈsɯ/
+yatak odası|/jaˈtak odaˈsɯ/
+salon|/saˈlon/
+balkon|/balˈkon/
+merdiven|/meɾdiˈven/
+asansör|/asanˈsœɾ/
+çatı|/tʃaˈtɯ/
+zemin|/zeˈmin/
+tavan|/taˈvan/
+bodrum|/bodˈɾum/
+ısıtma|/ɯsɯtˈma/
+klima|/kliˈma/
+musluk|/musˈluk/
+elektrik|/elektˈɾik/
+doğalgaz|/doalˈgaz/
+tamir etmek|/taˈmiɾ etˈmek/
+taşınma|/taʃɯnˈma/
+mobilya|/mobilˈja/
+tarif|/taˈɾif/
+malzeme|/malzeˈme/
+haşlamak|/haʃlaˈmak/
+kızartmak|/kɯzaɾtˈmak/
+kaynatmak|/kajnatˈmak/
+karıştırmak|/kaɾɯʃtɯɾˈmak/
+doğramak|/doːɾaˈmak/
+soymak|/sojˈmak/
+eklemek|/ekleˈmek/
+tatmak|/tatˈmak/
+un|/un/
+hamur|/haˈmuɾ/
+baharat|/bahaˈɾat/
+biber|/biˈbeɾ/
+sarımsak|/saɾɯmˈsak/
+limon|/liˈmon/
+bal|/bal/
+reçel|/ɾeˈtʃel/
+zeytin|/zejˈtin/
+mercimek|/meɾdʒiˈmek/
+kalabalık|/kalabaˈlɯk/
+gürültü|/gyɾylˈty/
+sessiz|/sesˈsiz/
+nüfus|/nyˈfus/
+mimari|/mimaˈɾi/
+tarihi|/taɾiˈhi/
+modern|/moˈdeɾn/
+gökdelen|/gœkdeˈlen/
+çevre|/tʃevˈɾe/
+temizlik|/temizˈlik/
+ulaşım|/ulaˈʃɯm/
+toplu taşıma|/topˈlu taʃɯˈma/
+belediye başkanı|/belediˈje baʃkaˈnɯ/
+mahalleli|/mahalleˈli/
+bölge|/bœlˈge/
+ilçe|/ilˈtʃe/
+il|/il/
+komşuluk|/komʃuˈluk/
+yaşam|/jaˈʃam/
+banliyö|/banliˈjœ/
+gezi|/geˈzi/
+tatil köyü|/taˈtil kœˈjy/
+kamp|/kamp/
+çadır|/tʃaˈdɯɾ/
+sırt çantası|/sɯɾt tʃantaˈsɯ/
+rota|/ɾoˈta/
+varış|/vaˈɾɯʃ/
+kalkış|/kalˈkɯʃ/
+gecikme|/gedʒikˈme/
+iptal|/ipˈtal/
+aktarma|/aktaɾˈma/
+pencere kenarı|/pendʒeˈɾe kenaˈɾɯ/
+koridor|/koɾiˈdoɾ/
+emniyet kemeri|/emniˈjet kemeˈɾi/
+pilot|/piˈlot/
+hostes|/hosˈtes/
+bagaj|/baˈgaʒ/
+kayıp|/kaˈjɯp/
+kaybolmak|/kajbolˈmak/
+macera|/madʒeˈɾa/
+hastalanmak|/hastalanˈmak/
+tedavi|/tedaˈvi/
+ameliyat|/ameliˈjat/
+reçete|/ɾetʃeˈte/
+iğne|/iːˈne/
+kırık|/kɯˈɾɯk/
+yanık|/jaˈnɯk/
+kanamak|/kanaˈmak/
+bulantı|/bulanˈtɯ/
+kusmak|/kusˈmak/
+baş dönmesi|/baʃ dœnmeˈsi/
+alerji|/aleɾˈʒi/
+tansiyon|/tansiˈjon/
+şeker hastası|/ʃeˈkeɾ hastaˈsɯ/
+sigara|/sigaˈɾa/
+zararlı|/zaɾaɾˈlɯ/
+faydalı|/fajdaˈlɯ/
+diyet|/diˈjet/
+kilo vermek|/kiˈlo veɾˈmek/
+kilo almak|/kiˈlo alˈmak/
+omuz|/oˈmuz/
+dirsek|/diɾˈsek/
+bilek|/biˈlek/
+diz|/diz/
+topuk|/toˈpuk/
+göğüs|/gœˈys/
+bel|/bel/
+mide|/miˈde/
+akciğer|/akdʒiˈeɾ/
+böbrek|/bœbˈɾek/
+beyin|/beˈjin/
+kemik|/keˈmik/
+kas|/kas/
+deri|/deˈɾi/
+tırnak|/tɯɾˈnak/
+kaş|/kaʃ/
+dudak|/duˈdak/
+çene|/tʃeˈne/
+yanak|/jaˈnak/
+nefes|/neˈfes/
+lise|/liˈse/
+ilkokul|/ilkoˈkul/
+fakülte|/fakylˈte/
+bölüm|/bœˈlym/
+öğrenci yurdu|/œːɾenˈdʒi juɾˈdu/
+burs|/buɾs/
+diploma|/diploˈma/
+mezun olmak|/meˈzun olˈmak/
+kaydolmak|/kajdolˈmak/
+devam|/deˈvam/
+başarı|/baʃaˈɾɯ/
+başarısız|/baʃaɾɯˈsɯz/
+ders çalışmak|/deɾs tʃalɯʃˈmak/
+ezberlemek|/ezbeɾleˈmek/
+tekrarlamak|/tekɾaɾlaˈmak/
+alıştırma|/alɯʃtɯɾˈma/
+sınıf arkadaşı|/sɯˈnɯf aɾkadaˈʃɯ/
+okuma|/okuˈma/
+yazma|/jazˈma/
+dinleme|/dinleˈme/
+iş arkadaşı|/iʃ aɾkadaˈʃɯ/
+müdür|/myˈdyɾ/
+yönetici|/jœnetiˈdʒi/
+sorumlu|/soɾumˈlu/
+deneyim|/deneˈjim/
+tecrübe|/tedʒɾyˈbe/
+yetenek|/jeteˈnek/
+kariyer|/kaɾiˈjeɾ/
+mülakat|/mylaˈkat/
+sözleşme|/sœzleʃˈme/
+izin|/iˈzin/
+emekli|/emekˈli/
+mesai|/mesaˈi/
+fazla mesai|/fazˈla mesaˈi/
+terfi|/teɾˈfi/
+istifa etmek|/istiˈfa etˈmek/
+işe almak|/iˈʃe alˈmak/
+kovmak|/kovˈmak/
+çalışma saatleri|/tʃalɯʃˈma saatleˈɾi/
+ekip|/eˈkip/
+hesap açmak|/heˈsap atʃˈmak/
+para çekmek|/paˈɾa tʃekˈmek/
+para yatırmak|/paˈɾa jatɯɾˈmak/
+bankamatik|/bankamaˈtik/
+faiz|/faˈiz/
+taksit|/takˈsit/
+bütçe|/bytˈtʃe/
+gelir|/geˈliɾ/
+gider|/giˈdeɾ/
+kazanç|/kaˈzantʃ/
+zarar|/zaˈɾaɾ/
+ucuzluk|/udʒuzˈluk/
+pahalılık|/pahalɯˈlɯk/
+bozuk para|/boˈzuk paˈɾa/
+cüzdan|/dʒyzˈdan/
+değerli|/deeɾˈli/
+zenginlik|/zenginˈlik/
+yoksulluk|/joksulˈluk/
+yatırım|/jatɯˈɾɯm/
+sigorta|/sigoɾˈta/
+konuşma|/konuʃˈma/
+sohbet|/sohˈbet/
+tartışmak|/taɾtɯʃˈmak/
+anlaşmak|/anlaʃˈmak/
+anlaşma|/anlaʃˈma/
+öneri|/œneˈɾi/
+önermek|/œneɾˈmek/
+istek|/isˈtek/
+rica etmek|/ɾiˈdʒa etˈmek/
+teşekkür etmek|/teʃekˈkyɾ etˈmek/
+özür|/œˈzyɾ/
+selam|/seˈlam/
+selamlamak|/selamlaˈmak/
+bağırmak|/baɯɾˈmak/
+fısıldamak|/fɯsɯldaˈmak/
+susmak|/susˈmak/
+şaka|/ʃaˈka/
+dedikodu|/dedikoˈdu/
+yalan|/jaˈlan/
+itiraf etmek|/itiˈɾaf etˈmek/
+iklim|/ikˈlim/
+fırtına|/fɯɾtɯˈna/
+sel|/sel/
+deprem|/depˈɾem/
+sis|/sis/
+kasırga|/kasɯɾˈga/
+gök gürültüsü|/gœk gyɾyltyˈsy/
+şimşek|/ʃimˈʃek/
+gökkuşağı|/gœkkuʃaˈɯ/
+nem|/nem/
+kuru|/kuˈɾu/
+ıslak|/ɯsˈlak/
+serin|/seˈɾin/
+ılık|/ɯˈlɯk/
+donmak|/donˈmak/
+erimek|/eɾiˈmek/
+buz|/buz/
+dalga|/dalˈga/
+vadi|/vaˈdi/
+tepe|/teˈpe/
+bitki|/bitˈki/
+tohum|/toˈhum/
+kök|/kœk/
+dal|/dal/
+gül|/gyl/
+lale|/laˈle/
+ot|/ot/
+buğday|/buːˈdaj/
+bahçıvan|/bahtʃɯˈvan/
+tarla|/taɾˈla/
+ekin|/eˈkin/
+toplamak|/toplaˈmak/
+sulamak|/sulaˈmak/
+kanat|/kaˈnat/
+tüy|/tyj/
+balina|/baliˈna/
+kartal|/kaɾˈtal/
+güvercin|/gyveɾˈdʒin/
+kaplumbağa|/kaplumbaˈa/
+maymun|/majˈmun/
+duygu|/dujˈgu/
+his|/his/
+yalnızlık|/jalnɯzˈlɯk/
+kıskançlık|/kɯskantʃˈlɯk/
+gurur|/guˈɾuɾ/
+utanç|/uˈtantʃ/
+pişman|/piʃˈman/
+memnuniyet|/memnuniˈjet/
+hayal kırıklığı|/haˈjal kɯɾɯklɯˈɯ/
+stres|/stɾes/
+sinirli|/siniɾˈli/
+endişelenmek|/endiʃelenˈmek/
+rahatlamak|/ɾahatlaˈmak/
+sakinleşmek|/sakinleʃˈmek/
+güvenmek|/gyvenˈmek/
+güven|/gyˈven/
+saygı|/sajˈgɯ/
+saygı duymak|/sajˈgɯ dujˈmak/
+özlem|/œzˈlem/
+huzur|/huˈzuɾ/
+akrabalık|/akɾabaˈlɯk/
+kuzen|/kuˈzen/
+yeğen|/jeˈen/
+torun|/toˈɾun/
+kayınvalide|/kajɯnvaliˈde/
+kayınpeder|/kajɯnpeˈdeɾ/
+gelin|/geˈlin/
+damat|/daˈmat/
+nişanlı|/niʃanˈlɯ/
+boşanmak|/boʃanˈmak/
+yetim|/jeˈtim/
+ikiz|/iˈkiz/
+evlat|/evˈlat/
+çocukluk|/tʃodʒukˈluk/
+gençlik|/gentʃˈlik/
+yaşlılık|/jaʃlɯˈlɯk/
+nesil|/neˈsil/
+soy|/soj/
+ebeveyn|/ebeˈvejn/
+bakım|/baˈkɯm/
+olay|/oˈlaj/
+gelişme|/geliʃˈme/
+kaza|/kaˈza/
+yangın|/janˈgɯn/
+haber vermek|/haˈbeɾ veɾˈmek/
+meydana gelmek|/mejdaˈna gelˈmek/
+olası|/olaˈsɯ/
+gerçekleşmek|/geɾtʃekleʃˈmek/
+tören|/tœˈɾen/
+katılımcı|/katɯlɯmˈdʒɯ/
+etkinlik|/etkinˈlik/
+festival|/festiˈval/
+kutlama|/kutlaˈma/
+yıl dönümü|/jɯl dœnyˈmy/
+tarihçi|/taɾihˈtʃi/
+dönüm noktası|/dœˈnym noktaˈsɯ/
+şans eseri|/ʃans eseˈɾi/
+tesadüf|/tesaˈdyf/
+sürpriz|/syɾpˈɾiz/
+beklenmedik|/beklenmeˈdik/
+cihaz|/dʒiˈhaz/
+makine|/makiˈne/
+teknoloji|/teknoloˈʒi/
+dijital|/diʒiˈtal/
+klavye|/klavˈje/
+yazıcı|/jazɯˈdʒɯ/
+dosya|/dosˈja/
+klasör|/klaˈsœɾ/
+kaydetmek|/kajdetˈmek/
+silmek|/silˈmek/
+yüklemek|/jykleˈmek/
+güncellemek|/gyndʒelleˈmek/
+çevrimiçi|/tʃevɾimiˈtʃi/
+bağlantı|/baːlanˈtɯ/
+ağ|/aː/
+site|/siˈte/
+kullanıcı|/kullanɯˈdʒɯ/
+giriş yapmak|/giˈɾiʃ japˈmak/
+yapay zeka|/jaˈpaj zeˈka/
+robot|/ɾoˈbot/
+yaklaşmak|/jaklaʃˈmak/
+anlaşılmak|/anlaʃɯlˈmak/
+bilinmek|/bilinˈmek/
+görüşmek|/gœɾyʃˈmek/
+buluşmak|/buluʃˈmak/
+karşılamak|/kaɾʃɯlaˈmak/
+uğurlamak|/uuɾlaˈmak/
+ayrılmak|/ajɾɯlˈmak/
+birleşmek|/biɾleʃˈmek/
+paylaşım|/pajlaˈʃɯm/
+katlamak|/katlaˈmak/
+asmak|/asˈmak/
+bağlamak|/baːlaˈmak/
+çözmek|/tʃœzˈmek/
+doldurmak|/dolduɾˈmak/
+boşaltmak|/boʃaltˈmak/
+itmek|/itˈmek/
+dökmek|/dœkˈmek/
+sarılmak|/saɾɯlˈmak/
+öpmek|/œpˈmek/
+yaratmak|/jaɾatˈmak/
+üretmek|/yɾetˈmek/
+geliştirmek|/geliʃtiɾˈmek/
+gelişmek|/geliʃˈmek/
+artırmak|/aɾtɯɾˈmak/
+azaltmak|/azaltˈmak/
+önlemek|/œnleˈmek/
+engellemek|/engelleˈmek/
+desteklemek|/destekleˈmek/
+etkilemek|/etkileˈmek/
+etki|/etˈki/
+yönetmek|/jœnetˈmek/
+düzenlemek|/dyzenleˈmek/
+hazırlanmak|/hazɯɾlanˈmak/
+başarmak|/baʃaɾˈmak/
+denetlemek|/denetleˈmek/
+kurtarmak|/kuɾtaɾˈmak/
+saldırmak|/saldɯɾˈmak/
+savunmak|/savunˈmak/
+ödüllendirmek|/œdyllendiɾˈmek/
+hatta|/hatˈta/
+böylece|/bœjleˈdʒe/
+bu yüzden|/bu jyzˈden/
+o yüzden|/o jyzˈden/
+yine de|/ˈjine de/
+oysa|/ojˈsa/
+halbuki|/halbuˈki/
+ise|/iˈse/
+hem de|/hem de/
+dahi|/daˈhi/
+üstelik|/ysteˈlik/
+neyse|/nejˈse/
+sonuçta|/sonutʃˈta/
+aniden|/aniˈden/
+birden|/biɾˈden/
+gittikçe|/gittikˈtʃe/
+giderek|/gideˈɾek/
+nihayet|/nihaˈjet/
+öncelikle|/œndʒelikˈle/
+kısaca|/kɯsaˈdʒa/
+eşit|/eˈʃit/
+benzersiz|/benzeɾˈsiz/
+sıradan|/sɯɾaˈdan/
+şaşırtıcı|/ʃaʃɯɾtɯˈdʒɯ/
+ilginç|/ilˈgintʃ/
+sıkıcı|/sɯkɯˈdʒɯ/
+eğlenceli|/eːlendʒeˈli/
+garip|/gaˈɾip/
+tuhaf|/tuˈhaf/
+korkunç|/koɾˈkuntʃ/
+müthiş|/mytˈhiʃ/
+berbat|/beɾˈbat/
+gerekli|/geɾekˈli/
+gereksiz|/geɾekˈsiz/
+yararlı|/jaɾaɾˈlɯ/
+kullanışlı|/kullanɯʃˈlɯ/
+pratik|/pɾaˈtik/
+karmaşık|/kaɾmaˈʃɯk/
+basit|/baˈsit/
+net|/net/
+boyut|/boˈjut/
+uzunluk|/uzunˈluk/
+genişlik|/geniʃˈlik/
+yükseklik|/jyksekˈlik/
+ağırlık|/aɯɾˈlɯk/
+mesafe|/mesaˈfe/
+hız|/hɯz/
+alan|/aˈlan/
+yön|/jœn/
+kuzey|/kuˈzej/
+güney|/gyˈnej/
+doğu|/doˈu/
+batı|/baˈtɯ/
+merkezî|/meɾkeˈziː/
+kenar|/keˈnaɾ/
+sınırsız|/sɯnɯɾˈsɯz/
+dev|/dev/
+minik|/miˈnik/
+kocaman|/kodʒaˈman/
+devasa|/devaˈsa/
+lokanta|/lokanˈta/
+tatlıcı|/tatlɯˈdʒɯ/
+porsiyon|/poɾsiˈjon/
+çiğ|/tʃiː/
+pişmiş|/piʃˈmiʃ/
+kızarmış|/kɯzaɾˈmɯʃ/
+haşlanmış|/haʃlanˈmɯʃ/
+ızgara|/ɯzgaˈɾa/
+fırınlamak|/fɯɾɯnlaˈmak/
+tuzlu|/tuzˈlu/
+ekşi|/ekˈʃi/
+yağlı|/jaːˈlɯ/
+hafif yemek|/haˈfif jeˈmek/
+atıştırmalık|/atɯʃtɯɾmaˈlɯk/
+vejetaryen|/veʒetaɾˈjen/
+mantı|/manˈtɯ/
+lahmacun|/lahmaˈdʒun/
+baklava|/baklaˈva/
+lokum|/loˈkum/
+simit|/siˈmit/
+kumaş|/kuˈmaʃ/
+yün|/jyn/
+deri ceket|/deˈɾi dʒeˈket/
+düğme|/dyːˈme/
+fermuar|/feɾmuˈaɾ/
+kemer|/keˈmeɾ/
+kravat|/kɾaˈvat/
+takım elbise|/taˈkɯm elbiˈse/
+pijama|/piʒaˈma/
+terlik|/teɾˈlik/
+bot|/bot/
+yüzük|/jyˈzyk/
+kolye|/kolˈje/
+küpe|/kyˈpe/
+eşarp|/eˈʃaɾp/
+dar gelmek|/daɾ gelˈmek/
+bol|/bol/
+beden ölçüsü|/beˈden œltʃyˈsy/
+deneme kabini|/deneˈme kabiˈni/
+şık|/ʃɯk/
+antrenman|/antɾenˈman/
+antrenör|/antɾeˈnœɾ/
+oyuncu|/ojunˈdʒu/
+taraftar|/taɾafˈtaɾ/
+stadyum|/stadˈjum/
+saha|/saˈha/
+gol|/gol/
+skor|/skoɾ/
+berabere|/beɾabeˈɾe/
+yenilmek|/jenilˈmek/
+şampiyon|/ʃampiˈjon/
+madalya|/madalˈja/
+koşu|/koˈʃu/
+güreş|/gyˈɾeʃ/
+satranç|/satˈɾantʃ/
+voleybol|/volejˈbol/
+basketbol|/basketˈbol/
+tenis|/teˈnis/
+yürüyüş|/jyɾyˈjyʃ/
+spor salonu|/spoɾ saloˈnu/
+hükümet|/hykyˈmet/
+cumhurbaşkanı|/dʒumhuɾbaʃkaˈnɯ/
+bakan|/baˈkan/
+meclis|/medʒˈlis/
+seçim|/seˈtʃim/
+oy|/oj/
+yasa|/jaˈsa/
+kanun|/kaˈnun/
+mahkeme|/mahkeˈme/
+hakim|/haˈkim/
+suç|/sutʃ/
+ceza|/dʒeˈza/
+asker|/asˈkeɾ/
+ordu|/oɾˈdu/
+polis memuru|/poˈlis memuˈɾu/
+vatan|/vaˈtan/
+bayrak|/bajˈɾak/
+özgürlük|/œzgyɾˈlyk/
+eşitlik|/eʃitˈlik/
+adalet|/adaˈlet/
+bilim|/biˈlim/
+bilim insanı|/biˈlim insaˈnɯ/
+araştırma|/aɾaʃtɯɾˈma/
+araştırmak|/aɾaʃtɯɾˈmak/
+deney|/deˈnej/
+keşif|/keˈʃif/
+keşfetmek|/keʃfetˈmek/
+icat|/iˈdʒat/
+matematik|/matemaˈtik/
+fizik|/fiˈzik/
+kimya|/kimˈja/
+biyoloji|/bijoloˈʒi/
+coğrafya|/dʒoːɾafˈja/
+edebiyat|/edebiˈjat/
+felsefe|/felseˈfe/
+bilimsel|/bilimˈsel/
+profesör|/pɾofeˈsœɾ/
+öğretim görevlisi|/œːɾeˈtim gœɾevliˈsi/
+makale|/makaˈle/
+kaynak|/kajˈnak/
+sanat|/saˈnat/
+eser|/eˈseɾ/
+roman|/ɾoˈman/
+şiir|/ʃiˈiɾ/
+şair|/ʃaˈiɾ/
+hikaye|/hikaˈje/
+masal|/maˈsal/
+ressam|/ɾesˈsam/
+heykel|/hejˈkel/
+sergi|/seɾˈgi/
+aktör|/akˈtœɾ/
+yönetmen|/jœnetˈmen/
+sahne|/sahˈne/
+seyirci|/sejiɾˈdʒi/
+şarkıcı|/ʃaɾkɯˈdʒɯ/
+çalgı|/tʃalˈgɯ/
+çalmak|/tʃalˈmak/
+şarkı söylemek|/ʃaɾˈkɯ sœjleˈmek/
+dizi|/diˈzi/
+belgesel|/belgeˈsel/
+gazete|/gazeˈte/
+dergi|/deɾˈgi/
+muhabir|/muhaˈbiɾ/
+gazeteci|/gazeteˈdʒi/
+röportaj|/ɾœpoɾˈtaʒ/
+yayın|/jaˈjɯn/
+yayınlamak|/jajɯnlaˈmak/
+kanal|/kaˈnal/
+program|/pɾogˈɾam/
+reklam|/ɾekˈlam/
+manşet|/manˈʃet/
+başlık|/baʃˈlɯk/
+duyuru|/dujuˈɾu/
+ilan|/iˈlan/
+bilgi vermek|/bilˈgi veɾˈmek/
+haberci|/habeɾˈdʒi/
+iddia|/iddiˈa/
+yorum|/joˈɾum/
+eleştiri|/eleʃtiˈɾi/
+okuyucu|/okujuˈdʒu/
+ne yazık ki|/ne jaˈzɯk ki/
+bir şey değil|/biɾ ʃej deˈil/
+olur|/oˈluɾ/
+olmaz|/olˈmaz/
+tabii ki|/ˈtabii ki/
+aynen|/ajˈnen/
+haklısın|/haklɯˈsɯn/
+emin misin|/eˈmin miˈsin/
+ne güzel|/ne gyˈzel/
+çok yaşa|/tʃok jaˈʃa/
+sen de gör|/sen de gœɾ/
+başın sağ olsun|/baˈʃɯn saː olˈsun/
+gözün aydın|/gœˈzyn ajˈdɯn/
+hayırlı olsun|/hajɯɾˈlɯ olˈsun/
+iyi yolculuklar|/iˈji joldʒulukˈlaɾ/
+kendine iyi bak|/kendiˈne iˈji bak/
+merak etme|/meˈɾak etˈme/
+boş ver|/boʃ veɾ/
+eyvallah|/ejvalˈlah/
+vay|/vaj/
+yüzyıl|/jyzˈjɯl/
+on yıl|/on jɯl/
+çağ|/tʃaː/
+geçmiş|/getʃˈmiʃ/
+şimdiki|/ʃimdiˈki/
+gelecekte|/geledʒekˈte/
+eskiden|/eskiˈden/
+önceden|/œndʒeˈden/
+sonradan|/sonɾaˈdan/
+o sırada|/o sɯɾaˈda/
+bu arada|/bu aɾaˈda/
+zamanında|/zamanɯnˈda/
+hemen hemen|/ˈhemen ˈhemen/
+neredeyse|/neɾedejˈse/
+tam zamanında|/tam zamanɯnˈda/
+günümüzde|/gynymyzˈde/
+ertesi gün|/eɾteˈsi gyn/
+öbür gün|/œˈbyɾ gyn/
+evvelki gün|/evvelˈki gyn/
+saatlerce|/saatleɾˈdʒe/
+mağaza|/maaˈza/
+vitrin|/vitˈɾin/
+reyon|/ɾeˈjon/
+etiket|/etiˈket/
+garanti|/gaɾanˈti/
+iade|/iaˈde/
+değiştirme|/deiʃtiɾˈme/
+sepet|/seˈpet/
+kampanya|/kampanˈja/
+alıcı|/alɯˈdʒɯ/
+ürün|/yˈɾyn/
+marka|/maɾˈka/
+kalite|/kaliˈte/
+kaliteli|/kaliteˈli/
+stok|/stok/
+sipariş vermek|/sipaˈɾiʃ veɾˈmek/
+kargo|/kaɾˈgo/
+teslim etmek|/tesˈlim etˈmek/
+teslimat|/tesliˈmat/
+tüketici|/tyketiˈdʒi/
+ev işi|/ev iˈʃi/
+bulaşık|/bulaˈʃɯk/
+bulaşık makinesi|/bulaˈʃɯk makineˈsi/
+çamaşır|/tʃamaˈʃɯɾ/
+kurutmak|/kuɾutˈmak/
+toz|/toz/
+toz almak|/toz alˈmak/
+paspas|/pasˈpas/
+düzenli|/dyzenˈli/
+dağınık|/daɯˈnɯk/
+ortalığı toplamak|/oɾtalɯˈɯ toplaˈmak/
+çöp kutusu|/tʃœp kutuˈsu/
+geri dönüşüm|/geˈɾi dœnyˈʃym/
+tamirci|/tamiɾˈdʒi/
+tesisatçı|/tesisatˈtʃɯ/
+boya yapmak|/boˈja japˈmak/
+alet|/aˈlet/
+çekiç|/tʃeˈkitʃ/
+çivi|/tʃiˈvi/
+makas|/maˈkas/
+yurt dışı|/juɾt dɯˈʃɯ/
+yurt içi|/juɾt iˈtʃi/
+seyahat acentesi|/sejaˈhat adʒenteˈsi/
+otel odası|/oˈtel odaˈsɯ/
+tek kişilik|/tek kiʃiˈlik/
+çift kişilik|/tʃift kiʃiˈlik/
+kahvaltı dahil|/kahvalˈtɯ daˈhil/
+manzaralı|/manzaɾaˈlɯ/
+tarihi yer|/taɾiˈhi jeɾ/
+kale|/kaˈle/
+saray|/saˈɾaj/
+kilise|/kiliˈse/
+liman|/liˈman/
+kapalıçarşı|/kapalɯtʃaɾˈʃɯ/
+hamam|/haˈmam/
+kartpostal|/kaɾtposˈtal/
+hatıra eşya|/hatɯˈɾa eʃˈja/
+turistik|/tuɾisˈtik/
+rehberli tur|/ɾehbeɾˈli tuɾ/
+ziyaretçi|/zijaɾetˈtʃi/
+kimlik|/kimˈlik/
+nüfus cüzdanı|/nyˈfus dʒyzdaˈnɯ/
+doğum yeri|/doˈum jeˈɾi/
+doğum tarihi|/doˈum taɾiˈhi/
+medeni durum|/medeˈni duˈɾum/
+uyruk|/ujˈɾuk/
+cinsiyet|/dʒinsiˈjet/
+imza|/imˈza/
+imzalamak|/imzalaˈmak/
+form|/foɾm/
+dilekçe|/dilekˈtʃe/
+belge|/belˈge/
+fotokopi|/fotokoˈpi/
+başvurmak|/baʃvuɾˈmak/
+onaylamak|/onajlaˈmak/
+reddetmek|/ɾeddetˈmek/
+geçerli|/getʃeɾˈli/
+süresi dolmak|/syɾeˈsi dolˈmak/
+yenilemek|/jenileˈmek/
+kayıt|/kaˈjɯt/
+ayırmak|/ajɯɾˈmak/
+birleştirmek|/biɾleʃtiɾˈmek/
+eşleştirmek|/eʃleʃtiɾˈmek/
+sınıflandırmak|/sɯnɯflandɯɾˈmak/
+saymak|/sajˈmak/
+hesaplamak|/hesaplaˈmak/
+tartmak|/taɾtˈmak/
+tartı|/taɾˈtɯ/
+seçilmek|/setʃilˈmek/
+kazandırmak|/kazandɯɾˈmak/
+kaçırmak|/katʃɯɾˈmak/
+yakalamak|/jakalaˈmak/
+fırlatmak|/fɯɾlatˈmak/
+tırmanmak|/tɯɾmanˈmak/
+zıplamak|/zɯplaˈmak/
+eğilmek|/eilˈmek/
+uzanmak|/uzanˈmak/
+yaslanmak|/jaslanˈmak/
+dayanmak|/dajanˈmak/
+titremek|/titɾeˈmek/
+söz etmek|/sœz etˈmek/
+bahsetmek|/bahsetˈmek/
+belirtmek|/beliɾtˈmek/
+vurgulamak|/vuɾgulaˈmak/
+tanımlamak|/tanɯmlaˈmak/
+özetlemek|/œzetleˈmek/
+tercüme etmek|/teɾdʒyˈme etˈmek/
+telaffuz etmek|/telafˈfuz etˈmek/
+hecelemek|/hedʒeleˈmek/
+not almak|/not alˈmak/
+işaret etmek|/iʃaˈɾet etˈmek/
+sorun çıkarmak|/soˈɾun tʃɯkaɾˈmak/
+sorgulamak|/soɾgulaˈmak/
+itiraz etmek|/itiˈɾaz etˈmek/
+ikna etmek|/ikˈna etˈmek/
+uyarmak|/ujaɾˈmak/
+tavsiye etmek|/tavsiˈje etˈmek/
+emretmek|/emɾetˈmek/
+yasaklamak|/jasaklaˈmak/
+izin istemek|/iˈzin isteˈmek/
+tanıdık|/tanɯˈdɯk/
+samimi|/samiˈmi/
+özgün|/œzˈgyn/
+eşsiz|/eʃˈsiz/
+değişik|/deiˈʃik/
+yetenekli|/jetenekˈli/
+deneyimli|/denejimˈli/
+meşgul|/meʃˈgul/
+müsait|/mysaˈit/
+geçici|/getʃiˈdʒi/
+kalıcı|/kalɯˈdʒɯ/
+güvenli|/gyvenˈli/
+sağlam|/saːˈlam/
+yumuşak başlı|/jumuˈʃak baʃˈlɯ/
+yorucu|/joɾuˈdʒu/
+rahatsız|/ɾahatˈsɯz/
+heyecanlı|/hejedʒanˈlɯ/
+şanslı|/ʃansˈlɯ/
+şanssız|/ʃansˈsɯz/
+memnun kalmak|/memˈnun kalˈmak/
+rapor|/ɾaˈpoɾ/
+sunum|/suˈnum/
+müşteri hizmetleri|/myʃteˈɾi hizmetleˈɾi/
+departman|/depaɾtˈman/
+şube|/ʃuˈbe/
+merkez ofis|/meɾˈkez oˈfis/
+fabrika|/fabɾiˈka/
+üretim|/yɾeˈtim/
+satış|/saˈtɯʃ/
+pazarlama|/pazaɾlaˈma/
+muhasebe|/muhaseˈbe/
+hedef|/heˈdef/
+strateji|/stɾateˈʒi/
+verimli|/veɾimˈli/
+son tarih|/son taˈɾih/
+toplantı odası|/toplanˈtɯ odaˈsɯ/
+özgeçmiş|/œzgetʃˈmiʃ/
+staj|/staʒ/
+stajyer|/staʒˈjeɾ/
+serbest çalışan|/seɾˈbest tʃalɯˈʃan/
+alışkanlık|/alɯʃkanˈlɯk/
+egzersiz|/egzeɾˈsiz/
+yoga|/joˈga/
+meditasyon|/meditasˈjon/
+beslenme|/beslenˈme/
+dengeli|/dengeˈli/
+kalori|/kaloˈɾi/
+protein|/pɾoteˈin/
+lif|/lif/
+şekersiz|/ʃekeɾˈsiz/
+tam buğday|/tam buːˈdaj/
+organik|/oɾgaˈnik/
+susuz kalmak|/suˈsuz kalˈmak/
+uyku düzeni|/ujˈku dyzeˈni/
+erken yatmak|/eɾˈken jatˈmak/
+zinde|/zinˈde/
+enerji|/eneɾˈʒi/
+vücut ağırlığı|/vyˈdʒut aɯɾlɯˈɯ/
+fazla kilo|/fazˈla kiˈlo/
+sigarayı bırakmak|/sigaɾaˈjɯ bɯɾakˈmak/
+doğa koruma|/doˈa koɾuˈma/
+kirlilik|/kiɾliˈlik/
+hava kirliliği|/haˈva kiɾliliˈi/
+atık|/aˈtɯk/
+plastik atık|/plasˈtik aˈtɯk/
+enerji tasarrufu|/eneɾˈʒi tasaɾɾuˈfu/
+tasarruf etmek|/tasaɾˈɾuf etˈmek/
+güneş enerjisi|/gyˈneʃ eneɾʒiˈsi/
+rüzgar enerjisi|/ɾyzˈgaɾ eneɾʒiˈsi/
+iklim değişikliği|/ikˈlim deiʃikliˈi/
+küresel ısınma|/kyɾeˈsel ɯsɯnˈma/
+sera gazı|/seˈɾa gaˈzɯ/
+kuraklık|/kuɾakˈlɯk/
+orman yangını|/oɾˈman jangɯˈnɯ/
+nesli tükenmek|/nesˈli tykenˈmek/
+koruma altında|/koɾuˈma altɯnˈda/
+yeşil alan|/jeˈʃil aˈlan/
+fidan|/fiˈdan/
+ağaç dikmek|/aˈatʃ dikˈmek/
+çevreci|/tʃevɾeˈdʒi/
+yılbaşı|/jɯlbaˈʃɯ/
+Nevruz|/nevˈɾuz/
+Ramazan Bayramı|/ɾamaˈzan bajɾaˈmɯ/
+bayramlaşmak|/bajɾamlaʃˈmak/
+hediyeleşmek|/hedijeleʃˈmek/
+mum|/mum/
+pasta kesmek|/pasˈta kesˈmek/
+parti|/paɾˈti/
+piknik|/pikˈnik/
+mangal|/manˈgal/
+dinlence|/dinlenˈdʒe/
+izin günü|/iˈzin gyˈny/
+resmi tatil|/ɾesˈmi taˈtil/
+yaz tatili|/jaz tatiˈli/
+kış tatili|/kɯʃ tatiˈli/
+tatile çıkmak|/tatiˈle tʃɯkˈmak/
+hafta içi|/hafˈta iˈtʃi/
+vakit|/vaˈkit/
+vakit geçirmek|/vaˈkit getʃiɾˈmek/
+keyif|/keˈjif/
+ilişki|/iliʃˈki/
+arkadaş olmak|/aɾkaˈdaʃ olˈmak/
+sevgili|/sevgiˈli/
+flört|/flœɾt/
+evlilik|/evliˈlik/
+boşanma|/boʃanˈma/
+kavga|/kavˈga/
+kavga etmek|/kavˈga etˈmek/
+barışmak|/baɾɯʃˈmak/
+affetmek|/affetˈmek/
+gücenmek|/gydʒenˈmek/
+gönül|/gœˈnyl/
+sadakat|/sadaˈkat/
+sadık|/saˈdɯk/
+ihanet|/ihaˈnet/
+yardımlaşmak|/jaɾdɯmlaʃˈmak/
+anlayış|/anlaˈjɯʃ/
+dostluk|/dostˈluk/
+dost|/dost/
+düşman|/dyʃˈman/
+kıta|/kɯˈta/
+Asya|/asˈja/
+Avrupa|/avɾuˈpa/
+Afrika|/afɾiˈka/
+Orta Asya|/oɾˈta asˈja/
+Kazakistan|/kazakisˈtan/
+Kırgızistan|/kɯɾgɯzisˈtan/
+Azerbaycan|/azeɾbajˈdʒan/
+Çin|/tʃin/
+Japonya|/ʒaponˈja/
+Kore|/koˈɾe/
+Hindistan|/hindisˈtan/
+İngiltere|/ingilteˈɾe/
+Fransa|/fɾanˈsa/
+İtalya|/italˈja/
+Arap|/aˈɾap/
+dünya dilleri|/dynˈja dilleˈɾi/
+lehçe|/lehˈtʃe/
+Türk dünyası|/tyɾk dynjaˈsɯ/
+Türk dilleri|/tyɾk dilleˈɾi/
+bir yandan|/biɾ janˈdan/
+öte yandan|/œˈte janˈdan/
+aslına bakarsan|/aslɯˈna bakaɾˈsan/
+bana kalırsa|/baˈna kalɯɾˈsa/
+kısacası|/kɯsadʒaˈsɯ/
+her halde|/heɾ halˈde/
+ne olursa olsun|/ne oluɾˈsa olˈsun/
+en azından|/en azɯnˈdan/
+her ihtimale karşı|/heɾ ihtimaˈle ˈkaɾʃɯ/
+ilk önce|/ilk ˈœndʒe/
+son olarak|/son olaˈɾak/
+bunun yanında|/buˈnun janɯnˈda/
+buna rağmen|/buˈna ɾaːˈmen/
+sonuç olarak|/soˈnutʃ olaˈɾak/
+genel olarak|/geˈnel olaˈɾak/
+özellikle de|/œˈzellikle de/
+diğer bir deyişle|/diˈeɾ biɾ dejiʃˈle/
+açıkçası|/atʃɯktʃaˈsɯ/
+bu nedenle|/bu nedenˈle/
+kim bilir|/kim biˈliɾ/
+mücadele|/mydʒadeˈle/
+ifade|/ifaˈde/
+ihtiyaç|/ihtiˈjatʃ/
+ilgi|/ilˈgi/
+önem|/œˈnem/
+mesele|/meseˈle/
+esas|/eˈsas/
+biçim|/biˈtʃim/
+tarz|/taɾz/
+çeşit|/tʃeˈʃit/
+oran|/oˈɾan/
+nokta|/nokˈta/
+madde|/madˈde/
+seviye|/seviˈje/
+düzey|/dyˈzej/
+kavram|/kavˈɾam/
+unsur|/unˈsuɾ/
+yöntem|/jœnˈtem/
+süreç|/syˈɾetʃ/
+koşul|/koˈʃul/
+talep|/taˈlep/
+tepki|/tepˈki/
+baskı|/basˈkɯ/
+engel|/enˈgel/
+tehdit|/tehˈdit/
+şiddet|/ʃidˈdet/
+cesaret|/dʒesaˈɾet/
+onur|/oˈnuɾ/
+zafer|/zaˈfeɾ/
+yenilgi|/jenilˈgi/
+emek|/eˈmek/
+zevk|/zevk/
+akıl|/aˈkɯl/
+ruh|/ɾuh/
+vicdan|/vidʒˈdan/
+ahlak|/ahˈlak/
+erdem|/eɾˈdem/
+kader|/kaˈdeɾ/
+ümit|/yˈmit/
+hayal gücü|/haˈjal gyˈdʒy/
+muhteşem|/muhteˈʃem/
+gizli|/gizˈli/
+aktif|/akˈtif/
+kapalı|/kapaˈlɯ/
+ulusal|/uluˈsal/
+profesyonel|/pɾofesjoˈnel/
+yoğun|/joˈun/
+aşırı|/aʃɯˈɾɯ/
+mevcut|/mevˈdʒut/
+bağımsız|/baɯmˈsɯz/
+özgür|/œzˈgyɾ/
+kutsal|/kutˈsal/
+masum|/maˈsum/
+olumlu|/olumˈlu/
+olumsuz|/olumˈsuz/
+yaygın|/jajˈgɯn/
+olağanüstü|/olaanysˈty/
+imkansız|/imkanˈsɯz/
+orijinal|/oɾiʒiˈnal/
+sahte|/sahˈte/
+klasik|/klaˈsik/
+popüler|/popyˈleɾ/
+sabit|/saˈbit/
+ters|/teɾs/
+saf|/saf/
+pis|/pis/
+deli|/deˈli/
+aptal|/apˈtal/
+fena|/feˈna/
+ufak|/uˈfak/
+gayet|/gaˈjet/
+akademik|/akadeˈmik/
+psikolojik|/psikoloˈʒik/
+tıbbi|/tɯbˈbi/
+ticari|/tidʒaˈɾi/
+elektronik|/elektɾoˈnik/
+otomatik|/otomaˈtik/
+standart|/stanˈdaɾt/
+alternatif|/alteɾnaˈtif/
+engelli|/engelˈli/
+muhtemelen|/muhtemeˈlen/
+cidden|/dʒidˈden/
+resmen|/ɾesˈmen/
+daima|/daiˈma/
+sırf|/sɯɾf/
+yeterince|/jeteɾinˈdʒe/
+tıpkı|/tɯpˈkɯ/
+aksine|/aksiˈne/
+zira|/ziˈɾa/
+madem|/maˈdem/
+keşke|/keʃˈke/
+umarım|/umaˈɾɯm/
+şükür|/ʃyˈkyɾ/
+hariç|/haˈɾitʃ/
+dek|/dek/
+civarında|/dʒivaɾɯnˈda/
+itibaren|/itibaˈɾen/
+üzerinden|/yzeɾinˈden/
+aracılığıyla|/aɾadʒɯlɯɯjˈla/
+durmadan|/duɾmaˈdan/
+siyaset|/sijaˈset/
+iktidar|/iktiˈdaɾ/
+muhalefet|/muhaleˈfet/
+üye|/yˈje/
+lider|/liˈdeɾ/
+demokrasi|/demokɾaˈsi/
+temsil etmek|/temˈsil etˈmek/
+temsilci|/temsilˈdʒi/
+vali|/vaˈli/
+milletvekili|/milletvekiˈli/
+kamu|/kaˈmu/
+sivil|/siˈvil/
+idari|/idaˈɾi/
+göç|/gœtʃ/
+göçmen|/gœtʃˈmen/
+protesto|/pɾotesˈto/
+isyan|/isˈjan/
+örgüt|/œɾˈgyt/
+dernek|/deɾˈnek/
+işbirliği|/iʃbiɾliˈi/
+hukuk|/huˈkuk/
+dava|/daˈva/
+yargı|/jaɾˈgɯ/
+avukatlık|/avukatˈlɯk/
+tanık|/taˈnɯk/
+sanık|/saˈnɯk/
+hırsız|/hɯɾˈsɯz/
+hırsızlık|/hɯɾsɯzˈlɯk/
+çalınmak|/tʃalɯnˈmak/
+dolandırıcı|/dolandɯɾɯˈdʒɯ/
+tutuklamak|/tutuklaˈmak/
+hapis|/haˈpis/
+cezaevi|/dʒezaeˈvi/
+suçlu|/sutʃˈlu/
+suçsuz|/sutʃˈsuz/
+kanıt|/kaˈnɯt/
+şikayet|/ʃikaˈjet/
+şikayet etmek|/ʃikaˈjet etˈmek/
+yasal|/jaˈsal/
+yasadışı|/jasadɯˈʃɯ/
+piyasa|/pijaˈsa/
+artış|/aɾˈtɯʃ/
+enflasyon|/enflasˈjon/
+kriz|/kɾiz/
+ihracat|/ihɾaˈdʒat/
+ithalat|/ithaˈlat/
+sanayi|/sanaˈji/
+tarım|/taˈɾɯm/
+üretici|/yɾetiˈdʒi/
+mal|/mal/
+sektör|/sekˈtœɾ/
+yatırımcı|/jatɯɾɯmˈdʒɯ/
+hisse|/hisˈse/
+kâr|/kaːɾ/
+iflas|/ifˈlas/
+rekabet|/ɾekaˈbet/
+pay|/paj/
+ekonomik|/ekonoˈmik/
+mali|/maˈli/
+bedava|/bedaˈva/
+tıp|/tɯp/
+hekim|/heˈkim/
+uzman|/uzˈman/
+cerrah|/dʒeɾˈɾah/
+hastalık izni|/hastaˈlɯk izˈni/
+acil|/aˈdʒil/
+acil servis|/aˈdʒil seɾˈvis/
+teşhis|/teʃˈhis/
+tahlil|/tahˈlil/
+kan tahlili|/kan tahliˈli/
+röntgen|/ɾœntˈgen/
+ateş ölçer|/aˈteʃ œlˈtʃeɾ/
+virüs|/viˈɾys/
+mikrop|/mikˈɾop/
+aşı|/aˈʃɯ/
+salgın|/salˈgɯn/
+bağışıklık|/baɯʃɯkˈlɯk/
+iyileşme|/ijileʃˈme/
+ağrı kesici|/aːˈɾɯ kesiˈdʒi/
+vefat etmek|/veˈfat etˈmek/
+uzay|/uˈzaj/
+gezegen|/gezeˈgen/
+uydu|/ujˈdu/
+roket|/ɾoˈket/
+astronot|/astɾoˈnot/
+enerji kaynağı|/eneɾˈʒi kajnaˈɯ/
+elektrikli|/elektɾikˈli/
+motor|/moˈtoɾ/
+çelik|/tʃeˈlik/
+metal|/meˈtal/
+sıvı|/sɯˈvɯ/
+gaz|/gaz/
+molekül|/moleˈkyl/
+atom|/aˈtom/
+nükleer|/nykleˈeɾ/
+kamera|/kameˈɾa/
+tasarım|/tasaˈɾɯm/
+mühendislik|/myhendisˈlik/
+yazılımcı|/jazɯlɯmˈdʒɯ/
+veri|/veˈɾi/
+kişisel|/kiʃiˈsel/
+bireysel|/biɾejˈsel/
+davranış|/davɾaˈnɯʃ/
+davranmak|/davɾanˈmak/
+tutum|/tuˈtum/
+alışılmış|/alɯʃɯlˈmɯʃ/
+bilinç|/biˈlintʃ/
+bilinçli|/bilintʃˈli/
+bilinçaltı|/bilintʃalˈtɯ/
+hafıza|/hafɯˈza/
+unutkan|/unutˈkan/
+dikkatli|/dikkatˈli/
+dikkatsiz|/dikkatˈsiz/
+sinir|/siˈniɾ/
+sinirlenmek|/siniɾlenˈmek/
+bunalım|/bunaˈlɯm/
+mutsuz|/mutˈsuz/
+huzursuz|/huzuɾˈsuz/
+özgüven|/œzgyˈven/
+kendine güvenmek|/kendiˈne gyvenˈmek/
+ihtiyaç duymak|/ihtiˈjatʃ dujˈmak/
+ifade etmek|/ifaˈde etˈmek/
+tespit etmek|/tesˈpit etˈmek/
+tercih etmek|/teɾˈdʒih etˈmek/
+terk etmek|/teɾk etˈmek/
+inşa etmek|/inˈʃa etˈmek/
+mücadele etmek|/mydʒadeˈle etˈmek/
+müdahale etmek|/mydahaˈle etˈmek/
+maruz kalmak|/maˈɾuz kalˈmak/
+peşinde olmak|/peʃinˈde olˈmak/
+talep etmek|/taˈlep etˈmek/
+idare etmek|/idaˈɾe etˈmek/
+veda etmek|/veˈda etˈmek/
+hak etmek|/hak etˈmek/
+iddia etmek|/iddiˈa etˈmek/
+yemin etmek|/jeˈmin etˈmek/
+dua etmek|/duˈa etˈmek/
+şüphelenmek|/ʃyphelenˈmek/
+kıskanmak|/kɯskanˈmak/
+hissettirmek|/hissettiɾˈmek/
+güvenilmek|/gyvenilˈmek/
+gerçekleştirmek|/geɾtʃekleʃtiɾˈmek/
+oluşturmak|/oluʃtuɾˈmak/
+belirlemek|/beliɾleˈmek/
+sağlanmak|/saːlanˈmak/
+kaldırmak|/kaldɯɾˈmak/
+yükselmek|/jykselˈmek/
+düşürmek|/dyʃyɾˈmek/
+genişletmek|/geniʃletˈmek/
+daraltmak|/daɾaltˈmak/
+güçlendirmek|/gytʃlendiɾˈmek/
+zayıflatmak|/zajɯflatˈmak/
+tamamlamak|/tamamlaˈmak/
+sürdürmek|/syɾdyɾˈmek/
+ertelemek|/eɾteleˈmek/
+iptal etmek|/ipˈtal etˈmek/
+yayılmak|/jajɯlˈmak/
+yaymak|/jajˈmak/
+çoğalmak|/tʃoalˈmak/
+eksilmek|/eksilˈmek/
+inançlı|/inantʃˈlɯ/
+Allah|/alˈlah/
+peygamber|/pejgamˈbeɾ/
+Kuran|/kuˈɾan/
+mescit|/mesˈdʒit/
+imam|/iˈmam/
+hac|/hadʒ/
+zekat|/zeˈkat/
+sadaka|/sadaˈka/
+günah|/gyˈnah/
+sevap|/seˈvap/
+cennet|/dʒenˈnet/
+cehennem|/dʒehenˈnem/
+melek|/meˈlek/
+şeytan|/ʃejˈtan/
+ibadet|/ibaˈdet/
+hoca|/hoˈdʒa/
+manevi|/maneˈvi/
+maddi|/madˈdi/
+hoşgörü|/hoʃgœˈɾy/
+tarihsel|/taɾihˈsel/
+imparatorluk|/impaɾatoɾˈluk/
+Osmanlı|/osmanˈlɯ/
+padişah|/padiˈʃah/
+sultan|/sulˈtan/
+kral|/kɾal/
+kraliçe|/kɾaliˈtʃe/
+saltanat|/saltaˈnat/
+fetih|/feˈtih/
+fethetmek|/fethetˈmek/
+cumhuriyet|/dʒumhuɾiˈjet/
+kuruluş|/kuɾuˈluʃ/
+kurucu|/kuɾuˈdʒu/
+bağımsızlık|/baɯmsɯzˈlɯk/
+işgal|/iʃˈgal/
+şehit|/ʃeˈhit/
+kahraman|/kahɾaˈman/
+efsane|/efsaˈne/
+antik|/anˈtik/
+miras|/miˈɾas/
+meslektaş|/meslekˈtaʃ/
+uzmanlık|/uzmanˈlɯk/
+mimar|/miˈmaɾ/
+eczacı|/edʒzaˈdʒɯ/
+veteriner|/veteɾiˈneɾ/
+pilotluk|/pilotˈluk/
+itfaiyeci|/itfaijeˈdʒi/
+kasiyer|/kasiˈjeɾ/
+temizlikçi|/temizlikˈtʃi/
+güvenlik görevlisi|/gyvenˈlik gœɾevliˈsi/
+tercüman|/teɾdʒyˈman/
+emlakçı|/emlakˈtʃɯ/
+fotoğrafçı|/fotoːɾafˈtʃɯ/
+terzi|/teɾˈzi/
+kasap|/kaˈsap/
+manav|/maˈnav/
+balıkçı|/balɯkˈtʃɯ/
+şoförlük|/ʃofœɾˈlyk/
+girişimci|/giɾiʃimˈdʒi/
+iş insanı|/iʃ insaˈnɯ/
+altyapı|/altjaˈpɯ/
+kanalizasyon|/kanalizasˈjon/
+su şebekesi|/su ʃebekeˈsi/
+otoyol|/otoˈjol/
+kavşak|/kavˈʃak/
+tünel|/tyˈnel/
+viyadük|/vijaˈdyk/
+yaya geçidi|/jaˈja getʃiˈdi/
+bisiklet yolu|/bisikˈlet joˈlu/
+park yeri|/paɾk jeˈɾi/
+toplu konut|/topˈlu koˈnut/
+inşaat|/inʃaˈat/
+şantiye|/ʃantiˈje/
+vinç|/vintʃ/
+beton|/beˈton/
+tuğla|/tuːˈla/
+kent|/kent/
+kentsel|/kentˈsel/
+kırsal|/kɯɾˈsal/
+yerleşim|/jeɾleˈʃim/
+paylaşılmak|/pajlaʃɯlˈmak/
+yorum yapmak|/joˈɾum japˈmak/
+beğeni|/beeˈni/
+takipçi|/takipˈtʃi/
+abone|/aboˈne/
+abone olmak|/aboˈne olˈmak/
+gönderi|/gœndeˈɾi/
+oturum açmak|/otuˈɾum atʃˈmak/
+profil|/pɾoˈfil/
+şifrelemek|/ʃifɾeleˈmek/
+güvenlik|/gyvenˈlik/
+gizlilik|/gizliˈlik/
+siber|/siˈbeɾ/
+virüslü|/viɾysˈly/
+yedeklemek|/jedekleˈmek/
+bulut depolama|/buˈlut depolaˈma/
+sunucu|/sunuˈdʒu/
+arama motoru|/aɾaˈma motoˈɾu/
+tarayıcı|/taɾajɯˈdʒɯ/
+bildirim|/bildiˈɾim/
+gıda|/gɯˈda/
+besin|/beˈsin/
+hasat|/haˈsat/
+yetiştirmek|/jetiʃtiɾˈmek/
+çiftlik|/tʃiftˈlik/
+ahır|/aˈhɯɾ/
+traktör|/tɾakˈtœɾ/
+sulama|/sulaˈma/
+gübre|/gybˈɾe/
+bağ|/baː/
+bostan|/bosˈtan/
+pamukçuluk|/pamuktʃuˈluk/
+hayvancılık|/hajvandʒɯˈlɯk/
+süt ürünleri|/syt yɾynleˈɾi/
+taze sebze|/taˈze sebˈze/
+konserve|/konseɾˈve/
+dondurulmuş|/donduɾulˈmuʃ/
+son kullanma tarihi|/son kullanˈma taɾiˈhi/
+katkı maddesi|/katˈkɯ maddeˈsi/
+helal|/heˈlal/
+ne demek|/ne deˈmek/
+ne demek istiyorsun|/ne deˈmek istijoɾˈsun/
+bak işte|/bak iʃˈte/
+şaka yapıyorum|/ʃaˈka japɯjoˈɾum/
+ciddi misin|/dʒidˈdi miˈsin/
+ne fark eder|/ne faɾk eˈdeɾ/
+olsun|/olˈsun/
+ne yapalım|/ne japaˈlɯm/
+idare eder|/idaˈɾe eˈdeɾ/
+fena değil|/feˈna deˈil/
+çok şükür|/tʃok ʃyˈkyɾ/
+Allah korusun|/alˈlah koɾuˈsun/
+hoş bulduk|/hoʃ bulˈduk/
+elinize sağlık|/eliniˈze saːˈlɯk/
+afiyet şeker olsun|/afiˈjet ʃeˈkeɾ olˈsun/
+sağ ol|/saː ol/
+eyvah|/ejˈvah/
+yazık|/jaˈzɯk/
+oh be|/oh be/
+hay Allah|/haj alˈlah/
+eğitim sistemi|/eiˈtim sisteˈmi/
+müfredat|/myfɾeˈdat/
+okul öncesi|/oˈkul œndʒeˈsi/
+anaokulu|/anaokuˈlu/
+kreş|/kɾeʃ/
+ortaokul|/oɾtaoˈkul/
+yüksek lisans|/jykˈsek liˈsans/
+doktora|/doktoˈɾa/
+tez|/tez/
+öğrenim ücreti|/œːɾeˈnim ydʒɾeˈti/
+not ortalaması|/not oɾtalamaˈsɯ/
+devamsızlık|/devamsɯzˈlɯk/
+sınava girmek|/sɯnaˈva giɾˈmek/
+sınavı geçmek|/sɯnaˈvɯ getʃˈmek/
+sınıfta kalmak|/sɯnɯfˈta kalˈmak/
+okul müdürü|/oˈkul mydyˈɾy/
+rehber öğretmen|/ɾehˈbeɾ œːɾetˈmen/
+özel ders|/œˈzel deɾs/
+uzaktan eğitim|/uzakˈtan eiˈtim/
+sertifika|/seɾtifiˈka/
+olimpiyat|/olimpiˈjat/
+turnuva|/tuɾnuˈva/
+lig|/lig/
+kupa|/kuˈpa/
+final|/fiˈnal/
+yarı final|/jaˈɾɯ fiˈnal/
+hakem|/haˈkem/
+penaltı|/penalˈtɯ/
+faul|/faˈul/
+sakatlanmak|/sakatlanˈmak/
+sakatlık|/sakatˈlɯk/
+rekor|/ɾeˈkoɾ/
+rekor kırmak|/ɾeˈkoɾ kɯɾˈmak/
+sporcu|/spoɾˈdʒu/
+kaleci|/kaleˈdʒi/
+forvet|/foɾˈvet/
+taraftarlık|/taɾaftaɾˈlɯk/
+deplasman|/deplasˈman/
+sezon|/seˈzon/
+puan|/puˈan/
+otomobil|/otomoˈbil/
+araç|/aˈɾatʃ/
+kamyon|/kamˈjon/
+minibüs|/miniˈbys/
+dolmuş|/dolˈmuʃ/
+vapur|/vaˈpuɾ/
+feribot|/feɾiˈbot/
+tramvay|/tɾamˈvaj/
+teleferik|/telefeˈɾik/
+ehliyet|/ehliˈjet/
+trafik cezası|/tɾaˈfik dʒezaˈsɯ/
+hız sınırı|/hɯz sɯnɯˈɾɯ/
+benzin|/benˈzin/
+lastik|/lasˈtik/
+fren|/fɾen/
+direksiyon|/diɾeksiˈjon/
+park etmek|/paɾk etˈmek/
+sollamak|/sollaˈmak/
+çarpmak|/tʃaɾpˈmak/
+yolcu otobüsü|/jolˈdʒu otobyˈsy/
+ev aletleri|/ev aletleˈɾi/
+mikrodalga|/mikɾodalˈga/
+aspiratör|/aspiɾaˈtœɾ/
+su ısıtıcısı|/su ɯsɯtɯdʒɯˈsɯ/
+blender|/blenˈdeɾ/
+tost makinesi|/tost makineˈsi/
+saç kurutma makinesi|/satʃ kuɾutˈma makineˈsi/
+ampul|/amˈpul/
+uzatma kablosu|/uzatˈma kabloˈsu/
+pil|/pil/
+şarj aleti|/ʃaɾʒ aleˈti/
+kilit|/kiˈlit/
+zil|/zil/
+kapı zili|/kaˈpɯ ziˈli/
+raf|/ɾaf/
+çekmece|/tʃekmeˈdʒe/
+gardırop|/gaɾdɯˈɾop/
+komodin|/komoˈdin/
+kanepe|/kaneˈpe/
+sehpa|/sehˈpa/
+abartmak|/abaɾtˈmak/
+övmek|/œvˈmek/
+eleştirmek|/eleʃtiɾˈmek/
+suçlamak|/sutʃlaˈmak/
+şaşırtmak|/ʃaʃɯɾtˈmak/
+kızdırmak|/kɯzdɯɾˈmak/
+sevindirmek|/sevindiɾˈmek/
+üzmek|/yzˈmek/
+korkutmak|/koɾkutˈmak/
+güldürmek|/gyldyɾˈmek/
+ağlatmak|/aːlatˈmak/
+utandırmak|/utandɯɾˈmak/
+rahatsız etmek|/ɾahatˈsɯz etˈmek/
+sinirlendirmek|/siniɾlendiɾˈmek/
+memnun etmek|/memˈnun etˈmek/
+hayal kırıklığına uğratmak|/haˈjal kɯɾɯklɯɯˈna uːɾatˈmak/
+cesaretlendirmek|/dʒesaɾetlendiɾˈmek/
+teşvik etmek|/teʃˈvik etˈmek/
+ilham vermek|/ilˈham veɾˈmek/
+etkilenmek|/etkilenˈmek/
+araştırılmak|/aɾaʃtɯɾɯlˈmak/
+incelemek|/indʒeleˈmek/
+gözlemlemek|/gœzlemleˈmek/
+ölçülmek|/œltʃylˈmek/
+kanıtlamak|/kanɯtlaˈmak/
+reddedilmek|/ɾeddedilˈmek/
+onaylanmak|/onajlanˈmak/
+değerlendirmek|/deeɾlendiɾˈmek/
+analiz etmek|/anaˈliz etˈmek/
+yorumlamak|/joɾumlaˈmak/
+sınamak|/sɯnaˈmak/
+denetlenmek|/denetlenˈmek/
+planlanmak|/planlanˈmak/
+uygulamak|/ujgulaˈmak/
+uyarlamak|/ujaɾlaˈmak/
+uyum sağlamak|/uˈjum saːlaˈmak/
+gözden geçirmek|/gœzˈden getʃiɾˈmek/
+dikkate almak|/dikkaˈte alˈmak/
+göz önünde bulundurmak|/gœz œnynˈde bulunduɾˈmak/
+sonuçlanmak|/sonutʃlanˈmak/
+belirgin|/beliɾˈgin/
+belirsiz|/beliɾˈsiz/
+açık seçik|/aˈtʃɯk seˈtʃik/
+karışık|/kaɾɯˈʃɯk/
+düzensiz|/dyzenˈsiz/
+sistemli|/sistemˈli/
+etkili|/etkiˈli/
+etkisiz|/etkiˈsiz/
+verimsiz|/veɾimˈsiz/
+yetersiz|/jeteɾˈsiz/
+uygunsuz|/ujgunˈsuz/
+kabul edilebilir|/kaˈbul edilebiˈliɾ/
+mantıklı|/mantɯkˈlɯ/
+mantıksız|/mantɯkˈsɯz/
+gerçekçi|/geɾtʃekˈtʃi/
+hayali|/hajaˈli/
+somut|/soˈmut/
+soyut|/soˈjut/
+göreceli|/gœɾedʒeˈli/
+kesin|/keˈsin/
+dolayısıyla|/dolajɯsɯjˈla/
+bu sebeple|/bu sebepˈle/
+bu bakımdan|/bu bakɯmˈdan/
+öyleyse|/œjlejˈse/
+o halde|/o halˈde/
+aksi halde|/akˈsi halˈde/
+bununla birlikte|/bununˈla ˈbiɾlikte/
+buna karşın|/buˈna kaɾˈʃɯn/
+ne var ki|/ne vaɾ ki/
+gerçi|/geɾˈtʃi/
+her ne kadar|/heɾ ne ˈkadaɾ/
+iken|/iˈken/
+diye|/diˈje/
+üstüne üstlük|/ystyˈne ystˈlyk/
+ayrıyeten|/ajɾɯjeˈten/
+bunun dışında|/buˈnun dɯʃɯnˈda/
+nitekim|/niteˈkim/
+esasen|/esaˈsen/
+kaldı ki|/kalˈdɯ ki/
+yeter ki|/jeˈteɾ ki/
+ekoloji|/ekoloˈʒi/
+ekosistem|/ekosisˈtem/
+biyolojik çeşitlilik|/bijoloˈʒik tʃeʃitliˈlik/
+yağış|/jaˈɯʃ/
+hava durumu|/haˈva duɾuˈmu/
+buzul|/buˈzul/
+deniz seviyesi|/deˈniz sevijeˈsi/
+çölleşme|/tʃœlleʃˈme/
+erozyon|/eɾozˈjon/
+toprak kirliliği|/topˈɾak kiɾliliˈi/
+su kıtlığı|/su kɯtlɯˈɯ/
+temiz su|/teˈmiz su/
+yenilenebilir|/jenilenebiˈliɾ/
+fosil yakıt|/foˈsil jaˈkɯt/
+karbon|/kaɾˈbon/
+emisyon|/emisˈjon/
+doğal kaynak|/doˈal kajˈnak/
+sürdürülebilir|/syɾdyɾylebiˈliɾ/
+milli park|/milˈli paɾk/
+yaban hayatı|/jaˈban hajaˈtɯ/
+iş dünyası|/iʃ dynjaˈsɯ/
+şirket kurmak|/ʃiɾˈket kuɾˈmak/
+ortak|/oɾˈtak/
+ortaklık|/oɾtakˈlɯk/
+yatırım yapmak|/jatɯˈɾɯm japˈmak/
+kâr etmek|/kaːɾ etˈmek/
+zarar etmek|/zaˈɾaɾ etˈmek/
+müşteri memnuniyeti|/myʃteˈɾi memnunijeˈti/
+tedarikçi|/tedaɾikˈtʃi/
+fatura kesmek|/fatuˈɾa kesˈmek/
+sözleşme imzalamak|/sœzleʃˈme imzalaˈmak/
+pazarlık etmek|/pazaɾˈlɯk etˈmek/
+teklif vermek|/tekˈlif veɾˈmek/
+ihale|/ihaˈle/
+marka değeri|/maɾˈka deeˈɾi/
+reklam vermek|/ɾekˈlam veɾˈmek/
+hedef kitle|/heˈdef kitˈle/
+büyüme|/byjyˈme/
+gelir artışı|/geˈliɾ aɾtɯˈʃɯ/
+yönetim|/jœneˈtim/
+beste|/besˈte/
+besteci|/besteˈdʒi/
+şarkı sözü|/ʃaɾˈkɯ sœˈzy/
+melodi|/meloˈdi/
+ritim|/ɾiˈtim/
+nota|/noˈta/
+koro|/koˈɾo/
+orkestra|/oɾkestˈɾa/
+piyano|/pijaˈno/
+gitar|/giˈtaɾ/
+keman|/keˈman/
+davul|/daˈvul/
+saz|/saz/
+dans etmek|/dans etˈmek/
+sahnelemek|/sahneleˈmek/
+oyun yazarı|/oˈjun jazaˈɾɯ/
+senaryo|/senaɾˈjo/
+çekim|/tʃeˈkim/
+ödül töreni|/œˈdyl tœɾeˈni/
+ödül|/œˈdyl/
+her zaman|/heɾ zaˈman/
+çoğu zaman|/tʃoˈu zaˈman/
+arada sırada|/aɾaˈda sɯɾaˈda/
+ara sıra|/aˈɾa sɯˈɾa/
+zaman zaman|/zaˈman zaˈman/
+bir daha|/biɾ daˈha/
+ikide bir|/ikiˈde biɾ/
+gün aşırı|/gyn aʃɯˈɾɯ/
+haftada bir|/haftaˈda biɾ/
+ayda bir|/ajˈda biɾ/
+yılda bir|/jɯlˈda biɾ/
+günlerce|/gynleɾˈdʒe/
+haftalarca|/haftalaɾˈdʒa/
+aylarca|/ajlaɾˈdʒa/
+yıllarca|/jɯllaɾˈdʒa/
+önceleri|/œndʒeleˈɾi/
+son zamanlarda|/son zamanlaɾˈda/
+bundan sonra|/bunˈdan ˈsonɾa/
+o günden beri|/o gynˈden beˈɾi/
+er geç|/eɾ getʃ/
+toplama|/toplaˈma/
+çıkarma|/tʃɯkaɾˈma/
+çarpma|/tʃaɾpˈma/
+bölme|/bœlˈme/
+eşittir|/eʃitˈtiɾ/
+artı|/aɾˈtɯ/
+eksi|/ekˈsi/
+yüzde|/jyzˈde/
+kesir|/keˈsiɾ/
+ondalık|/ondaˈlɯk/
+çift sayı|/tʃift saˈjɯ/
+tek sayı|/tek saˈjɯ/
+ortalama|/oɾtalaˈma/
+hesap makinesi|/heˈsap makineˈsi/
+grafik|/gɾaˈfik/
+tablo|/tabˈlo/
+istatistik|/istatisˈtik/
+milyar|/milˈjaɾ/
+dördüncü|/dœɾdynˈdʒy/
+beşinci|/beʃinˈdʒi/
+el sıkışmak|/el sɯkɯʃˈmak/
+el sallamak|/el sallaˈmak/
+başını sallamak|/baʃɯˈnɯ sallaˈmak/
+göz kırpmak|/gœz kɯɾpˈmak/
+omuz silkmek|/oˈmuz silkˈmek/
+kaşınmak|/kaʃɯnˈmak/
+esnemek|/esneˈmek/
+hapşırmak|/hapʃɯɾˈmak/
+öksürmek|/œksyɾˈmek/
+terlemek|/teɾleˈmek/
+üşümek|/yʃyˈmek/
+bayılmak|/bajɯlˈmak/
+nefes almak|/neˈfes alˈmak/
+yutmak|/jutˈmak/
+çiğnemek|/tʃiːneˈmek/
+dokunmak|/dokunˈmak/
+okşamak|/okʃaˈmak/
+sürüklemek|/syɾykleˈmek/
+sallanmak|/sallanˈmak/
+diz çökmek|/diz tʃœkˈmek/
+haber almak|/haˈbeɾ alˈmak/
+iletişim kurmak|/iletiˈʃim kuɾˈmak/
+iletişim|/iletiˈʃim/
+mesaj atmak|/meˈsaʒ atˈmak/
+geri dönmek|/geˈɾi dœnˈmek/
+telefonu açmak|/telefoˈnu atʃˈmak/
+telefonu kapatmak|/telefoˈnu kapatˈmak/
+hat|/hat/
+sesli mesaj|/sesˈli meˈsaʒ/
+görüntülü arama|/gœɾyntyˈly aɾaˈma/
+tartışma|/taɾtɯʃˈma/
+münakaşa|/mynakaˈʃa/
+ikna|/ikˈna/
+müzakere|/myzakeˈɾe/
+diyalog|/dijaˈlog/
+monolog|/monoˈlog/
+dile getirmek|/diˈle getiɾˈmek/
+söz almak|/sœz alˈmak/
+sözünü kesmek|/sœzyˈny kesˈmek/
+lafı dolandırmak|/laˈfɯ dolandɯɾˈmak/
+mutfak eşyaları|/mutˈfak eʃjalaˈɾɯ/
+kepçe|/kepˈtʃe/
+rende|/ɾenˈde/
+süzgeç|/syzˈgetʃ/
+oklava|/oklaˈva/
+kesme tahtası|/kesˈme tahtaˈsɯ/
+fırın tepsisi|/fɯˈɾɯn tepsiˈsi/
+tencere kapağı|/tendʒeˈɾe kapaˈɯ/
+demlik|/demˈlik/
+ızgara yapmak|/ɯzgaˈɾa japˈmak/
+buğulamak|/buulaˈmak/
+marine etmek|/maɾiˈne etˈmek/
+çırpmak|/tʃɯɾpˈmak/
+rendelemek|/ɾendeleˈmek/
+süzmek|/syzˈmek/
+yoğurmak|/jouɾˈmak/
+mayalanmak|/majalanˈmak/
+pişmek|/piʃˈmek/
+tadına bakmak|/tadɯˈna bakˈmak/
+taşmak|/taʃˈmak/
+zeka|/zeˈka/
+zeki|/zeˈki/
+mantık|/manˈtɯk/
+fikir yürütmek|/fiˈkiɾ jyɾytˈmek/
+sonuç çıkarmak|/soˈnutʃ tʃɯkaɾˈmak/
+varsaymak|/vaɾsajˈmak/
+varsayım|/vaɾsaˈjɯm/
+kuram|/kuˈɾam/
+teori|/teoˈɾi/
+pratikte|/pɾatikˈte/
+bakış açısı|/baˈkɯʃ atʃɯˈsɯ/
+görüş|/gœˈɾyʃ/
+düşünür|/dyʃyˈnyɾ/
+farkındalık|/faɾkɯndaˈlɯk/
+anlayışlı|/anlajɯʃˈlɯ/
+yaratıcı|/jaɾatɯˈdʒɯ/
+yaratıcılık|/jaɾatɯdʒɯˈlɯk/
+merak uyandırmak|/meˈɾak ujandɯɾˈmak/
+akla gelmek|/akˈla gelˈmek/
+aklında tutmak|/aklɯnˈda tutˈmak/
+nüfus artışı|/nyˈfus aɾtɯˈʃɯ/
+kuşak|/kuˈʃak/
+yaşlı nüfus|/jaʃˈlɯ nyˈfus/
+eşitsizlik|/eʃitsizˈlik/
+yoksul|/jokˈsul/
+işsizlik|/iʃsizˈlik/
+gönüllü|/gœnylˈly/
+bağış|/baˈɯʃ/
+yardım kampanyası|/jaɾˈdɯm kampanjaˈsɯ/
+sosyal yardım|/sosˈjal jaɾˈdɯm/
+hayır kurumu|/ˈhajɯɾ kuɾuˈmu/
+toplumsal|/toplumˈsal/
+kültürel|/kyltyˈɾel/
+gelenekçi|/gelenekˈtʃi/
+çağdaş|/tʃaːˈdaʃ/
+azınlık|/azɯnˈlɯk/
+çoğunluk|/tʃounˈluk/
+vatandaşlık|/vatandaʃˈlɯk/
+hak ve özgürlükler|/hak ve œzgyɾlykˈleɾ/
+sorumluluk|/soɾumluˈluk/
+memeli|/memeˈli/
+sürüngen|/syɾynˈgen/
+kertenkele|/keɾtenkeˈle/
+kelebek|/keleˈbek/
+sinek|/siˈnek/
+sivrisinek|/sivɾisiˈnek/
+karınca|/kaɾɯnˈdʒa/
+örümcek|/œɾymˈdʒek/
+yengeç|/jenˈgetʃ/
+köpekbalığı|/kœpekbalɯˈɯ/
+yunus|/juˈnus/
+penguen|/penguˈen/
+fil|/fil/
+zürafa|/zyɾaˈfa/
+kaplan|/kapˈlan/
+geyik|/geˈjik/
+sincap|/sinˈdʒap/
+baykuş|/bajˈkuʃ/
+papağan|/papaˈan/
+yuva|/juˈva/
+doğal afet|/doˈal aˈfet/
+volkan|/volˈkan/
+çığ|/tʃɯː/
+heyelan|/hejeˈlan/
+tsunami|/tsunaˈmi/
+gelgit|/gelˈgit/
+şelale|/ʃelaˈle/
+mağara|/maaˈɾa/
+kaya|/kaˈja/
+uçurum|/utʃuˈɾum/
+zirve|/ziɾˈve/
+yamaç|/jaˈmatʃ/
+ova|/oˈva/
+bataklık|/batakˈlɯk/
+kaynak suyu|/kajˈnak suˈju/
+dere|/deˈɾe/
+körfez|/kœɾˈfez/
+yarımada|/jaɾɯmaˈda/
+okyanus|/okjaˈnus/
+akarsu|/akaɾˈsu/
+alçakgönüllü|/altʃakgœnylˈly/
+kibirli|/kibiɾˈli/
+bencil|/benˈdʒil/
+fedakar|/fedaˈkaɾ/
+güvenilir|/gyveniˈliɾ/
+sorumluluk sahibi|/soɾumluˈluk sahiˈbi/
+hırslı|/hɯɾsˈlɯ/
+tutumlu|/tutumˈlu/
+savurgan|/savuɾˈgan/
+hoşgörülü|/hoʃgœɾyˈly/
+merhametli|/meɾhametˈli/
+acımasız|/adʒɯmaˈsɯz/
+kararlı|/kaɾaɾˈlɯ/
+kararsız|/kaɾaɾˈsɯz/
+düşünceli|/dyʃyndʒeˈli/
+düşüncesiz|/dyʃyndʒeˈsiz/
+dikkat çekici|/dikˈkat tʃekiˈdʒi/
+içten|/itʃˈten/
+sinsi|/sinˈsi/
+iyimser|/ijimˈseɾ/
+göz atmak|/gœz atˈmak/
+göz yummak|/gœz jumˈmak/
+kulak vermek|/kuˈlak veɾˈmek/
+kulak asmamak|/kuˈlak asmaˈmak/
+el atmak|/el atˈmak/
+elden ele geçmek|/elˈden eˈle getʃˈmek/
+ağzı açık kalmak|/aːˈzɯ aˈtʃɯk kalˈmak/
+dil dökmek|/dil dœkˈmek/
+burnu havada|/buɾˈnu havaˈda/
+gözden düşmek|/gœzˈden dyʃˈmek/
+içi rahat etmek|/iˈtʃi ɾaˈhat etˈmek/
+canı sıkılmak|/dʒaˈnɯ sɯkɯlˈmak/
+canı istemek|/dʒaˈnɯ isteˈmek/
+kafa yormak|/kaˈfa joɾˈmak/
+kafayı yemek|/kafaˈjɯ jeˈmek/
+aklı başında|/akˈlɯ baʃɯnˈda/
+ayağını denk almak|/ajaɯˈnɯ denk alˈmak/
+eli açık|/eˈli aˈtʃɯk/
+eli sıkı|/eˈli sɯˈkɯ/
+yüzü gülmek|/jyˈzy gylˈmek/
+can sıkıcı|/dʒan sɯkɯˈdʒɯ/
+gönlü olmak|/gœnˈly olˈmak/
+gönül vermek|/gœˈnyl veɾˈmek/
+içini dökmek|/itʃiˈni dœkˈmek/
+yüz vermek|/jyz veɾˈmek/
+yüzüne vurmak|/jyzyˈne vuɾˈmak/
+başı belaya girmek|/baˈʃɯ belaˈja giɾˈmek/
+başına gelmek|/baʃɯˈna gelˈmek/
+baş başa|/baʃ baˈʃa/
+göz göre göre|/gœz ˈgœɾe ˈgœɾe/
+el ele|/el eˈle/
+dört gözle beklemek|/dœɾt gœzˈle bekleˈmek/
+eli kulağında|/eˈli kulaɯnˈda/
+hayırdır|/hajɯɾˈdɯɾ/
+pes etmek|/pes etˈmek/
+iş işten geçmek|/iʃ iʃˈten getʃˈmek/
+taş çatlasa|/taʃ tʃatlaˈsa/
+ağzına geleni söylemek|/aːzɯˈna geleˈni sœjleˈmek/
+kaş yapayım derken göz çıkarmak|/kaʃ japaˈjɯm deɾˈken gœz tʃɯkaɾˈmak/
+damlaya damlaya göl olur|/damlaˈja damlaˈja gœl oˈluɾ/
+haber ajansı|/haˈbeɾ aʒanˈsɯ/
+basın|/baˈsɯn/
+basın toplantısı|/baˈsɯn toplantɯˈsɯ/
+yayıncı|/jajɯnˈdʒɯ/
+yayınevi|/jajɯneˈvi/
+köşe yazısı|/kœˈʃe jazɯˈsɯ/
+köşe yazarı|/kœˈʃe jazaˈɾɯ/
+son dakika|/son dakiˈka/
+kamuoyu|/kamuoˈju/
+anket|/anˈket/
+araştırmacı gazeteci|/aɾaʃtɯɾmaˈdʒɯ gazeteˈdʒi/
+yalan haber|/jaˈlan haˈbeɾ/
+dezenformasyon|/dezenfoɾmasˈjon/
+sansür|/sanˈsyɾ/
+ifade özgürlüğü|/ifaˈde œzgyɾlyˈy/
+izleyici|/izlejiˈdʒi/
+dinleyici|/dinlejiˈdʒi/
+spiker|/spiˈkeɾ/
+canlı yayın|/dʒanˈlɯ jaˈjɯn/
+haber bülteni|/haˈbeɾ bylteˈni/
+olasılık|/olasɯˈlɯk/
+ihtimal|/ihtiˈmal/
+gereklilik|/geɾekliˈlik/
+zorunluluk|/zoɾunluˈluk/
+özellik|/œzelˈlik/
+nitelik|/niteˈlik/
+nicelik|/nidʒeˈlik/
+benzerlik|/benzeɾˈlik/
+farklılık|/faɾklɯˈlɯk/
+bütünlük|/bytynˈlyk/
+denge|/denˈge/
+çelişki|/tʃeliʃˈki/
+uyum|/uˈjum/
+gerçeklik|/geɾtʃekˈlik/
+varlık|/vaɾˈlɯk/
+yokluk|/jokˈluk/
+eksiklik|/eksikˈlik/
+üstünlük|/ystynˈlyk/
+avantaj|/avanˈtaʒ/
+dezavantaj|/dezavanˈtaʒ/
+ruh sağlığı|/ɾuh saːlɯˈɯ/
+psikolog|/psikoˈlog/
+terapi|/teɾaˈpi/
+depresyon|/depɾesˈjon/
+kaygı|/kajˈgɯ/
+uykusuzluk|/ujkusuzˈluk/
+bağımlılık|/baɯmlɯˈlɯk/
+alışkanlık edinmek|/alɯʃkanˈlɯk edinˈmek/
+kronik|/kɾoˈnik/
+bulaşıcı|/bulaʃɯˈdʒɯ/
+belirti|/beliɾˈti/
+ilaç kullanmak|/iˈlatʃ kullanˈmak/
+yan etki|/jan etˈki/
+iyileştirmek|/ijileʃtiɾˈmek/
+önlem almak|/œnˈlem alˈmak/
+hijyen|/hiʒˈjen/
+el yıkamak|/el jɯkaˈmak/
+maske|/masˈke/
+karantina|/kaɾantiˈna/
+sağlık sigortası|/saːˈlɯk sigoɾtaˈsɯ/
+iş ilanı|/iʃ ilaˈnɯ/
+iş başvurusu|/iʃ baʃvuɾuˈsu/
+iş tanımı|/iʃ tanɯˈmɯ/
+nitelikli|/nitelikˈli/
+vasıfsız|/vasɯfˈsɯz/
+tam zamanlı|/tam zamanˈlɯ/
+yarı zamanlı|/jaˈɾɯ zamanˈlɯ/
+uzaktan çalışmak|/uzakˈtan tʃalɯʃˈmak/
+işveren|/iʃveˈɾen/
+işçi hakları|/iʃˈtʃi haklaˈɾɯ/
+sendika|/sendiˈka/
+grev|/gɾev/
+asgari ücret|/asgaˈɾi ydʒˈɾet/
+prim|/pɾim/
+kıdem|/kɯˈdem/
+performans|/peɾfoɾˈmans/
+geri bildirim|/geˈɾi bildiˈɾim/
+motivasyon|/motivasˈjon/
+iş yükü|/iʃ jyˈky/
+tükenmişlik|/tykenmiʃˈlik/
+seyahat sigortası|/sejaˈhat sigoɾtaˈsɯ/
+konsolosluk|/konsolosˈluk/
+büyükelçilik|/byjykeltʃiˈlik/
+oturma izni|/otuɾˈma izˈni/
+çalışma izni|/tʃalɯʃˈma izˈni/
+gümrük kontrolü|/gymˈɾyk kontɾoˈly/
+pasaport kontrolü|/pasaˈpoɾt kontɾoˈly/
+uçuş numarası|/uˈtʃuʃ numaɾaˈsɯ/
+biniş kartı|/biˈniʃ kaɾˈtɯ/
+kapı numarası|/kaˈpɯ numaɾaˈsɯ/
+el bagajı|/el bagaˈʒɯ/
+fazla bagaj|/fazˈla baˈgaʒ/
+döviz kuru|/dœˈviz kuˈɾu/
+para bozdurmak|/paˈɾa bozduɾˈmak/
+yol arkadaşı|/jol aɾkadaˈʃɯ/
+konaklamak|/konaklaˈmak/
+pansiyon|/pansiˈjon/
+hostel|/hosˈtel/
+yerel mutfak|/jeˈɾel mutˈfak/
+kültür şoku|/kylˈtyɾ ʃoˈku/
+heyecanlanmak|/hejedʒanlanˈmak/
+şaşkınlık|/ʃaʃkɯnˈlɯk/
+şaşkın|/ʃaʃˈkɯn/
+korkmuş|/koɾkˈmuʃ/
+sinirli olmak|/siniɾˈli olˈmak/
+öfkelenmek|/œfkelenˈmek/
+hüzün|/hyˈzyn/
+hüzünlü|/hyzynˈly/
+neşe|/neˈʃe/
+coşku|/dʒoʃˈku/
+tutku|/tutˈku/
+nefret|/nefˈɾet/
+acıma|/adʒɯˈma/
+şefkat|/ʃefˈkat/
+minnet|/minˈnet/
+minnettar|/minnetˈtaɾ/
+bıkkınlık|/bɯkkɯnˈlɯk/
+pişmanlık|/piʃmanˈlɯk/
+hayranlık|/hajɾanˈlɯk/
+hayran|/hajˈɾan/
+araştırmaya göre|/aɾaʃtɯɾmaˈja ˈgœɾe/
+uzmanlara göre|/uzmanlaˈɾa ˈgœɾe/
+bir başka deyişle|/biɾ baʃˈka dejiʃˈle/
+örnek olarak|/œɾˈnek olaˈɾak/
+kısaca söylemek gerekirse|/kɯsaˈdʒa sœjleˈmek geɾekiɾˈse/
+belirtmek gerekir ki|/beliɾtˈmek geɾeˈkiɾ ki/
+ikinci olarak|/ikinˈdʒi olaˈɾak/
+sonuç itibariyle|/soˈnutʃ itibaɾijˈle/
+genel anlamda|/geˈnel anlamˈda/
+bu açıdan|/bu atʃɯˈdan/
+bu bağlamda|/bu baːlamˈda/
+söz konusu|/sœz konuˈsu/
+ele almak|/eˈle alˈmak/
+yer almak|/jeɾ alˈmak/
+yer vermek|/jeɾ veɾˈmek/
+önem taşımak|/œˈnem taʃɯˈmak/
+rol oynamak|/ɾol ojnaˈmak/
+katkıda bulunmak|/katkɯˈda bulunˈmak/
+etkisi olmak|/etkiˈsi olˈmak/
+sonuç vermek|/soˈnutʃ veɾˈmek/
+söz|/sœz/
+tür|/tyɾ/
+adım|/aˈdɯm/
+yapı|/jaˈpɯ/
+sistem|/sisˈtem/
+düzen|/dyˈzen/
+düzenleme|/dyzenleˈme/
+model|/moˈdel/
+kalıp|/kaˈlɯp/
+şablon|/ʃabˈlon/
+çerçeve|/tʃeɾtʃeˈve/
+kapsam|/kapˈsam/
+bağlam|/baːˈlam/
+ilke|/ilˈke/
+norm|/noɾm/
+kriter|/kɾiˈteɾ/
+ölçüt|/œlˈtʃyt/
+istisna|/istisˈna/
+öğe|/œˈe/
+bileşen|/bileˈʃen/
+değişim|/deiˈʃim/
+dönüşüm|/dœnyˈʃym/
+gelişim|/geliˈʃim/
+ilerleme|/ileɾleˈme/
+gerileme|/geɾileˈme/
+aşama|/aʃaˈma/
+evre|/evˈɾe/
+basamak|/basaˈmak/
+devir|/deˈviɾ/
+yaklaşım|/jaklaˈʃɯm/
+eğilim|/eiˈlim/
+beklenti|/beklenˈti/
+tahmin|/tahˈmin/
+etken|/etˈken/
+karşılık|/kaɾʃɯˈlɯk/
+bedel|/beˈdel/
+yarar|/jaˈɾaɾ/
+fayda|/fajˈda/
+katkı|/katˈkɯ/
+teşvik|/teʃˈvik/
+zorluk|/zoɾˈluk/
+güçlük|/gytʃˈlyk/
+sıkıntı|/sɯkɯnˈtɯ/
+yük|/jyk/
+risk|/ɾisk/
+tehlike|/tehliˈke/
+çare|/tʃaˈɾe/
+kusur|/kuˈsuɾ/
+zayıflık|/zajɯfˈlɯk/
+yanlışlık|/janlɯʃˈlɯk/
+yanılgı|/janɯlˈgɯ/
+tutarlılık|/tutaɾlɯˈlɯk/
+ayrım|/ajˈɾɯm/
+karşıtlık|/kaɾʃɯtˈlɯk/
+gözlem|/gœzˈlem/
+buluş|/buˈluʃ/
+yenilik|/jeniˈlik/
+birikim|/biɾiˈkim/
+beceri|/bedʒeˈɾi/
+ustalık|/ustaˈlɯk/
+ücret|/ydʒˈɾet/
+servet|/seɾˈvet/
+mülk|/mylk/
+geçim|/geˈtʃim/
+alacak|/alaˈdʒak/
+zam|/zam/
+harç|/haɾtʃ/
+aidat|/aiˈdat/
+vade|/vaˈde/
+bakiye|/bakiˈje/
+makbuz|/makˈbuz/
+dekont|/deˈkont/
+poliçe|/poliˈtʃe/
+teminat|/temiˈnat/
+güvence|/gyvenˈdʒe/
+hibe|/hiˈbe/
+taahhüt|/taahˈhyt/
+peşinat|/peʃiˈnat/
+durgunluk|/duɾgunˈluk/
+çöküş|/tʃœˈkyʃ/
+silah|/siˈlah/
+saldırı|/saldɯˈɾɯ/
+savunma|/savunˈma/
+general|/geneˈɾal/
+komutan|/komuˈtan/
+subay|/suˈbaj/
+er|/eɾ/
+bomba|/bomˈba/
+füze|/fyˈze/
+tank|/tank/
+tüfek|/tyˈfek/
+tabanca|/tabanˈdʒa/
+mermi|/meɾˈmi/
+müttefik|/mytteˈfik/
+ateşkes|/ateʃˈkes/
+antlaşma|/antlaʃˈma/
+karakol|/kaɾaˈkol/
+cephe|/dʒepˈhe/
+denizaltı|/denizalˈtɯ/
+harp|/haɾp/
+cinayet|/dʒinaˈjet/
+suikast|/suiˈkast/
+infaz|/inˈfaz/
+rüşvet|/ɾyʃˈvet/
+hile|/hiˈle/
+komplo|/kompˈlo/
+çete|/tʃeˈte/
+casus|/dʒaˈsus/
+ihbar|/ihˈbaɾ/
+savcı|/savˈdʒɯ/
+jüri|/ʒyˈɾi/
+mahkum|/mahˈkum/
+icra|/idʒˈɾa/
+tazminat|/tazmiˈnat/
+ihlal|/ihˈlal/
+zulüm|/zuˈlym/
+rehin|/ɾeˈhin/
+esir|/eˈsiɾ/
+hüküm|/hyˈkym/
+yemin|/jeˈmin/
+rejim|/ɾeˈʒim/
+ittifak|/ittiˈfak/
+koalisyon|/koalisˈjon/
+konsey|/konˈsej/
+heyet|/heˈjet/
+eyalet|/ejaˈlet/
+makam|/maˈkam/
+yetkili|/jetkiˈli/
+propaganda|/pɾopaganˈda/
+reform|/ɾeˈfoɾm/
+devrim|/devˈɾim/
+ulus|/uˈlus/
+ırk|/ɯɾk/
+etnik|/etˈnik/
+mülteci|/mylteˈdʒi/
+kitle|/kitˈle/
+topluluk|/topluˈluk/
+vakıf|/vaˈkɯf/
+teşkilat|/teʃkiˈlat/
+birlik|/biɾˈlik/
+astım|/asˈtɯm/
+migren|/migˈɾen/
+ülser|/ylˈseɾ/
+kolesterol|/kolesteˈɾol/
+obezite|/obeziˈte/
+ishal|/isˈhal/
+kabızlık|/kabɯzˈlɯk/
+bayılma|/bajɯlˈma/
+şurup|/ʃuˈɾup/
+merhem|/meɾˈhem/
+şırınga|/ʃɯɾɯnˈga/
+sargı|/saɾˈgɯ/
+alçı|/alˈtʃɯ/
+ameliyathane|/amelijathaˈne/
+nabız|/naˈbɯz/
+klinik|/kliˈnik/
+vaka|/vaˈka/
+karbonhidrat|/kaɾbonhidˈɾat/
+kalsiyum|/kalsiˈjum/
+mineral|/mineˈɾal/
+göz kapağı|/gœz kapaˈɯ/
+kirpik|/kiɾˈpik/
+şakak|/ʃaˈkak/
+ense|/enˈse/
+dişeti|/diʃeˈti/
+kalça|/kalˈtʃa/
+baldır|/balˈdɯɾ/
+ayak bileği|/aˈjak bileˈi/
+avuç|/aˈvutʃ/
+karaciğer|/kaɾadʒiˈeɾ/
+bağırsak|/baɯɾˈsak/
+organ|/oɾˈgan/
+doku|/doˈku/
+hücre|/hydʒˈɾe/
+damar|/daˈmaɾ/
+ter|/teɾ/
+gözyaşı|/gœzjaˈʃɯ/
+tükürük|/tykyˈɾyk/
+yürek|/jyˈɾek/
+oksijen|/oksiˈʒen/
+keder|/keˈdeɾ/
+hayret|/hajˈɾet/
+şükran|/ʃykˈɾan/
+telaş|/teˈlaʃ/
+gerginlik|/geɾginˈlik/
+kızgınlık|/kɯzgɯnˈlɯk/
+suçluluk|/sutʃluˈluk/
+umutsuzluk|/umutsuzˈluk/
+çaresizlik|/tʃaɾesizˈlik/
+mahcubiyet|/mahdʒubiˈjet/
+rahatlık|/ɾahatˈlɯk/
+sükûnet|/sykuːˈnet/
+tahammül|/tahamˈmyl/
+merhamet|/meɾhaˈmet/
+arzu|/aɾˈzu/
+haz|/haz/
+dehşet|/dehˈʃet/
+panik|/paˈnik/
+tatmin|/tatˈmin/
+dilek|/diˈlek/
+ömür|/œˈmyɾ/
+cenaze|/dʒenaˈze/
+mezar|/meˈzaɾ/
+yas|/jas/
+dert|/deɾt/
+şeref|/ʃeˈɾef/
+iman|/iˈman/
+mucize|/mudʒiˈze/
+bereket|/beɾeˈket/
+irade|/iɾaˈde/
+itaat|/itaˈat/
+gayret|/gajˈɾet/
+çaba|/tʃaˈba/
+zahmet|/zahˈmet/
+şart|/ʃaɾt/
+rica|/ɾiˈdʒa/
+emanet|/emaˈnet/
+armağan|/aɾmaˈan/
+takdir|/takˈdiɾ/
+laf|/laf/
+açlık|/atʃˈlɯk/
+işkence|/iʃkenˈdʒe/
+köle|/kœˈle/
+hain|/haˈin/
+sarhoş|/saɾˈhoʃ/
+içki|/itʃˈki/
+tütün|/tyˈtyn/
+bahis|/baˈhis/
+küfür|/kyˈfyɾ/
+alay|/aˈlaj/
+kin|/kin/
+ısrar|/ɯsˈɾaɾ/
+ihmal|/ihˈmal/
+inkar|/inˈkaɾ/
+itiraz|/itiˈɾaz/
+uyarı|/ujaˈɾɯ/
+onay|/oˈnaj/
+hakaret|/hakaˈɾet/
+vaat|/vaˈat/
+muamele|/muameˈle/
+ısı|/ɯˈsɯ/
+buhar|/buˈhaɾ/
+duman|/duˈman/
+kül|/kyl/
+çamur|/tʃaˈmuɾ/
+kömür|/kœˈmyɾ/
+asit|/aˈsit/
+kristal|/kɾisˈtal/
+zehir|/zeˈhiɾ/
+radyasyon|/ɾadjasˈjon/
+damla|/damˈla/
+akım|/aˈkɯm/
+kuvvet|/kuvˈvet/
+gövde|/gœvˈde/
+mantar|/manˈtaɾ/
+diken|/diˈken/
+tomurcuk|/tomuɾˈdʒuk/
+çalı|/tʃaˈlɯ/
+kıyı|/kɯˈjɯ/
+ufuk|/uˈfuk/
+sağanak|/saaˈnak/
+yıldırım|/jɯldɯˈɾɯm/
+hortum|/hoɾˈtum/
+meltem|/melˈtem/
+esinti|/esinˈti/
+poyraz|/pojˈɾaz/
+lodos|/loˈdos/
+pus|/pus/
+kırağı|/kɯɾaˈɯ/
+çisenti|/tʃisenˈti/
+yayla|/jajˈla/
+plato|/plaˈto/
+vaha|/vaˈha/
+koy|/koj/
+ırmak|/ɯɾˈmak/
+gölet|/gœˈlet/
+pınar|/pɯˈnaɾ/
+çakıl|/tʃaˈkɯl/
+boğaz|/boˈaz/
+baraj|/baˈɾaʒ/
+köpek balığı|/kœˈpek balɯˈɯ/
+ahtapot|/ahtaˈpot/
+denizanası|/denizanaˈsɯ/
+timsah|/timˈsah/
+kurbağa|/kuɾbaˈa/
+yarasa|/jaɾaˈsa/
+kirpi|/kiɾˈpi/
+çakal|/tʃaˈkal/
+sırtlan|/sɯɾtˈlan/
+leopar|/leoˈpaɾ/
+ceylan|/dʒejˈlan/
+akrep|/akˈɾep/
+solucan|/soluˈdʒan/
+martı|/maɾˈtɯ/
+karga|/kaɾˈga/
+serçe|/seɾˈtʃe/
+kırlangıç|/kɯɾlanˈgɯtʃ/
+leylek|/lejˈlek/
+ördek|/œɾˈdek/
+tavus kuşu|/taˈvus kuˈʃu/
+maya|/maˈja/
+salça|/salˈtʃa/
+sirke|/siɾˈke/
+turşu|/tuɾˈʃu/
+pekmez|/pekˈmez/
+kaymak|/kajˈmak/
+krema|/kɾeˈma/
+lor|/loɾ/
+tereyağı|/teɾejaˈɯ/
+zeytinyağı|/zejtinjaˈɯ/
+kıyma|/kɯjˈma/
+sucuk|/suˈdʒuk/
+pastırma|/pastɯɾˈma/
+nohut|/noˈhut/
+bulgur|/bulˈguɾ/
+erişte|/eɾiʃˈte/
+kimyon|/kimˈjon/
+maydanoz|/majdaˈnoz/
+dereotu|/deɾeoˈtu/
+nane|/naˈne/
+dolma|/dolˈma/
+sarma|/saɾˈma/
+pide|/piˈde/
+gözleme|/gœzleˈme/
+poğaça|/poaˈtʃa/
+açma|/atʃˈma/
+helva|/helˈva/
+aşure|/aʃuˈɾe/
+köfte|/kœfˈte/
+pirzola|/piɾzoˈla/
+biftek|/bifˈtek/
+tavuk göğsü|/taˈvuk gœːˈsy/
+hamsi|/hamˈsi/
+levrek|/levˈɾek/
+midye|/midˈje/
+karides|/kaɾiˈdes/
+fasulye|/fasulˈje/
+makarna|/makaɾˈna/
+yoğurt|/joˈuɾt/
+yiyecek|/jijeˈdʒek/
+avize|/aviˈze/
+yorgan|/joɾˈgan/
+çarşaf|/tʃaɾˈʃaf/
+nevresim|/nevɾeˈsim/
+kilim|/kiˈlim/
+askı|/asˈkɯ/
+kova|/koˈva/
+deterjan|/deteɾˈʒan/
+şampuan|/ʃampuˈan/
+diş macunu|/diʃ madʒuˈnu/
+tarak|/taˈɾak/
+derin dondurucu|/deˈɾin donduɾuˈdʒu/
+elektrik süpürgesi|/elektˈɾik sypyɾgeˈsi/
+menteşe|/menteˈʃe/
+kapak|/kaˈpak/
+ip|/ip/
+halat|/haˈlat/
+zincir|/zinˈdʒiɾ/
+tel|/tel/
+boru|/boˈɾu/
+gereç|/geˈɾetʃ/
+edevat|/edeˈvat/
+tornavida|/toɾnaviˈda/
+pense|/penˈse/
+testere|/testeˈɾe/
+matkap|/matˈkap/
+vida|/viˈda/
+fırça|/fɯɾˈtʃa/
+kablo|/kabˈlo/
+plaka|/plaˈka/
+ruhsat|/ɾuhˈsat/
+vites|/viˈtes/
+kaput|/kaˈput/
+egzoz|/egˈzoz/
+mazot|/maˈzot/
+yakıt|/jaˈkɯt/
+yedek|/jeˈdek/
+hasar|/haˈsaɾ/
+çarpışma|/tʃaɾpɯʃˈma/
+kürek|/kyˈɾek/
+katı|/kaˈtɯ/
+esnek|/esˈnek/
+dayanıklı|/dajanɯkˈlɯ/
+kırılgan|/kɯɾɯlˈgan/
+yapışkan|/japɯʃˈkan/
+kaygan|/kajˈgan/
+pürüzsüz|/pyɾyzˈsyz/
+pürüzlü|/pyɾyzˈly/
+sivri|/sivˈɾi/
+kör|/kœɾ/
+paslı|/pasˈlɯ/
+küflü|/kyfˈly/
+çürük|/tʃyˈɾyk/
+bayat|/baˈjat/
+olgun|/olˈgun/
+ham|/ham/
+buruk|/buˈɾuk/
+yavan|/jaˈvan/
+baharatlı|/bahaɾatˈlɯ/
+yağsız|/jaːˈsɯz/
+soluk|/soˈluk/
+mat|/mat/
+rengârenk|/ɾengaːˈɾenk/
+alacalı|/aladʒaˈlɯ/
+benekli|/benekˈli/
+çizgili|/tʃizgiˈli/
+kareli|/kaɾeˈli/
+dalgalı|/dalgaˈlɯ/
+cansız|/dʒanˈsɯz/
+hareketli|/haɾeketˈli/
+ıssız|/ɯsˈsɯz/
+tenha|/tenˈha/
+gürültülü|/gyɾyltyˈly/
+bulanık|/bulaˈnɯk/
+sade|/saˈde/
+yalın|/jaˈlɯn/
+çekici|/tʃekiˈdʒi/
+cazip|/dʒaˈzip/
+itici|/itiˈdʒi/
+iğrenç|/iːˈɾentʃ/
+şahane|/ʃahaˈne/
+nefis|/neˈfis/
+rezil|/ɾeˈzil/
+utanç verici|/uˈtantʃ veɾiˈdʒi/
+dehşet verici|/dehˈʃet veɾiˈdʒi/
+saçma|/satʃˈma/
+anlamlı|/anlamˈlɯ/
+anlamsız|/anlamˈsɯz/
+önemsiz|/œnemˈsiz/
+makul|/maˈkul/
+akla yatkın|/akˈla jatˈkɯn/
+kritik|/kɾiˈtik/
+hayati|/hajaˈti/
+öncelikli|/œndʒelikˈli/
+ikincil|/ikinˈdʒil/
+başlıca|/baʃlɯˈdʒa/
+asıl|/aˈsɯl/
+kaçınılmaz|/katʃɯnɯlˈmaz/
+muhtemel|/muhteˈmel/
+olağan|/olaˈan/
+geleneksel|/gelenekˈsel/
+güncel|/gynˈdʒel/
+köklü|/kœkˈly/
+yerleşik|/jeɾleˈʃik/
+evrensel|/evɾenˈsel/
+küresel|/kyɾeˈsel/
+bölgesel|/bœlgeˈsel/
+kamusal|/kamuˈsal/
+serbest|/seɾˈbest/
+zorunlu|/zoɾunˈlu/
+sınırlı|/sɯnɯɾˈlɯ/
+kısıtlı|/kɯsɯtˈlɯ/
+adil|/aˈdil/
+haksız|/hakˈsɯz/
+onurlu|/onuɾˈlu/
+şerefli|/ʃeɾefˈli/
+bağımlı|/baɯmˈlɯ/
+radikal|/ɾadiˈkal/
+liberal|/libeˈɾal/
+muhafazakâr|/muhafazaˈkaːɾ/
+duygusal|/dujguˈsal/
+meraklı|/meɾakˈlɯ/
+istekli|/istekˈli/
+isteksiz|/istekˈsiz/
+hevesli|/hevesˈli/
+azimli|/azimˈli/
+tutkulu|/tutkuˈlu/
+ılımlı|/ɯlɯmˈlɯ/
+titiz|/tiˈtiz/
+özenli|/œzenˈli/
+özensiz|/œzenˈsiz/
+kayıtsız|/kajɯtˈsɯz/
+ilgisiz|/ilgiˈsiz/
+alaycı|/alajˈdʒɯ/
+kırıcı|/kɯɾɯˈdʒɯ/
+nankör|/nanˈkœɾ/
+vefalı|/vefaˈlɯ/
+vefasız|/vefaˈsɯz/
+saygısız|/sajgɯˈsɯz/
+sorumsuz|/soɾumˈsuz/
+konuşkan|/konuʃˈkan/
+suskun|/susˈkun/
+girişken|/giɾiʃˈken/
+ağırbaşlı|/aɯɾbaʃˈlɯ/
+şakacı|/ʃakaˈdʒɯ/
+esprili|/espɾiˈli/
+ürkek|/yɾˈkek/
+çekingen|/tʃekinˈgen/
+kötümser|/kœtymˈseɾ/
+şüpheci|/ʃypheˈdʒi/
+umutlu|/umutˈlu/
+umutsuz|/umutˈsuz/
+bağnaz|/baːˈnaz/
+tutucu|/tutuˈdʒu/
+içe dönük|/iˈtʃe dœˈnyk/
+dışa dönük|/dɯˈʃa dœˈnyk/
+mantıksal|/mantɯkˈsal/
+akılcı|/akɯlˈdʒɯ/
+bilinçsiz|/bilintʃˈsiz/
+kasıtlı|/kasɯtˈlɯ/
+kaynakça|/kajnakˈtʃa/
+dipnot|/dipˈnot/
+özet|/œˈzet/
+taslak|/tasˈlak/
+önsöz|/œnˈsœz/
+paragraf|/paɾagˈɾaf/
+alıntı|/alɯnˈtɯ/
+atıf|/aˈtɯf/
+dayanak|/dajaˈnak/
+gerekçe|/geɾekˈtʃe/
+sav|/sav/
+çıkarım|/tʃɯkaˈɾɯm/
+genelleme|/genelleˈme/
+kanı|/kaˈnɯ/
+önyargı|/œnjaɾˈgɯ/
+klişe|/kliˈʃe/
+ironi|/iɾoˈni/
+benzetme|/benzetˈme/
+abartı|/abaɾˈtɯ/
+üslup|/ysˈlup/
+akıcılık|/akɯdʒɯˈlɯk/
+vurgu|/vuɾˈgu/
+tonlama|/tonlaˈma/
+şive|/ʃiˈve/
+argo|/aɾˈgo/
+deyim|/deˈjim/
+atasözü|/atasœˈzy/
+terim|/teˈɾim/
+sözcük|/sœzˈdʒyk/
+hece|/heˈdʒe/
+ünsüz|/ynˈsyz/
+ek|/ek/
+özne|/œzˈne/
+yüklem|/jykˈlem/
+nesne|/nesˈne/
+tümleç|/tymˈletʃ/
+mecaz|/meˈdʒaz/
+önerme|/œneɾˈme/
+sanı|/saˈnɯ/
+tasvir|/tasˈviɾ/
+vasiyet|/vasiˈjet/
+varis|/vaˈɾis/
+tapu|/taˈpu/
+ipotek|/ipoˈtek/
+senet|/seˈnet/
+kefil|/keˈfil/
+vekalet|/vekaˈlet/
+noter|/noˈteɾ/
+mühür|/myˈhyɾ/
+tüzük|/tyˈzyk/
+yönetmelik|/jœnetmeˈlik/
+genelge|/genelˈge/
+yönerge|/jœneɾˈge/
+talimat|/taliˈmat/
+emir|/eˈmiɾ/
+yasak|/jaˈsak/
+muafiyet|/muafiˈjet/
+ayrıcalık|/ajɾɯdʒaˈlɯk/
+tekel|/teˈkel/
+patent|/paˈtent/
+seçmen|/setʃˈmen/
+sandık|/sanˈdɯk/
+miting|/miˈting/
+slogan|/sloˈgan/
+ideoloji|/ideoloˈʒi/
+muhalif|/muhaˈlif/
+yandaş|/janˈdaʃ/
+kamuoyu yoklaması|/kamuoˈju joklamaˈsɯ/
+nüfus sayımı|/nyˈfus sajɯˈmɯ/
+kentleşme|/kentleʃˈme/
+sanayileşme|/sanajileʃˈme/
+küreselleşme|/kyɾeselleʃˈme/
+uzlaşı|/uzlaˈʃɯ/
+mutabakat|/mutabaˈkat/
+dayanışma|/dajanɯʃˈma/
+yardımlaşma|/jaɾdɯmlaʃˈma/
+gönüllülük|/gœnyllyˈlyk/
+hayırsever|/hajɯɾseˈveɾ/
+bağışçı|/baɯʃˈtʃɯ/
+lisans|/liˈsans/
+çekişme|/tʃekiʃˈme/
+husumet|/husuˈmet/
+düşmanlık|/dyʃmanˈlɯk/
+kargaşa|/kaɾgaˈʃa/
+karmaşa|/kaɾmaˈʃa/
+huzursuzluk|/huzuɾsuzˈluk/
+ayaklanma|/ajaklanˈma/
+darbe|/daɾˈbe/
+belirsizlik|/beliɾsizˈlik/
+güvensizlik|/gyvensizˈlik/
+istikrar|/istikˈɾaɾ/
+şeffaflık|/ʃeffafˈlɯk/
+yolsuzluk|/jolsuzˈluk/
+adam kayırma|/aˈdam kajɯɾˈma/
+enkaz|/enˈkaz/
+harabe|/haɾaˈbe/
+kalıntı|/kalɯnˈtɯ/
+iz|/iz/
+işaret|/iʃaˈɾet/
+çağrı|/tʃaːˈɾɯ/
+teslim|/tesˈlim/
+adet|/aˈdet/
+kurum|/kuˈɾum/
+daire|/daiˈɾe/
+kısım|/kɯˈsɯm/
+temas|/teˈmas/
+rakip|/ɾaˈkip/
+patlama|/patlaˈma/
+alım|/aˈlɯm/
+potansiyel|/potansiˈjel/
+galibiyet|/galibiˈjet/
+acele|/adʒeˈle/
+imha|/imˈha/
+konferans|/konfeˈɾans/
+koku|/koˈku/
+vesile|/vesiˈle/
+şahıs|/ʃaˈhɯs/
+öncü|/œnˈdʒy/
+referans|/ɾefeˈɾans/
+mağlubiyet|/maːlubiˈjet/
+kopya|/kopˈja/
+ilave|/ilaˈve/
+akademi|/akadeˈmi/
+nöbet|/nœˈbet/
+ayar|/aˈjaɾ/
+taktik|/takˈtik/
+mizah|/miˈzah/
+felaket|/felaˈket/
+mola|/moˈla/
+isabet|/isaˈbet/
+kazı|/kaˈzɯ/
+ikamet|/ikaˈmet/
+hücum|/hyˈdʒum/
+espri|/espˈɾi/
+disiplin|/disipˈlin/
+danışman|/danɯʃˈman/
+takviye|/takviˈje/
+algı|/alˈgɯ/
+tavır|/taˈvɯɾ/
+rakam|/ɾaˈkam/
+medeniyet|/medeniˈjet/
+uygarlık|/ujgaɾˈlɯk/
+töre|/tœˈɾe/
+görenek|/gœɾeˈnek/
+köken|/kœˈken/
+fazilet|/faziˈlet/
+sezgi|/sezˈgi/
+kabiliyet|/kabiliˈjet/
+yeterlilik|/jeteɾliˈlik/
+zaaf|/zaˈaf/
+sembol|/semˈbol/
+marş|/maɾʃ/
+arşiv|/aɾˈʃiv/
+dram|/dɾam/
+kaos|/kaˈos/
+küme|/kyˈme/
+hamle|/hamˈle/
+dikiş|/diˈkiʃ/
+takas|/taˈkas/
+telif|/teˈlif/
+doruk|/doˈɾuk/
+dip|/dip/
+taban|/taˈban/
+uç|/utʃ/
+çekirdek|/tʃekiɾˈdek/
+öz|/œz/
+eşik|/eˈʃik/
+odak|/oˈdak/
+girdi|/giɾˈdi/
+çıktı|/tʃɯkˈtɯ/
+fazlalık|/fazlaˈlɯk/
+tortu|/toɾˈtu/
+yıkıntı|/jɯkɯnˈtɯ/
+cemaat|/dʒemaˈat/
+mezhep|/mezˈhep/
+kurban|/kuɾˈban/
+ayin|/aˈjin/
+holding|/holˈding/
+hazine|/haziˈne/
+avcı|/avˈdʒɯ/
+yok etmek|/jok etˈmek/
+elde etmek|/elˈde etˈmek/
+üye olmak|/yˈje olˈmak/
+zarar vermek|/zaˈɾaɾ veɾˈmek/
+teklif etmek|/tekˈlif etˈmek/
+yerine getirmek|/jeɾiˈne getiɾˈmek/
+meydana getirmek|/mejdaˈna getiɾˈmek/
+temin etmek|/teˈmin etˈmek/
+rekabet etmek|/ɾekaˈbet etˈmek/
+onay vermek|/oˈnaj veɾˈmek/
+karşı koymak|/ˈkaɾʃɯ kojˈmak/
+ortaya koymak|/oɾtaˈja kojˈmak/
+ayırt etmek|/aˈjɯɾt etˈmek/
+açığa çıkarmak|/atʃɯˈa tʃɯkaɾˈmak/
+ihmal etmek|/ihˈmal etˈmek/
+yetki vermek|/jetˈki veɾˈmek/
+göz ardı etmek|/gœz aɾˈdɯ etˈmek/
+ispat etmek|/isˈpat etˈmek/
+rehberlik etmek|/ɾehbeɾˈlik etˈmek/
+devam ettirmek|/deˈvam ettiɾˈmek/
+sunmak|/sunˈmak/
+bozmak|/bozˈmak/
+düzeltmek|/dyzeltˈmek/
+müzakere etmek|/myzakeˈɾe etˈmek/
+vazgeçmek|/vazgetʃˈmek/
+bildirmek|/bildiɾˈmek/
+israf etmek|/isˈɾaf etˈmek/
+edinmek|/edinˈmek/
+yürütmek|/jyɾytˈmek/
+gizlemek|/gizleˈmek/
+tahsil etmek|/tahˈsil etˈmek/
+yenmek|/jenˈmek/
+uymak|/ujˈmak/
+katlanmak|/katlanˈmak/
+dönüştürmek|/dœnyʃtyɾˈmek/
+ilerlemek|/ileɾleˈmek/
+kabullenmek|/kabullenˈmek/
+erişmek|/eɾiʃˈmek/
+iletmek|/iletˈmek/
+yönlendirmek|/jœnlendiɾˈmek/
+kandırmak|/kandɯɾˈmak/
+aldatmak|/aldatˈmak/
+yanıltmak|/janɯltˈmak/
+inandırmak|/inandɯɾˈmak/
+aktarmak|/aktaɾˈmak/
+yarışmak|/jaɾɯʃˈmak/
+direnmek|/diɾenˈmek/
+onarmak|/onaɾˈmak/
+atamak|/ataˈmak/
+görevlendirmek|/gœɾevlendiɾˈmek/
+sınırlamak|/sɯnɯɾlaˈmak/
+kısıtlamak|/kɯsɯtlaˈmak/
+mahvetmek|/mahvetˈmek/
+öngörmek|/œngœɾˈmek/
+önemsemek|/œnemseˈmek/
+umursamak|/umuɾsaˈmak/
+küçümsemek|/kytʃymseˈmek/
+zannetmek|/zannetˈmek/
+kuşkulanmak|/kuʃkulanˈmak/
+irdelemek|/iɾdeleˈmek/
+kıyaslamak|/kɯjaslaˈmak/
+sıralamak|/sɯɾalaˈmak/
+benimsemek|/benimseˈmek/
+uzlaşmak|/uzlaʃˈmak/
+çatışmak|/tʃatɯʃˈmak/
+çekişmek|/tʃekiʃˈmek/
+farklılaşmak|/faɾklɯlaʃˈmak/
+genişlemek|/geniʃleˈmek/
+daralmak|/daɾalˈmak/
+küçülmek|/kytʃylˈmek/
+hızlanmak|/hɯzlanˈmak/
+yavaşlamak|/javaʃlaˈmak/
+gerilemek|/geɾileˈmek/
+borçlanmak|/boɾtʃlanˈmak/
+tüketmek|/tyketˈmek/
+yatırmak|/jatɯɾˈmak/
+kesintiye uğramak|/kesintiˈje uːɾaˈmak/
+aşmak|/aʃˈmak/
+atlatmak|/atlatˈmak/
+geçiştirmek|/getʃiʃtiɾˈmek/
+pişman olmak|/piʃˈman olˈmak/
+hayran olmak|/hajˈɾan olˈmak/
+hayret etmek|/hajˈɾet etˈmek/
+iç çekmek|/itʃ tʃekˈmek/
+kahkaha atmak|/kahkaˈha atˈmak/
+imrenmek|/imɾenˈmek/
+iğrenmek|/iːɾenˈmek/
+tiksinmek|/tiksinˈmek/
+irkilmek|/iɾkilˈmek/
+ürkmek|/yɾkˈmek/
+kaygılanmak|/kajgɯlanˈmak/
+sabretmek|/sabɾetˈmek/
+sabırsızlanmak|/sabɯɾsɯzlanˈmak/
+bıkmak|/bɯkˈmak/
+bunalmak|/bunalˈmak/
+sıkılmak|/sɯkɯlˈmak/
+coşmak|/dʒoʃˈmak/
+kızarmak|/kɯzaɾˈmak/
+hıçkırmak|/hɯtʃkɯɾˈmak/
+kekelemek|/kekeleˈmek/
+kavramak|/kavɾaˈmak/
+sezmek|/sezˈmek/
+algılamak|/algɯlaˈmak/
+özendirmek|/œzendiɾˈmek/
+caydırmak|/dʒajdɯɾˈmak/
+kışkırtmak|/kɯʃkɯɾtˈmak/
+yatıştırmak|/jatɯʃtɯɾˈmak/
+avutmak|/avutˈmak/
+teselli etmek|/teselˈli etˈmek/
+kınamak|/kɯnaˈmak/
+aklamak|/aklaˈmak/
+haklı çıkarmak|/hakˈlɯ tʃɯkaɾˈmak/
+kanıksamak|/kanɯksaˈmak/
+içselleştirmek|/itʃselleʃtiɾˈmek/
+yönelmek|/jœnelˈmek/
+odaklanmak|/odaklanˈmak/
+yoğunlaşmak|/jounlaʃˈmak/
+dalmak|/dalˈmak/
+öğütlemek|/œytleˈmek/
+mırıldanmak|/mɯɾɯldanˈmak/
+vurmak|/vuɾˈmak/
+savurmak|/savuɾˈmak/
+sallamak|/sallaˈmak/
+sarsmak|/saɾsˈmak/
+ezmek|/ezˈmek/
+sıkmak|/sɯkˈmak/
+ovmak|/ovˈmak/
+kazımak|/kazɯˈmak/
+kazmak|/kazˈmak/
+gömmek|/gœmˈmek/
+germek|/geɾˈmek/
+bükmek|/bykˈmek/
+sürünmek|/syɾynˈmek/
+devrilmek|/devɾilˈmek/
+yuvarlanmak|/juvaɾlanˈmak/
+sıçramak|/sɯtʃɾaˈmak/
+yorulmak|/joɾulˈmak/
+çakmak|/tʃakˈmak/
+takmak|/takˈmak/
+sökmek|/sœkˈmek/
+çürümek|/tʃyɾyˈmek/
+paslanmak|/paslanˈmak/
+solmak|/solˈmak/
+kurumak|/kuɾuˈmak/
+buharlaşmak|/buhaɾlaʃˈmak/
+kaynamak|/kajnaˈmak/
+toparlanmak|/topaɾlanˈmak/
+bütünleşmek|/bytynleʃˈmek/
+kaynaşmak|/kajnaʃˈmak/
+bölünmek|/bœlynˈmek/
+parçalanmak|/paɾtʃalanˈmak/
+dağılmak|/daɯlˈmak/
+yaşlanmak|/jaʃlanˈmak/
+yerleşmek|/jeɾleʃˈmek/
+sığınmak|/sɯɯnˈmak/
+barınmak|/baɾɯnˈmak/
+göç etmek|/gœtʃ etˈmek/
+sürgün etmek|/syɾˈgyn etˈmek/
+hayatını kaybetmek|/hajatɯˈnɯ kajbetˈmek/
+iade etmek|/iaˈde etˈmek/
+ödünç almak|/œˈdyntʃ alˈmak/
+ödünç vermek|/œˈdyntʃ veɾˈmek/
+emanet etmek|/emaˈnet etˈmek/
+beslemek|/besleˈmek/
+avlamak|/avlaˈmak/
+hasat etmek|/haˈsat etˈmek/
+budamak|/budaˈmak/
+biçmek|/bitʃˈmek/
+sağmak|/saːˈmak/
+koklamak|/koklaˈmak/
+ısıtmak|/ɯsɯtˈmak/
+soğutmak|/soutˈmak/
+dondurmak|/donduɾˈmak/
+kavurmak|/kavuɾˈmak/
+dilimlemek|/dilimleˈmek/
+durulamak|/duɾulaˈmak/
+süpürmek|/sypyɾˈmek/
+örmek|/œɾˈmek/
+delmek|/delˈmek/
+emzirmek|/emziɾˈmek/
+sık|/sɯk/
+nadir|/naˈdiɾ/
+seyrek|/sejˈɾek/
+kapsamlı|/kapsamˈlɯ/
+ayrıntılı|/ajɾɯntɯˈlɯ/
+yüzeysel|/jyzejˈsel/
+sistematik|/sistemaˈtik/
+tutarlı|/tutaɾˈlɯ/
+tutarsız|/tutaɾˈsɯz/
+alışılmadık|/alɯʃɯlmaˈdɯk/
+abartılı|/abaɾtɯˈlɯ/
+elverişli|/elveɾiʃˈli/
+elverişsiz|/elveɾiʃˈsiz/
+yararsız|/jaɾaɾˈsɯz/
+işlevsel|/iʃlevˈsel/
+kullanışsız|/kullanɯʃˈsɯz/
+etkileyici|/etkilejiˈdʒi/
+çarpıcı|/tʃaɾpɯˈdʒɯ/
+göz alıcı|/gœz alɯˈdʒɯ/
+sarsıcı|/saɾsɯˈdʒɯ/
+belirleyici|/beliɾlejiˈdʒi/
+istikrarlı|/istikɾaɾˈlɯ/
+dengesiz|/dengeˈsiz/
+orantılı|/oɾantɯˈlɯ/
+orantısız|/oɾantɯˈsɯz/
+süreksiz|/syɾekˈsiz/
+kesintisiz|/kesintiˈsiz/
+güvenilmez|/gyvenilˈmez/
+tereddütlü|/teɾeddytˈly/
+kuşkucu|/kuʃkuˈdʒu/
+gayriresmi|/gajɾiɾesˈmi/
+eşitsiz|/eʃitˈsiz/
+meşhur|/meʃˈhuɾ/
+kapsayıcı|/kapsajɯˈdʒɯ/
+kayıtlı|/kajɯtˈlɯ/
+yetkin|/jetˈkin/
+vasıflı|/vasɯfˈlɯ/
+emsalsiz|/emsalˈsiz/
+ayrıcalıklı|/ajɾɯdʒalɯkˈlɯ/
+yoksun|/jokˈsun/
+derhal|/deɾˈhal/
+ansızın|/ansɯˈzɯn/
+gitgide|/gitgiˈde/
+kısmen|/kɯsˈmen/
+tümüyle|/tymyjˈle/
+bütünüyle|/bytynyjˈle/
+büyük ölçüde|/byˈjyk œltʃyˈde/
+fazlasıyla|/fazlasɯjˈla/
+epey|/eˈpej/
+bilhassa|/bilhasˈsa/
+çoğunlukla|/tʃounlukˈla/
+şimdilik|/ʃimdiˈlik/
+ileride|/ileɾiˈde/
+başlangıçta|/baʃlangɯtʃˈta/
+nihayetinde|/nihajetinˈde/
+gerçekte|/geɾtʃekˈte/
+doğrusu|/doːɾuˈsu/
+özetle|/œzetˈle/
+evvelce|/evvelˈdʒe/
+anında|/anɯnˈda/
+tersine|/teɾsiˈne/
+bilakis|/bilaˈkis/
+gene de|/geˈne de/
+şayet|/ʃaˈjet/
+mademki|/mademˈki/
+meğer|/meˈeɾ/
+meğerse|/meeɾˈse/
+güya|/gyˈja/
+denli|/denˈli/
+dışında|/dɯʃɯnˈda/
+haricinde|/haɾidʒinˈde/
+dahil|/daˈhil/
+nedeniyle|/nedenijˈle/
+yüzünden|/jyzynˈden/
+sırasında|/sɯɾasɯnˈda/
+esnasında|/esnasɯnˈda/
+süresince|/syɾesinˈdʒe/
+uyarınca|/ujaɾɯnˈdʒa/
+açısından|/atʃɯsɯnˈdan/
+bakımından|/bakɯmɯnˈdan/
+el ele vermek|/el eˈle veɾˈmek/
+ileri gitmek|/ileˈɾi gitˈmek/
+zaman kazanmak|/zaˈman kazanˈmak/
+akıl almak|/aˈkɯl alˈmak/
+göz kulak olmak|/gœz kuˈlak olˈmak/
+ortaya çıkmak|/oɾtaˈja tʃɯkˈmak/
+yola çıkmak|/joˈla tʃɯkˈmak/
+baş göstermek|/baʃ gœsteɾˈmek/
+geri adım atmak|/geˈɾi aˈdɯm atˈmak/
+can atmak|/dʒan atˈmak/
+yolunu bulmak|/joluˈnu bulˈmak/
+yol açmak|/jol atʃˈmak/
+başa çıkmak|/baˈʃa tʃɯkˈmak/
+el koymak|/el kojˈmak/
+işin içinden çıkmak|/iˈʃin itʃinˈden tʃɯkˈmak/
+aklına gelmek|/aklɯˈna gelˈmek/
+gözü tutmak|/gœˈzy tutˈmak/
+vakit öldürmek|/vaˈkit œldyɾˈmek/
+elden çıkarmak|/elˈden tʃɯkaɾˈmak/
+ön plana çıkmak|/œn plaˈna tʃɯkˈmak/
+kafasına koymak|/kafasɯˈna kojˈmak/
+tadı kaçmak|/taˈdɯ katʃˈmak/
+burnu havada olmak|/buɾˈnu havaˈda olˈmak/
+kalbini kırmak|/kalbiˈni kɯɾˈmak/
+sırtını dönmek|/sɯɾtɯˈnɯ dœnˈmek/
+hafife almak|/hafiˈfe alˈmak/
+başı derde girmek|/baˈʃɯ deɾˈde giɾˈmek/
+gönlünü almak|/gœnlyˈny alˈmak/
+dilinin ucunda olmak|/diliˈnin udʒunˈda olˈmak/
+yüreği ağzına gelmek|/jyɾeˈi aːzɯˈna gelˈmek/
+kulak misafiri olmak|/kuˈlak misafiˈɾi olˈmak/
+aklını kaçırmak|/aklɯˈnɯ katʃɯɾˈmak/
+kulak asmak|/kuˈlak asˈmak/
+ayak uydurmak|/aˈjak ujduɾˈmak/
+sudan çıkmış balığa dönmek|/suˈdan tʃɯkˈmɯʃ balɯˈa dœnˈmek/
+ağır basmak|/aˈɯɾ basˈmak/
+ağzı kulaklarına varmak|/aːˈzɯ kulaklaɾɯˈna vaɾˈmak/
+dili tutulmak|/diˈli tutulˈmak/
+etekleri zil çalmak|/etekleˈɾi zil tʃalˈmak/
+bardağı taşıran son damla|/baɾdaˈɯ taʃɯˈɾan son damˈla/
+pireyi deve yapmak|/piɾeˈji deˈve japˈmak/
+nabzına göre şerbet vermek|/nabzɯˈna ˈgœɾe ʃeɾˈbet veɾˈmek/
+içi içine sığmamak|/iˈtʃi itʃiˈne sɯːmaˈmak/
+iki ayağını bir pabuca sokmak|/iˈki ajaɯˈnɯ biɾ pabuˈdʒa sokˈmak/
+burun kıvırmak|/buˈɾun kɯvɯɾˈmak/
+başını ağrıtmak|/baʃɯˈnɯ aːɾɯtˈmak/
+kulağına küpe olmak|/kulaɯˈna kyˈpe olˈmak/
+ağzından kaçırmak|/aːzɯnˈdan katʃɯɾˈmak/
+ipe un sermek|/iˈpe un seɾˈmek/
+gözünü boyamak|/gœzyˈny bojaˈmak/
+eli kolu bağlı kalmak|/eˈli koˈlu baːˈlɯ kalˈmak/
+gözden kaçırmak|/gœzˈden katʃɯɾˈmak/
+kendine gelmek|/kendiˈne gelˈmek/
+sabrı taşmak|/sabˈɾɯ taʃˈmak/
+kılı kırk yarmak|/kɯˈlɯ kɯɾk jaɾˈmak/
+üstüne alınmak|/ystyˈne alɯnˈmak/
+yerle bir etmek|/jeɾˈle biɾ etˈmek/
+göze batmak|/gœˈze batˈmak/
+tepesi atmak|/tepeˈsi atˈmak/
+havadan sudan konuşmak|/havaˈdan suˈdan konuʃˈmak/

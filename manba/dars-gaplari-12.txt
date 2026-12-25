@@ -1,0 +1,159 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+111|Bu benim kişisel görüşüm.|Bu mening shaxsiy fikrim.
+111|Bireysel çalışmayı severim.|Yakka ishlashni yoqtiraman.
+111|Davranışların çok kaba.|Xulqing juda qoʻpol.
+111|Misafirlere nazik davran.|Mehmonlarga xushmuomala boʻl.
+111|Onun tutumu hiç değişmedi.|Uning munosabati umuman oʻzgarmadi.
+111|Bilinçli bir tüketici ol.|Ongli isteʼmolchi boʻl.
+111|Hafızam çok iyi değil.|Xotiram unchalik yaxshi emas.
+111|Çok unutkan biriyim.|Men juda esi past odamman.
+111|Yolda dikkatli ol.|Yoʻlda ehtiyot boʻl.
+111|Dikkatsiz bir sürücü kaza yaptı.|Eʼtiborsiz haydovchi avariya qildi.
+111|Sinirlerim bozuldu.|Asabim buzildi.
+111|Bu kadar sinirlenme.|Bunchalik asabiylashma.
+111|Bunalımdan çıkmak kolay değil.|Tushkunlikdan chiqish oson emas.
+111|Neden bu kadar mutsuzsun?|Nega bunchalik baxtsizsan?
+111|Özgüvenin çok yüksek.|Oʻzingga ishonching juda baland.
+111|Kendine güven, başaracaksın.|Oʻzingga ishon, uddalaysan.
+112|Herkes sevgiye ihtiyaç duyar.|Hamma mehrga ehtiyoj sezadi.
+112|Fikrini açıkça ifade et.|Fikringni ochiq ifodala.
+112|Doktor sorunun sebebini tespit etti.|Shifokor muammoning sababini aniqladi.
+112|Çayı kahveye tercih ederim.|Choyni qahvadan afzal koʻraman.
+112|Evi terk etti.|Uyni tark etdi.
+112|Burada yeni bir okul inşa ediliyor.|Bu yerda yangi maktab qurilyapti.
+112|Hastalıkla mücadele ediyor.|Kasallik bilan kurashyapti.
+112|Bu işe müdahale etme.|Bu ishga aralashma.
+112|Çocuklar şiddete maruz kalmamalı.|Bolalar zoʻravonlikka duchor boʻlmasligi kerak.
+112|Hayallerinin peşinde ol.|Orzularing ortidan intil.
+112|İşçiler daha yüksek maaş talep etti.|Ishchilar yuqoriroq maosh talab qildi.
+112|Az parayla idare ediyoruz.|Oz pul bilan eplayapmiz.
+112|Arkadaşlarıma veda ettim.|Doʻstlarim bilan xayrlashdim.
+112|Bu ödülü hak ettin.|Bu mukofotga loyiq boʻlding.
+112|Onu gördüğünü iddia ediyor.|U uni koʻrganini daʼvo qilyapti.
+112|Doğruyu söyleyeceğime yemin ederim.|Rostini aytishga qasam ichaman.
+112|Senden şüpheleniyorum.|Sendan shubhalanyapman.
+113|Hayalimi gerçekleştirdim.|Orzuimni amalga oshirdim.
+113|Yeni bir takım oluşturduk.|Yangi jamoa tuzdik.
+113|Toplantının tarihini belirleyelim.|Yigʻilish sanasini belgilaylik.
+113|Elini kaldır.|Qoʻlingni koʻtar.
+113|Fiyatlar yükseldi.|Narxlar koʻtarildi.
+113|Bardağı düşürdüm.|Stakanni tushirib yubordim.
+113|Şirket işini genişletti.|Kompaniya faoliyatini kengaytirdi.
+113|Spor kaslarını güçlendirir.|Sport muskullaringni kuchaytiradi.
+113|Projeyi zamanında tamamladık.|Loyihani oʻz vaqtida yakunladik.
+113|Bu geleneği sürdürmeliyiz.|Bu anʼanani davom ettirishimiz kerak.
+113|Toplantıyı yarına erteledik.|Yigʻilishni ertaga qoldirdik.
+113|Uçuş iptal edildi.|Reys bekor qilindi.
+113|Haber hızla yayıldı.|Xabar tez tarqaldi.
+113|Bu ilanları yaymak istiyoruz.|Bu eʼlonlarni tarqatmoqchimiz.
+113|Ağaçtaki kuşlar çoğaldı.|Daraxtdagi qushlar koʻpaydi.
+113|Herkese su sağlandı.|Hammaga suv bilan taʼminlandi.
+114|Allah'a şükürler olsun.|Allohga shukrlar boʻlsin.
+114|Hz. Muhammed son peygamberdir.|Muhammad (s.a.v.) oxirgi paygʻambar.
+114|Her gün Kuran okuyor.|Har kuni Qurʼon oʻqiydi.
+114|Mahallemizde küçük bir mescit var.|Mahallamizda kichik masjid bor.
+114|İmam vaaz verdi.|Imom vaʼz aytdi.
+114|Dedem geçen yıl hacca gitti.|Bobom oʻtgan yili hajga bordi.
+114|Zekat vermek önemli bir ibadet.|Zakot berish muhim ibodat.
+114|Fakirlere sadaka verdi.|Kambagʻallarga sadaqa berdi.
+114|Yalan söylemek günahtır.|Yolgʻon gapirish gunoh.
+114|İyilik yapmak sevaptır.|Yaxshilik qilish savob.
+114|Cennet annelerin ayakları altındadır.|Jannat onalar oyogʻi ostida.
+114|Çocuklar melek gibidir.|Bolalar farishtadek.
+114|Hocamız çok bilgili.|Ustozimiz juda bilimli.
+114|Manevi değerler çok önemli.|Maʼnaviy qadriyatlar juda muhim.
+114|Hoşgörü her dinde vardır.|Bagʻrikenglik har bir dinda bor.
+114|Maddi sorunlar her şey değil.|Moddiy muammolar hamma narsa emas.
+115|Osmanlı İmparatorluğu altı yüz yıl sürdü.|Usmonli imperiyasi olti yuz yil davom etdi.
+115|Padişah sarayda yaşardı.|Podshoh saroyda yashardi.
+115|Kanuni Sultan Süleyman çok ünlüdür.|Sulton Sulaymon Qonuniy juda mashhur.
+115|İngiltere'nin kraliçesi vefat etti.|Angliya qirolichasi vafot etdi.
+115|İstanbul 1453'te fethedildi.|Istanbul 1453-yilda zabt etildi.
+115|Türkiye Cumhuriyeti 1923'te kuruldu.|Turkiya Respublikasi 1923-yilda tashkil topdi.
+115|Cumhuriyetin kurucusu Atatürk'tür.|Respublika asoschisi Otaturk.
+115|Bağımsızlık günü bayramdır.|Mustaqillik kuni bayram.
+115|Şehitlerimizi unutmayacağız.|Shahidlarimizni unutmaymiz.
+115|Amir Temur büyük bir kahramandır.|Amir Temur buyuk qahramon.
+115|Bu eski bir efsane.|Bu qadimiy afsona.
+115|Antik kentleri gezdik.|Qadimiy shaharlarni aylandik.
+115|Tarihsel miras korunmalı.|Tarixiy meros asralishi kerak.
+115|Kral ve kraliçe sarayda.|Qirol va qirolicha saroyda.
+116|Meslektaşlarımla iyi anlaşıyorum.|Hamkasblarim bilan yaxshi chiqishaman.
+116|Uzmanlık alanın ne?|Mutaxassisliging qaysi soha?
+116|Bu binayı ünlü bir mimar tasarladı.|Bu binoni mashhur meʼmor loyihalagan.
+116|Eczacı bana ilacı verdi.|Farmatsevt menga dorini berdi.
+116|Kedimi veterinere götürdüm.|Mushugimni veterinarga olib bordim.
+116|İtfaiyeciler yangını söndürdü.|Oʻt oʻchiruvchilar yongʻinni oʻchirdi.
+116|Kasiyer fişi verdi.|Kassir chekni berdi.
+116|Güvenlik görevlisi kapıda bekliyor.|Qoʻriqchi eshik oldida kutyapti.
+116|Toplantıda tercüman vardı.|Yigʻilishda tarjimon bor edi.
+116|Düğünde fotoğrafçı vardı.|Toʻyda fotograf bor edi.
+116|Terzi pantolonumu kısalttı.|Tikuvchi shimimni qisqartirdi.
+116|Kasaptan bir kilo et aldım.|Qassobdan bir kilo goʻsht oldim.
+116|Manavdan taze sebze aldım.|Meva-sabzavot doʻkonidan yangi sabzavot oldim.
+116|Genç bir girişimci şirket kurdu.|Yosh tadbirkor kompaniya ochdi.
+116|Babam bir iş insanı.|Otam ishbilarmon.
+116|Emlakçı bize bir ev gösterdi.|Rieltor bizga uy koʻrsatdi.
+117|Şehrin altyapısı yenileniyor.|Shahar infratuzilmasi yangilanyapti.
+117|Kanalizasyon sistemi çok eski.|Kanalizatsiya tizimi juda eski.
+117|Otoyolda trafik yok.|Avtomagistralda tirbandlik yoʻq.
+117|Kavşakta kaza oldu.|Chorrahada avariya boʻldi.
+117|Tünelden geçtik.|Tunneldan oʻtdik.
+117|Yaya geçidinden karşıya geç.|Piyodalar oʻtish joyidan narigi tomonga oʻt.
+117|Şehirde yeni bisiklet yolları var.|Shaharda yangi velosiped yoʻlaklari bor.
+117|Park yeri bulamadım.|Mashina qoʻyish joyi topa olmadim.
+117|Mahallede inşaat var, çok gürültülü.|Mahallada qurilish bor, juda shovqinli.
+117|Şantiyede vinç çalışıyor.|Qurilish maydonida kran ishlayapti.
+117|Ev betondan değil, tuğladan.|Uy betondan emas, gʻishtdan.
+117|Kent hayatı çok yorucu.|Shahar hayoti juda charchatadi.
+117|Kırsal bölgelerde hayat sakin.|Qishloq joylarda hayot tinch.
+117|Kentsel dönüşüm devam ediyor.|Shaharni yangilash davom etyapti.
+117|Bu yerleşim yeri çok eski.|Bu aholi punkti juda qadimiy.
+118|Gönderin çok beğeni aldı.|Postingiz koʻp layk oldi.
+118|Onun bir milyon takipçisi var.|Uning bir million obunachisi bor.
+118|Kanalıma abone olun!|Kanalimga obuna boʻling!
+118|Fotoğrafa yorum yaptım.|Suratga izoh qoldirdim.
+118|Profil fotoğrafını değiştir.|Profil suratingni oʻzgartir.
+118|Mesajlar şifreleniyor.|Xabarlar shifrlanmoqda.
+118|İnternette güvenlik çok önemli.|Internetda xavfsizlik juda muhim.
+118|Gizliliğine dikkat et.|Maxfiyligingga eʼtibor ber.
+118|Siber saldırılar artıyor.|Kiber hujumlar koʻpaymoqda.
+118|Dosyalarını yedekle.|Fayllaringning zaxira nusxasini ol.
+118|Sunucu çöktü.|Server ishdan chiqdi.
+118|Arama motoruna yaz.|Qidiruv tizimiga yoz.
+118|Tarayıcını güncelle.|Brauzeringni yangila.
+118|Bildirimleri kapattım.|Bildirishnomalarni oʻchirdim.
+118|Oturum açmak için şifreni gir.|Tizimga kirish uchun parolingni kirit.
+118|Bu video çok paylaşıldı.|Bu video koʻp ulashildi.
+119|Gıda fiyatları arttı.|Oziq-ovqat narxlari oshdi.
+119|Meyveler besin açısından zengindir.|Mevalar ozuqaga boy.
+119|Bu yıl hasat çok iyi.|Bu yil hosil yigʻimi juda yaxshi.
+119|Köyde sebze yetiştiriyoruz.|Qishloqda sabzavot yetishtiramiz.
+119|Dedemin bir çiftliği var.|Bobomning fermasi bor.
+119|İnekler ahırda.|Sigirlar ogʻilda.
+119|Çiftçi traktörle tarlayı sürdü.|Dehqon traktor bilan dalani haydadi.
+119|Sulama için su yetmiyor.|Sugʻorish uchun suv yetmayapti.
+119|Doğal gübre kullanıyoruz.|Tabiiy oʻgʻit ishlatamiz.
+119|Bağda üzüm topladık.|Uzumzorda uzum terdik.
+119|Hayvancılık köyün geçim kaynağı.|Chorvachilik qishloqning tirikchilik manbai.
+119|Süt ürünleri sağlıklıdır.|Sut mahsulotlari foydali.
+119|Son kullanma tarihine bak.|Yaroqlilik muddatiga qara.
+119|Dondurulmuş sebze aldım.|Muzlatilgan sabzavot oldim.
+119|Bu et helal mi?|Bu goʻsht halolmi?
+119|Kışın konserve yeriz.|Qishda konserva yeymiz.
+120|"Kolay gelsin" ne demek?|«Kolay gelsin» nima degani?
+120|Bununla ne demek istiyorsun?|Bu bilan nima demoqchisan?
+120|Şaka yapıyorum, kızma.|Hazillashyapman, jahling chiqmasin.
+120|Ciddi misin?|Jiddiymisan?
+120|Geç kaldık ama olsun.|Kechikdik, lekin mayli.
+120|Ne yapalım, olur böyle şeyler.|Nima ham qilardik, shunaqa narsalar boʻlib turadi.
+120|Nasılsın? — İdare eder.|Qalaysan? — Yomon emas.
+120|Yemek fena değil.|Ovqat yomon emas.
+120|Çok şükür, iyiyim.|Xudoga shukr, yaxshiman.
+120|Allah korusun!|Xudo saqlasin!
+120|Yemek çok güzel, elinize sağlık.|Ovqat juda mazali, qoʻlingiz dard koʻrmasin.
+120|Afiyet şeker olsun!|Osh boʻlsin!
+120|Sağ ol, kardeşim.|Rahmat, birodar.
+120|Eyvah, anahtarı unuttum!|Voy, kalitni unutibman!
+120|Yazık, film bitti.|Attang, film tugadi.
+120|Hoş geldin! — Hoş bulduk.|Xush kelibsan! — Xush koʻrdik.

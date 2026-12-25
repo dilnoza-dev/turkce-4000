@@ -1,0 +1,210 @@
+# 11-dars: vaqt
+zaman|vaqt, zamon|n
+saat|soat|n
+dakika|daqiqa|n
+saniye|soniya|n
+gün|kun|n
+hafta|hafta|n
+ay|oy|n
+yıl|yil|n
+sabah|ertalab|n
+öğle|tush (kun oʻrtasi)|n
+akşam|kechqurun|n
+gece|tun, kecha|n
+hafta sonu|dam olish kunlari|n
+erken|erta|d
+geç|kech|a
+yarım|yarim|a
+çeyrek|chorak|n
+her|har|p
+gelecek|kelajak; kelgusi|n
+geçen|oʻtgan|a
+# 12-dars: hafta kunlari va fasllar
+pazartesi|dushanba|n
+salı|seshanba|n
+çarşamba|chorshanba|n
+perşembe|payshanba|n
+cuma|juma|n
+cumartesi|shanba|n
+pazar|yakshanba; bozor|n
+mevsim|fasl|n
+ilkbahar|bahor|n
+yaz|yoz|n
+sonbahar|kuz|n
+kış|qish|n
+hava|havo; ob-havo|n
+güneş|quyosh|n
+yağmur|yomgʻir|n
+kar|qor|n
+rüzgar|shamol|n
+bulut|bulut|n
+sıcaklık|harorat|n
+derece|daraja|n
+# 13-dars: oylar va sana
+ocak|yanvar|n
+şubat|fevral|n
+mart|mart|n
+nisan|aprel|n
+mayıs|may|n
+haziran|iyun|n
+temmuz|iyul|n
+ağustos|avgust|n
+eylül|sentabr|n
+ekim|oktabr|n
+kasım|noyabr|n
+aralık|dekabr|n
+tarih|sana; tarix|n
+takvim|kalendar|n
+bayram|bayram|n
+tatil|taʼtil|n
+doğmak|tugʻilmoq|v
+ilk|birinchi, ilk|a
+son|oxirgi; oxir|a
+yeniden|qaytadan|d
+# 14-dars: asosiy feʼllar 1
+olmak|boʻlmoq|v
+yapmak|qilmoq|v
+etmek|etmoq, qilmoq|v
+gelmek|kelmoq|v
+gitmek|ketmoq, bormoq|v
+vermek|bermoq|v
+almak|olmoq|v
+bilmek|bilmoq|v
+görmek|koʻrmoq|v
+demek|demoq|v
+söylemek|aytmoq|v
+istemek|istamoq|v
+bakmak|qaramoq|v
+çıkmak|chiqmoq|v
+girmek|kirmoq|v
+kalmak|qolmoq|v
+başlamak|boshlamoq|v
+bitmek|tugamoq|v
+sevmek|sevmoq|v
+anlamak|tushunmoq|v
+# 15-dars: asosiy feʼllar 2
+pişirmek|pishirmoq|v
+içmek|ichmoq|v
+uyumak|uxlamoq|v
+kalkmak|turmoq (oʻrindan)|v
+oturmak|oʻtirmoq|v
+yürümek|yurmoq|v
+koşmak|yugurmoq|v
+okumak|oʻqimoq|v
+yazmak|yozmoq|v
+konuşmak|gaplashmoq|v
+dinlemek|tinglamoq|v
+duymak|eshitmoq|v
+öğrenmek|oʻrganmoq|v
+öğretmek|oʻrgatmoq|v
+çalışmak|ishlamoq; harakat qilmoq|v
+oynamak|oʻynamoq|v
+beklemek|kutmoq|v
+açmak|ochmoq|v
+kapatmak|yopmoq|v
+yaşamak|yashamoq|v
+# 16-dars: shahar
+şehir|shahar|n
+köy|qishloq|n
+ülke|mamlakat|n
+sokak|koʻcha|n
+cadde|katta koʻcha, prospekt|n
+yol|yoʻl|n
+köprü|koʻprik|n
+park|park, bogʻ|n
+meydan|maydon|n
+mahalle|mahalla|n
+bina|bino|n
+okul|maktab|n
+üniversite|universitet|n
+hastane|kasalxona|n
+eczane|dorixona|n
+banka|bank|n
+otel|mehmonxona|n
+restoran|restoran|n
+cami|masjid|n
+müze|muzey|n
+# 17-dars: transport
+araba|mashina|n
+otobüs|avtobus|n
+tren|poyezd|n
+uçak|samolyot|n
+taksi|taksi|n
+metro|metro|n
+gemi|kema|n
+bisiklet|velosiped|n
+durak|bekat|n
+istasyon|vokzal, stansiya|n
+havalimanı|aeroport|n
+bilet|chipta|n
+yolcu|yoʻlovchi|n
+şoför|haydovchi|n
+binmek|minmoq, chiqmoq (transportga)|v
+inmek|tushmoq|v
+sürmek|haydamoq|v
+yolculuk|sayohat, safar|n
+seyahat|sayohat|n
+gezmek|aylanmoq, sayr qilmoq|v
+# 18-dars: yoʻnalish va joy
+sağ|oʻng|n
+sol|chap|n
+düz|toʻgʻri|a
+ileri|oldinga|d
+geri|orqaga|d
+yukarı|yuqori|d
+aşağı|past, pastga|d
+iç|ich|n
+dış|tashqi; tashqari|n
+ön|old|n
+arka|orqa|n
+yan|yon|n
+üst|ust|n
+alt|ost|n
+ara|oraliq, ora|n
+orta|oʻrta|n
+karşı|qarshi; roʻpara|n
+yakın|yaqin|a
+uzak|uzoq|a
+köşe|burchak|n
+# 19-dars: ranglar
+renk|rang|n
+beyaz|oq|a
+siyah|qora|a
+kara|qora|a
+kırmızı|qizil|a
+mavi|koʻk, moviy|a
+yeşil|yashil|a
+sarı|sariq|a
+turuncu|toʻq sariq|a
+mor|binafsha|a
+pembe|pushti|a
+kahverengi|jigarrang|a
+gri|kulrang|a
+açık|ochiq|a
+koyu|toʻq|a
+parlak|yorqin|a
+renkli|rangli|a
+boya|boʻyoq|n
+boyamak|boʻyamoq|v
+gökyüzü|osmon|n
+# 20-dars: kiyim
+giysi|kiyim|n
+elbise|koʻylak (ayollar)|n
+gömlek|koʻylak (erkaklar)|n
+pantolon|shim|n
+etek|yubka|n
+ceket|kurtka, pidjak|n
+mont|palto, kurtka|n
+ayakkabı|poyabzal, tufli|n
+çorap|paypoq|n
+şapka|shlyapa, qalpoq|n
+eldiven|qoʻlqop|n
+kazak|sviter|n
+tişört|futbolka|n
+çanta|sumka|n
+cep|choʻntak|n
+giymek|kiymoq|v
+çıkarmak|yechmoq; chiqarmoq|v
+beden|oʻlcham; tana|n
+moda|moda|n
+yakışmak|yarashmoq|v

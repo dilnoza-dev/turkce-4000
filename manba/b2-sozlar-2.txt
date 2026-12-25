@@ -1,0 +1,525 @@
+# 176-dars: ilmiy yozuv
+kaynakça|adabiyotlar roʻyxati|n
+dipnot|izoh (sahifa ostida)|n
+özet|qisqacha mazmun|n
+taslak|qoralama|n
+önsöz|soʻzboshi|n
+paragraf|xatboshi|n
+alıntı|iqtibos|n
+atıf|havola|n
+dayanak|tayanch, asos|n
+gerekçe|asoslash, sabab|n
+sav|daʼvo, tezis|n
+çıkarım|xulosa|n
+genelleme|umumlashtirish|n
+kanı|fikr, ishonch|n
+önyargı|xurofot, oldindan hukm|n
+klişe|qolip ibora|n
+ironi|kinoya|n
+benzetme|oʻxshatish|n
+abartı|mubolagʻa|n
+üslup|uslub|n
+# 177-dars: til va grammatika
+akıcılık|ravonlik|n
+vurgu|urgʻu|n
+tonlama|ohang|n
+şive|sheva|n
+argo|jargon|n
+deyim|ibora|n
+atasözü|maqol|n
+terim|atama, termin|n
+sözcük|soʻz|n
+hece|boʻgʻin|n
+ünsüz|undosh|n
+ek|qoʻshimcha|n
+özne|ega|n
+yüklem|kesim|n
+nesne|toʻldiruvchi; buyum|n
+tümleç|hol, toʻldiruvchi|n
+mecaz|koʻchma maʼno|n
+önerme|mantiqiy hukm|n
+sanı|taxmin, faraz|n
+tasvir|tasvir|n
+# 178-dars: huquqiy hujjatlar
+vasiyet|vasiyat|n
+varis|merosxoʻr|n
+tapu|mulk hujjati|n
+ipotek|ipoteka|n
+senet|veksel, tilxat|n
+kefil|kafil|n
+vekalet|ishonchnoma|n
+noter|notarius|n
+mühür|muhr|n
+tüzük|nizom|n
+yönetmelik|yoʻriqnoma, nizom|n
+genelge|sirkulyar|n
+yönerge|koʻrsatma|n
+talimat|yoʻriqnoma, buyruq|n
+emir|buyruq|n
+yasak|taqiq|n
+muafiyet|ozod qilish (soliqdan)|n
+ayrıcalık|imtiyoz|n
+tekel|monopoliya|n
+patent|patent|n
+# 179-dars: jamiyat va saylov
+seçmen|saylovchi|n
+sandık|saylov qutisi; sandiq|n
+miting|miting|n
+slogan|shior|n
+ideoloji|mafkura|n
+muhalif|muxolif|n
+yandaş|tarafdor|n
+kamuoyu yoklaması|jamoatchilik soʻrovi|n
+nüfus sayımı|aholini roʻyxatga olish|n
+kentleşme|shaharlashuv|n
+sanayileşme|sanoatlashuv|n
+küreselleşme|globallashuv|n
+uzlaşı|murosa, konsensus|n
+mutabakat|kelishuv|n
+dayanışma|birdamlik|n
+yardımlaşma|bir-biriga yordam|n
+gönüllülük|koʻngillilik|n
+hayırsever|xayriyachi|n
+bağışçı|homiy, xayr qiluvchi|n
+lisans|litsenziya; bakalavriat|n
+# 180-dars: nizolar va beqarorlik
+çekişme|kurash, raqobat|n
+husumet|adovat|n
+düşmanlık|dushmanlik|n
+kargaşa|toʻpolon|n
+karmaşa|chalkashlik|n
+huzursuzluk|notinchlik|n
+ayaklanma|qoʻzgʻolon|n
+darbe|davlat toʻntarishi; zarba|n
+belirsizlik|noaniqlik|n
+güvensizlik|ishonchsizlik|n
+istikrar|barqarorlik|n
+şeffaflık|shaffoflik|n
+yolsuzluk|korrupsiya|n
+adam kayırma|tanish-bilishchilik|n
+enkaz|vayronalar|n
+harabe|xaroba|n
+kalıntı|qoldiq|n
+iz|iz|n
+işaret|belgi, ishora|n
+çağrı|chaqiriq|n
+# 181-dars: mavhum otlar 7
+teslim|topshirish|n
+adet|dona|n
+kurum|muassasa|n
+daire|xonadon; idora; doira|n
+kısım|qism|n
+temas|aloqa, tegish|n
+rakip|raqib|n
+patlama|portlash|n
+alım|xarid, sotib olish|n
+potansiyel|salohiyat|n
+galibiyet|gʻalaba|n
+acele|shoshilish|n
+imha|yoʻq qilish|n
+konferans|konferensiya|n
+koku|hid|n
+vesile|vosita, bahona|n
+şahıs|shaxs|n
+öncü|yetakchi, kashshof|n
+referans|tavsiyanoma; maʼlumotnoma|n
+mağlubiyet|magʻlubiyat|n
+# 182-dars: mavhum otlar 8
+kopya|nusxa|n
+ilave|qoʻshimcha|n
+akademi|akademiya|n
+nöbet|navbatchilik|n
+ayar|sozlash|n
+taktik|taktika|n
+mizah|yumor|n
+felaket|falokat|n
+mola|tanaffus|n
+isabet|nishonga tegish; omad|n
+kazı|qazish (arxeologik)|n
+ikamet|yashash joyi|n
+hücum|hujum|n
+espri|hazil|n
+disiplin|intizom|n
+danışman|maslahatchi|n
+takviye|mustahkamlash|n
+algı|idrok, tasavvur|n
+tavır|munosabat, xatti-harakat|n
+rakam|raqam|n
+# 183-dars: madaniyat va meros
+medeniyet|madaniyat, sivilizatsiya|n
+uygarlık|sivilizatsiya|n
+töre|urf-odat|n
+görenek|odat|n
+köken|kelib chiqish|n
+fazilet|fazilat|n
+sezgi|sezgi, ichki tuygʻu|n
+kabiliyet|qobiliyat|n
+yeterlilik|yetarlilik; malaka|n
+zaaf|zaiflik|n
+sembol|ramz|n
+marş|marsh|n
+arşiv|arxiv|n
+dram|drama|n
+kaos|tartibsizlik|n
+küme|toʻplam|n
+hamle|harakat (shaxmatda); hamla|n
+dikiş|chok; tikish|n
+takas|ayirboshlash|n
+telif|mualliflik huquqi|n
+# 184-dars: mavhum otlar 9
+doruk|choʻqqi|n
+dip|tub|n
+taban|taglik; tovon|n
+uç|uch|n
+çekirdek|danak; yadro|n
+öz|mohiyat; oʻz|n
+eşik|ostona|n
+odak|diqqat markazi|n
+girdi|kirish maʼlumoti|n
+çıktı|chiqish natijasi; chop etilgan nusxa|n
+fazlalık|ortiqchalik|n
+tortu|choʻkma|n
+yıkıntı|vayrona|n
+cemaat|jamoa (dindorlar)|n
+mezhep|mazhab|n
+kurban|qurbon|n
+ayin|marosim|n
+holding|xolding|n
+hazine|xazina|n
+avcı|ovchi|n
+# 185-dars: B2 feʼllar 1
+yok etmek|yoʻq qilmoq|v
+elde etmek|qoʻlga kiritmoq|v
+üye olmak|aʼzo boʻlmoq|v
+zarar vermek|zarar yetkazmoq|v
+teklif etmek|taklif qilmoq|v
+yerine getirmek|bajarmoq|v
+meydana getirmek|vujudga keltirmoq|v
+temin etmek|taʼminlamoq|v
+rekabet etmek|raqobatlashmoq|v
+onay vermek|tasdiqlamoq|v
+karşı koymak|qarshilik koʻrsatmoq|v
+ortaya koymak|oʻrtaga qoʻymoq|v
+ayırt etmek|farqlamoq|v
+açığa çıkarmak|fosh qilmoq|v
+ihmal etmek|eʼtiborsiz qoldirmoq|v
+yetki vermek|vakolat bermoq|v
+göz ardı etmek|eʼtiborga olmaslik|v
+ispat etmek|isbot qilmoq|v
+rehberlik etmek|yoʻl-yoʻriq koʻrsatmoq|v
+devam ettirmek|davom ettirmoq|v
+# 186-dars: B2 feʼllar 2
+sunmak|taqdim etmoq|v
+bozmak|buzmoq|v
+düzeltmek|tuzatmoq|v
+müzakere etmek|muzokara qilmoq|v
+vazgeçmek|voz kechmoq|v
+bildirmek|maʼlum qilmoq|v
+israf etmek|isrof qilmoq|v
+edinmek|ega boʻlmoq, orttirmoq|v
+yürütmek|olib bormoq|v
+gizlemek|yashirmoq|v
+tahsil etmek|undirmoq (pul)|v
+yenmek|yengmoq|v
+uymak|rioya qilmoq; mos kelmoq|v
+katlanmak|chidamoq|v
+dönüştürmek|aylantirmoq|v
+ilerlemek|oldinga siljimoq|v
+kabullenmek|koʻnikmoq, qabul qilmoq|v
+erişmek|erishmoq|v
+iletmek|yetkazmoq|v
+yönlendirmek|yoʻnaltirmoq|v
+# 187-dars: B2 feʼllar 3
+kandırmak|aldamoq|v
+aldatmak|aldamoq; xiyonat qilmoq|v
+yanıltmak|chalgʻitmoq|v
+inandırmak|ishontirmoq|v
+aktarmak|oʻtkazmoq, yetkazmoq|v
+yarışmak|musobaqalashmoq|v
+direnmek|qarshilik qilmoq|v
+onarmak|taʼmirlamoq|v
+atamak|tayinlamoq|v
+görevlendirmek|vazifa yuklamoq|v
+sınırlamak|cheklamoq|v
+kısıtlamak|cheklamoq|v
+mahvetmek|barbod qilmoq|v
+öngörmek|oldindan koʻrmoq|v
+önemsemek|ahamiyat bermoq|v
+umursamak|parvo qilmoq|v
+küçümsemek|kamsitmoq|v
+zannetmek|deb oʻylamoq|v
+kuşkulanmak|shubhalanmoq|v
+irdelemek|sinchiklab oʻrganmoq|v
+# 188-dars: B2 feʼllar 4
+kıyaslamak|qiyoslamoq|v
+sıralamak|tartiblamoq|v
+benimsemek|oʻzlashtirmoq, qabul qilmoq|v
+uzlaşmak|murosaga kelmoq|v
+çatışmak|toʻqnashmoq|v
+çekişmek|tortishmoq|v
+farklılaşmak|farqlanmoq|v
+genişlemek|kengaymoq|v
+daralmak|torayishmoq|v
+küçülmek|kichraymoq|v
+hızlanmak|tezlashmoq|v
+yavaşlamak|sekinlashmoq|v
+gerilemek|orqaga ketmoq|v
+borçlanmak|qarzga botmoq|v
+tüketmek|isteʼmol qilmoq|v
+yatırmak|yotqizmoq; (pul) qoʻymoq|v
+kesintiye uğramak|uzilib qolmoq|v
+aşmak|oshib oʻtmoq|v
+atlatmak|boshdan oʻtkazmoq|v
+geçiştirmek|yuzaki oʻtkazib yubormoq|v
+# 189-dars: B2 feʼllar 5 (his)
+pişman olmak|pushaymon boʻlmoq|v
+hayran olmak|hayratlanmoq, maftun boʻlmoq|v
+hayret etmek|hayron qolmoq|v
+iç çekmek|xoʻrsinmoq|v
+kahkaha atmak|qahqaha otmoq|v
+imrenmek|havas qilmoq|v
+iğrenmek|jirkanmoq|v
+tiksinmek|nafratlanmoq|v
+irkilmek|seskanib ketmoq|v
+ürkmek|hurkmoq|v
+kaygılanmak|xavotirlanmoq|v
+sabretmek|sabr qilmoq|v
+sabırsızlanmak|sabrsizlanmoq|v
+bıkmak|bezor boʻlmoq|v
+bunalmak|siqilmoq|v
+sıkılmak|zerikmoq|v
+coşmak|joʻshmoq|v
+kızarmak|qizarmoq|v
+hıçkırmak|hiqillab yigʻlamoq|v
+kekelemek|duduqlanmoq|v
+# 190-dars: B2 feʼllar 6 (fikr)
+kavramak|tushunib yetmoq|v
+sezmek|sezmoq|v
+algılamak|idrok qilmoq|v
+özendirmek|havas uygʻotmoq|v
+caydırmak|qaytarmoq (niyatidan)|v
+kışkırtmak|gij-gijlamoq|v
+yatıştırmak|tinchlantirmoq|v
+avutmak|ovutmoq|v
+teselli etmek|taskin bermoq|v
+kınamak|qoralamoq|v
+aklamak|oqlamoq|v
+haklı çıkarmak|haqli deb topmoq|v
+kanıksamak|koʻnikib qolmoq|v
+içselleştirmek|ichki dunyoga singdirmoq|v
+yönelmek|yuzlanmoq|v
+odaklanmak|diqqatni jamlamoq|v
+yoğunlaşmak|jamlanmoq; quyuqlashmoq|v
+dalmak|shoʻngʻimoq; berilib ketmoq|v
+öğütlemek|nasihat qilmoq|v
+mırıldanmak|gʻoʻngʻillamoq|v
+# 191-dars: B2 feʼllar 7 (harakat)
+vurmak|urmoq|v
+savurmak|sovurmoq, uloqtirmoq|v
+sallamak|silkitmoq|v
+sarsmak|larzaga solmoq|v
+ezmek|ezmoq|v
+sıkmak|siqmoq|v
+ovmak|ishqalamoq|v
+kazımak|qirmoq|v
+kazmak|qazimoq|v
+gömmek|koʻmmoq|v
+germek|tarang tortmoq|v
+bükmek|bukmoq|v
+sürünmek|sudralmoq|v
+devrilmek|agʻdarilmoq|v
+yuvarlanmak|dumalamoq|v
+sıçramak|sakramoq|v
+yorulmak|charchamoq|v
+çakmak|qoqmoq (mix)|v
+takmak|taqmoq|v
+sökmek|sokmoq, ajratib olmoq|v
+# 192-dars: B2 feʼllar 8 (jarayon)
+çürümek|chirimoq|v
+paslanmak|zanglamoq|v
+solmak|soʻlmoq|v
+kurumak|qurimoq|v
+buharlaşmak|bugʻlanmoq|v
+kaynamak|qaynamoq|v
+toparlanmak|oʻzini tiklamoq|v
+bütünleşmek|yaxlitlashmoq|v
+kaynaşmak|apoq-chapoq boʻlmoq|v
+bölünmek|boʻlinmoq|v
+parçalanmak|parchalanmoq|v
+dağılmak|tarqalmoq|v
+yaşlanmak|qarimoq|v
+yerleşmek|joylashmoq|v
+sığınmak|panoh topmoq|v
+barınmak|boshpana topmoq|v
+göç etmek|koʻchib ketmoq|v
+sürgün etmek|surgun qilmoq|v
+hayatını kaybetmek|hayotdan koʻz yummoq|v
+iade etmek|qaytarmoq|v
+# 193-dars: B2 feʼllar 9 (roʻzgʻor)
+ödünç almak|qarzga olmoq|v
+ödünç vermek|qarzga bermoq|v
+emanet etmek|omonat qoldirmoq|v
+beslemek|boqmoq|v
+avlamak|ov qilmoq|v
+hasat etmek|hosil yigʻmoq|v
+budamak|butamoq|v
+biçmek|oʻrmoq (oʻt)|v
+sağmak|sogʻmoq|v
+koklamak|hidlamoq|v
+ısıtmak|isitmoq|v
+soğutmak|sovutmoq|v
+dondurmak|muzlatmoq|v
+kavurmak|qovurmoq|v
+dilimlemek|tilimlamoq|v
+durulamak|chaymoq|v
+süpürmek|supurmoq|v
+örmek|toʻqimoq|v
+delmek|teshmoq|v
+emzirmek|emizmoq|v
+# 194-dars: sifatlar: sifat va daraja
+sık|tez-tez; zich|a
+nadir|kamyob|a
+seyrek|siyrak|a
+kapsamlı|keng qamrovli|a
+ayrıntılı|batafsil|a
+yüzeysel|yuzaki|a
+sistematik|tizimli|a
+tutarlı|izchil|a
+tutarsız|izchil boʻlmagan|a
+alışılmadık|gʻayrioddiy|a
+abartılı|oshirib yuborilgan|a
+elverişli|qulay (sharoit)|a
+elverişsiz|noqulay|a
+yararsız|foydasiz|a
+işlevsel|funksional|a
+kullanışsız|noqulay (ishlatishga)|a
+etkileyici|taʼsirchan|a
+çarpıcı|hayratlanarli|a
+göz alıcı|koʻzni qamashtiruvchi|a
+sarsıcı|larzaga soluvchi|a
+# 195-dars: sifatlar: barqarorlik
+belirleyici|hal qiluvchi|a
+istikrarlı|barqaror|a
+dengesiz|muvozanatsiz|a
+orantılı|mutanosib|a
+orantısız|nomutanosib|a
+süreksiz|uzuq-yuluq|a
+kesintisiz|uzluksiz|a
+güvenilmez|ishonchsiz|a
+tereddütlü|ikkilanuvchi|a
+kuşkucu|shubhachi|a
+gayriresmi|norasmiy|a
+eşitsiz|tengsiz|a
+meşhur|mashhur|a
+kapsayıcı|qamrab oluvchi|a
+kayıtlı|roʻyxatga olingan|a
+yetkin|malakali|a
+vasıflı|malakali|a
+emsalsiz|tengsiz, misli yoʻq|a
+ayrıcalıklı|imtiyozli|a
+yoksun|mahrum|a
+# 196-dars: ravishlar
+derhal|darhol|d
+ansızın|toʻsatdan|d
+gitgide|borgan sari|d
+kısmen|qisman|d
+tümüyle|butunlay|d
+bütünüyle|toʻla-toʻkis|d
+büyük ölçüde|katta darajada|d
+fazlasıyla|haddan tashqari|d
+epey|ancha|d
+bilhassa|ayniqsa|d
+çoğunlukla|koʻpincha|d
+şimdilik|hozircha|d
+ileride|kelajakda|d
+başlangıçta|dastlab|d
+nihayetinde|oxir-oqibat|d
+gerçekte|aslida|d
+doğrusu|toʻgʻrisi|d
+özetle|qisqacha aytganda|d
+evvelce|ilgari|d
+anında|shu zahoti|d
+# 197-dars: bogʻlovchilar va koʻmakchilar
+tersine|aksincha|d
+bilakis|aksincha|c
+gene de|baribir|d
+şayet|agar|c
+mademki|madomiki|c
+meğer|koʻrinishidan, ma'lum boʻlishicha|d
+meğerse|ma'lum boʻlishicha|d
+güya|go'yo|d
+denli|darajada|r
+dışında|tashqari, bundan tashqari|r
+haricinde|bundan mustasno|r
+dahil|shu jumladan|r
+nedeniyle|sababli|r
+yüzünden|tufayli (salbiy)|r
+sırasında|vaqtida, davomida|r
+esnasında|chogʻida|r
+süresince|davomida|r
+uyarınca|binoan|r
+açısından|nuqtai nazaridan|r
+bakımından|jihatidan|r
+# 198-dars: iboralar 3
+el ele vermek|hamjihat boʻlmoq|x
+ileri gitmek|haddan oshmoq|x
+zaman kazanmak|vaqt yutmoq|x
+akıl almak|aqlga sigʻmoq|x
+göz kulak olmak|koʻz-quloq boʻlmoq|x
+ortaya çıkmak|paydo boʻlmoq, oshkor boʻlmoq|x
+yola çıkmak|yoʻlga chiqmoq|x
+baş göstermek|bosh koʻtarmoq, paydo boʻlmoq|x
+geri adım atmak|orqaga chekinmoq|x
+can atmak|jon-jahdi bilan intilmoq|x
+yolunu bulmak|yoʻlini topmoq|x
+yol açmak|sabab boʻlmoq|x
+başa çıkmak|uddalamoq|x
+el koymak|musodara qilmoq|x
+işin içinden çıkmak|ishni eplamoq|x
+aklına gelmek|esiga kelmoq|x
+gözü tutmak|koʻzi tushmoq, yoqtirmoq|x
+vakit öldürmek|vaqt oʻtkazmoq (bekorga)|x
+elden çıkarmak|sotib yubormoq, qoʻldan chiqarmoq|x
+ön plana çıkmak|birinchi oʻringa chiqmoq|x
+# 199-dars: iboralar 4
+kafasına koymak|koʻngliga tugib qoʻymoq|x
+tadı kaçmak|tatigan joyi qolmaslik|x
+burnu havada olmak|burni koʻtarilgan boʻlmoq|x
+kalbini kırmak|koʻnglini ogʻritmoq|x
+sırtını dönmek|yuz oʻgirmoq|x
+hafife almak|yengil qaramoq|x
+başı derde girmek|boshi balogʻa qolmoq|x
+gönlünü almak|koʻnglini olmoq|x
+dilinin ucunda olmak|tilining uchida turmoq|x
+yüreği ağzına gelmek|yuragi ogʻziga tiqilmoq|x
+kulak misafiri olmak|tasodifan eshitib qolmoq|x
+aklını kaçırmak|aqldan ozmoq|x
+kulak asmak|quloq solmoq|x
+ayak uydurmak|moslashmoq|x
+sudan çıkmış balığa dönmek|suvdan chiqqan baliqday boʻlmoq|x
+ağır basmak|ustun kelmoq|x
+ağzı kulaklarına varmak|ogʻzi qulogʻida boʻlmoq|x
+dili tutulmak|tili kalimaga kelmay qolmoq|x
+etekleri zil çalmak|boshi osmonga yetmoq|x
+bardağı taşıran son damla|sabr kosasini toʻldirgan soʻnggi tomchi|x
+# 200-dars: iboralar 5
+pireyi deve yapmak|pashshadan fil yasamoq|x
+nabzına göre şerbet vermek|koʻngliga qarab gapirmoq|x
+içi içine sığmamak|sabri chidamay qolmoq|x
+iki ayağını bir pabuca sokmak|shoshirib qoʻymoq|x
+burun kıvırmak|burun jiyirmoq|x
+başını ağrıtmak|boshini ogʻritmoq|x
+kulağına küpe olmak|qulogʻiga isirgʻa boʻlmoq (saboq boʻlmoq)|x
+ağzından kaçırmak|ogʻzidan chiqib ketmoq|x
+ipe un sermek|bahona topmoq|x
+gözünü boyamak|koʻz boʻyamoq|x
+eli kolu bağlı kalmak|qoʻli bogʻlangan boʻlmoq|x
+gözden kaçırmak|eʼtibordan chetda qoldirmoq|x
+kendine gelmek|oʻziga kelmoq|x
+sabrı taşmak|sabr kosasi toʻlmoq|x
+kılı kırk yarmak|qilni qirqqa yormoq|x
+üstüne alınmak|oʻziga olmoq (gapni)|x
+yerle bir etmek|yer bilan yakson qilmoq|x
+göze batmak|koʻzga tashlanmoq|x
+tepesi atmak|jahli chiqmoq|x
+havadan sudan konuşmak|u yoq-bu yoqdan gaplashmoq|x

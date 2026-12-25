@@ -1,0 +1,526 @@
+# turkcha|oʻzbekcha|turkum (n ot, v feʼl, a sifat, d ravish, p olmosh, r koʻmakchi, c bogʻlovchi, x undov/boshqa)
+# 151-dars: mavhum otlar 4
+söz|soʻz; vaʼda|n
+tür|tur, xil|n
+adım|qadam|n
+yapı|tuzilma; bino|n
+sistem|tizim|n
+düzen|tartib|n
+düzenleme|tartibga solish|n
+model|namuna, model|n
+kalıp|qolip|n
+şablon|andoza, shablon|n
+çerçeve|ramka; doira|n
+kapsam|qamrov, doira|n
+bağlam|kontekst, matn mazmuni|n
+ilke|tamoyil|n
+norm|meʼyor|n
+kriter|mezon|n
+ölçüt|oʻlchov mezoni|n
+istisna|istisno|n
+öğe|element, unsur|n
+bileşen|tarkibiy qism|n
+# 152-dars: mavhum otlar 5
+değişim|oʻzgarish|n
+dönüşüm|oʻzgarish, transformatsiya|n
+gelişim|rivojlanish|n
+ilerleme|taraqqiyot, oldinga siljish|n
+gerileme|orqaga ketish|n
+aşama|bosqich|n
+evre|davr, faza|n
+basamak|zinapoya pogʻonasi; bosqich|n
+devir|davr|n
+yaklaşım|yondashuv|n
+eğilim|moyillik, tendensiya|n
+beklenti|kutilma|n
+tahmin|taxmin|n
+etken|omil|n
+karşılık|javob; evaz|n
+bedel|baho, toʻlov|n
+yarar|foyda|n
+fayda|naf, foyda|n
+katkı|hissa|n
+teşvik|ragʻbatlantirish|n
+# 153-dars: mavhum otlar 6
+zorluk|qiyinchilik|n
+güçlük|mushkullik|n
+sıkıntı|qiyinchilik; zerikish|n
+yük|yuk|n
+risk|xavf, tavakkal|n
+tehlike|xavf-xatar|n
+çare|chora|n
+kusur|nuqson|n
+zayıflık|zaiflik|n
+yanlışlık|xatolik|n
+yanılgı|adashish|n
+tutarlılık|izchillik|n
+ayrım|farqlash; kamsitish|n
+karşıtlık|qarama-qarshilik|n
+gözlem|kuzatuv|n
+buluş|ixtiro, kashfiyot|n
+yenilik|yangilik|n
+birikim|toʻplangan bilim, jamgʻarma|n
+beceri|mahorat|n
+ustalık|mohirlik|n
+# 154-dars: moliya
+ücret|haq, maosh|n
+servet|boylik|n
+mülk|mulk|n
+geçim|tirikchilik|n
+alacak|olinishi kerak boʻlgan pul (debitorlik)|n
+zam|narx yoki maosh oshishi|n
+harç|davlat boji|n
+aidat|aʼzolik badali|n
+vade|muddat (toʻlov)|n
+bakiye|qoldiq (hisobda)|n
+makbuz|kvitansiya|n
+dekont|bank toʻlov qogʻozi|n
+poliçe|sugʻurta polisi|n
+teminat|kafolat (garov)|n
+güvence|kafolat|n
+hibe|grant, beg'araz yordam|n
+taahhüt|majburiyat olish|n
+peşinat|oldindan toʻlov|n
+durgunluk|turgʻunlik|n
+çöküş|qulash, inqiroz|n
+# 155-dars: harbiy soʻzlar
+silah|qurol|n
+saldırı|hujum|n
+savunma|mudofaa|n
+general|general|n
+komutan|qoʻmondon|n
+subay|ofitser|n
+er|oddiy askar|n
+bomba|bomba|n
+füze|raketa|n
+tank|tank|n
+tüfek|miltiq|n
+tabanca|toʻpponcha|n
+mermi|oʻq (qurol oʻqi)|n
+müttefik|ittifoqdosh|n
+ateşkes|oʻq otishni toʻxtatish|n
+antlaşma|shartnoma (davlatlar)|n
+karakol|post, uchastka|n
+cephe|front|n
+denizaltı|suv osti kemasi|n
+harp|urush|n
+# 156-dars: jinoyat va adolat
+cinayet|qotillik|n
+suikast|suiqasd|n
+infaz|ijro (hukm ijrosi)|n
+rüşvet|pora|n
+hile|hiyla|n
+komplo|fitna, til biriktirish|n
+çete|toʻda|n
+casus|josus|n
+ihbar|xabar berish (politsiyaga)|n
+savcı|prokuror|n
+jüri|hakamlar hayʼati|n
+mahkum|mahkum|n
+icra|ijro|n
+tazminat|tovon puli|n
+ihlal|buzish|n
+zulüm|zulm|n
+rehin|garov (odam yoki narsa)|n
+esir|asir|n
+hüküm|hukm|n
+yemin|qasam|n
+# 157-dars: jamiyat va siyosat
+rejim|tuzum|n
+ittifak|ittifoq|n
+koalisyon|koalitsiya|n
+konsey|kengash|n
+heyet|hayʼat, delegatsiya|n
+eyalet|shtat, viloyat|n
+makam|lavozim; idora|n
+yetkili|vakolatli shaxs|n
+propaganda|tashviqot|n
+reform|islohot|n
+devrim|inqilob|n
+ulus|millat|n
+ırk|irq|n
+etnik|etnik|a
+mülteci|qochqin|n
+kitle|omma|n
+topluluk|jamoa, hamjamiyat|n
+vakıf|jamgʻarma (fond)|n
+teşkilat|tashkilot|n
+birlik|birlik, ittifoq|n
+# 158-dars: kasalliklar va davolash
+astım|astma|n
+migren|migren|n
+ülser|yara (oshqozon)|n
+kolesterol|xolesterin|n
+obezite|semizlik|n
+ishal|ich ketishi|n
+kabızlık|ich qotishi|n
+bayılma|hushdan ketish|n
+şurup|sirop|n
+merhem|malham|n
+şırınga|shprits|n
+sargı|bint, bogʻlam|n
+alçı|gips|n
+ameliyathane|operatsiya xonasi|n
+nabız|puls, tomir urishi|n
+klinik|klinika|n
+vaka|holat (kasallik)|n
+karbonhidrat|uglevod|n
+kalsiyum|kalsiy|n
+mineral|mineral|n
+# 159-dars: tana
+göz kapağı|qovoq (koʻz)|n
+kirpik|kiprik|n
+şakak|chakka|n
+ense|ensa|n
+dişeti|milk|n
+kalça|son, bel-son|n
+baldır|boldir|n
+ayak bileği|toʻpiq|n
+avuç|kaft|n
+karaciğer|jigar|n
+bağırsak|ichak|n
+organ|aʼzo|n
+doku|toʻqima|n
+hücre|hujayra|n
+damar|tomir|n
+ter|ter|n
+gözyaşı|koʻz yoshi|n
+tükürük|tupuk|n
+yürek|yurak (koʻchma)|n
+oksijen|kislorod|n
+# 160-dars: his-tuygʻular
+keder|qaygʻu|n
+hayret|hayrat|n
+şükran|minnatdorlik|n
+telaş|shoshilish, tashvish|n
+gerginlik|zoʻriqish, tanglik|n
+kızgınlık|jahl|n
+suçluluk|aybdorlik hissi|n
+umutsuzluk|umidsizlik|n
+çaresizlik|ilojsizlik|n
+mahcubiyet|xijolat|n
+rahatlık|qulaylik, xotirjamlik|n
+sükûnet|sokinlik|n
+tahammül|chidam|n
+merhamet|rahm-shafqat|n
+arzu|istak|n
+haz|lazzat|n
+dehşet|dahshat|n
+panik|vahima|n
+tatmin|qoniqish|n
+dilek|tilak|n
+# 161-dars: hayot va jamiyat
+ömür|umr|n
+cenaze|janoza, dafn|n
+mezar|qabr|n
+yas|motam|n
+dert|dard|n
+şeref|sharaf|n
+iman|iymon|n
+mucize|moʻjiza|n
+bereket|baraka|n
+irade|iroda|n
+itaat|itoat|n
+gayret|gʻayrat|n
+çaba|harakat, urinish|n
+zahmet|mashaqqat|n
+şart|shart|n
+rica|iltimos|n
+emanet|omonat|n
+armağan|sovgʻa|n
+takdir|baholash; qadrlash|n
+laf|gap|n
+# 162-dars: ijtimoiy muammolar
+açlık|ochlik|n
+işkence|qiynoq|n
+köle|qul|n
+hain|xoin|n
+sarhoş|mast|n
+içki|spirtli ichimlik|n
+tütün|tamaki|n
+bahis|tikish (pul tikish)|n
+küfür|soʻkinish|n
+alay|masxara|n
+kin|adovat, kek|n
+ısrar|qatʼiy turib olish|n
+ihmal|eʼtiborsizlik|n
+inkar|inkor|n
+itiraz|eʼtiroz|n
+uyarı|ogohlantirish|n
+onay|tasdiq|n
+hakaret|haqorat|n
+vaat|vaʼda|n
+muamele|muomala|n
+# 163-dars: tabiat va modda
+ısı|issiqlik|n
+buhar|bugʻ|n
+duman|tutun|n
+kül|kul|n
+çamur|loy|n
+kömür|koʻmir|n
+asit|kislota|n
+kristal|kristall|n
+zehir|zahar|n
+radyasyon|radiatsiya|n
+damla|tomchi|n
+akım|oqim|n
+kuvvet|kuch|n
+gövde|tana (daraxt); korpus|n
+mantar|qoʻziqorin|n
+diken|tikan|n
+tomurcuk|kurtak|n
+çalı|buta|n
+kıyı|qirgʻoq|n
+ufuk|ufq|n
+# 164-dars: ob-havo va relyef
+sağanak|jala|n
+yıldırım|yashin|n
+hortum|quyun; shlang|n
+meltem|shabada (dengiz)|n
+esinti|shabada|n
+poyraz|shimoli-sharq shamoli|n
+lodos|janubi-gʻarb shamoli|n
+pus|tuman (yengil)|n
+kırağı|qirov|n
+çisenti|mayda yomgʻir|n
+yayla|yaylov|n
+plato|plato|n
+vaha|voha|n
+koy|qoʻltiq (kichik)|n
+ırmak|daryo|n
+gölet|hovuz (kichik koʻl)|n
+pınar|buloq|n
+çakıl|shagʻal|n
+boğaz|boʻgʻoz|n
+baraj|toʻgʻon|n
+# 165-dars: hayvonlar
+köpek balığı|akula|n
+ahtapot|sakkizoyoq|n
+denizanası|meduza|n
+timsah|timsoh|n
+kurbağa|qurbaqa|n
+yarasa|koʻrshapalak|n
+kirpi|tipratikan|n
+çakal|chiyabo'ri|n
+sırtlan|sirtlon|n
+leopar|qoplon|n
+ceylan|jayron|n
+akrep|chayon|n
+solucan|chuvalchang|n
+martı|chagʻalay|n
+karga|qargʻa|n
+serçe|chumchuq|n
+kırlangıç|qaldirgʻoch|n
+leylek|laylak|n
+ördek|oʻrdak|n
+tavus kuşu|tovus|n
+# 166-dars: oshxona va taomlar
+maya|xamirturush|n
+salça|tomat pastasi|n
+sirke|sirka|n
+turşu|tuzlama|n
+pekmez|shinni|n
+kaymak|qaymoq|n
+krema|qaymoq (krem)|n
+lor|tvorog|n
+tereyağı|sariyogʻ|n
+zeytinyağı|zaytun moyi|n
+kıyma|qiyma|n
+sucuk|sujuk (kolbasa)|n
+pastırma|pastirma (quritilgan goʻsht)|n
+nohut|noʻxat|n
+bulgur|bulgʻur (yorma)|n
+erişte|uy ugrasi|n
+kimyon|zira|n
+maydanoz|petrushka|n
+dereotu|shivit|n
+nane|yalpiz|n
+# 167-dars: turk taomlari
+dolma|doʻlma|n
+sarma|sarma (barg doʻlmasi)|n
+pide|pide (lavash non)|n
+gözleme|gozleme (yupqa qatlama)|n
+poğaça|pogʻacha (bulochka)|n
+açma|achma (bulochka)|n
+helva|holva|n
+aşure|ashure (shirinlik)|n
+köfte|kotlet (koʻfta)|n
+pirzola|qovurgʻa goʻshti|n
+biftek|bifshteks|n
+tavuk göğsü|tovuq toʻshi|n
+hamsi|hamsi (kichik baliq)|n
+levrek|dengiz olabugʻasi|n
+midye|midiya|n
+karides|krevetka|n
+fasulye|loviya|n
+makarna|makaron|n
+yoğurt|qatiq|n
+yiyecek|oziq-ovqat|n
+# 168-dars: uy buyumlari
+avize|qandil|n
+yorgan|koʻrpa|n
+çarşaf|choyshab|n
+nevresim|koʻrpa jildi|n
+kilim|gilam (kilim)|n
+askı|ilgich|n
+kova|chelak|n
+deterjan|kir yuvish vositasi|n
+şampuan|shampun|n
+diş macunu|tish pastasi|n
+tarak|taroq|n
+derin dondurucu|muzlatgich (chuqur)|n
+elektrik süpürgesi|changyutgich|n
+menteşe|oshiq-moshiq (eshik)|n
+kapak|qopqoq; muqova|n
+ip|ip, arqon|n
+halat|arqon (yoʻgʻon)|n
+zincir|zanjir|n
+tel|sim|n
+boru|quvur|n
+# 169-dars: asboblar va mashina
+gereç|asbob|n
+edevat|asbob-uskuna|n
+tornavida|otvyortka|n
+pense|ombir|n
+testere|arra|n
+matkap|parma|n
+vida|vint|n
+fırça|choʻtka|n
+kablo|kabel|n
+plaka|davlat raqami|n
+ruhsat|ruxsatnoma|n
+vites|uzatma (vites)|n
+kaput|kapot|n
+egzoz|tutun chiqargich|n
+mazot|dizel yoqilgʻisi|n
+yakıt|yoqilgʻi|n
+yedek|zaxira|n
+hasar|shikast|n
+çarpışma|toʻqnashuv|n
+kürek|belkurak; eshkak|n
+# 170-dars: sifatlar: material va shakl
+katı|qattiq|a
+esnek|egiluvchan|a
+dayanıklı|chidamli|a
+kırılgan|moʻrt|a
+yapışkan|yopishqoq|a
+kaygan|sirpanchiq|a
+pürüzsüz|silliq|a
+pürüzlü|gʻadir-budur|a
+sivri|oʻtkir uchli|a
+kör|koʻr; oʻtmas|a
+paslı|zanglagan|a
+küflü|mogʻorlagan|a
+çürük|chirigan|a
+bayat|qotgan (non), eskirgan|a
+olgun|pishgan; yetuk|a
+ham|xom|a
+buruk|burushtiruvchi taʼmli; gʻamgin|a
+yavan|taʼmsiz|a
+baharatlı|ziravorli|a
+yağsız|yogʻsiz|a
+# 171-dars: sifatlar: rang va koʻrinish
+soluk|rangpar, soʻlgʻin|a
+mat|xira|a
+rengârenk|rang-barang|a
+alacalı|ola-bula|a
+benekli|xol-xol|a
+çizgili|yoʻl-yoʻl|a
+kareli|katakli|a
+dalgalı|toʻlqinli|a
+cansız|jonsiz|a
+hareketli|harakatchan|a
+ıssız|huvillagan|a
+tenha|kimsasiz|a
+gürültülü|shovqinli|a
+bulanık|loyqa; xira|a
+sade|oddiy, sodda|a
+yalın|sodda; yalangʻoch|a
+çekici|jozibali|a
+cazip|jalb qiluvchi|a
+itici|yoqimsiz|a
+iğrenç|jirkanch|a
+# 172-dars: sifatlar: baho
+şahane|ajoyib|a
+nefis|juda mazali; nafis|a
+rezil|sharmanda|a
+utanç verici|uyatli|a
+dehşet verici|dahshatli|a
+saçma|bemaʼni|a
+anlamlı|maʼnoli|a
+anlamsız|maʼnosiz|a
+önemsiz|ahamiyatsiz|a
+makul|maqbul|a
+akla yatkın|aqlga sigʻadigan|a
+kritik|hal qiluvchi|a
+hayati|hayotiy|a
+öncelikli|ustuvor|a
+ikincil|ikkinchi darajali|a
+başlıca|asosiy|a
+asıl|asl; haqiqiy|a
+kaçınılmaz|muqarrar|a
+muhtemel|ehtimoliy|a
+olağan|odatdagi|a
+# 173-dars: sifatlar: jamiyat
+geleneksel|anʼanaviy|a
+güncel|dolzarb|a
+köklü|tomiri chuqur, qadimiy|a
+yerleşik|qaror topgan|a
+evrensel|umuminsoniy|a
+küresel|global|a
+bölgesel|mintaqaviy|a
+kamusal|jamoat|a
+serbest|erkin|a
+zorunlu|majburiy|a
+sınırlı|cheklangan|a
+kısıtlı|cheklangan, tor|a
+adil|adolatli|a
+haksız|adolatsiz|a
+onurlu|sharafli|a
+şerefli|sharafli, obroʻli|a
+bağımlı|qaram|a
+radikal|radikal|a
+liberal|liberal|a
+muhafazakâr|konservativ|a
+# 174-dars: sifatlar: xarakter
+duygusal|hissiyotli|a
+meraklı|qiziquvchan|a
+istekli|xohishli|a
+isteksiz|xohishsiz|a
+hevesli|ishtiyoqli|a
+azimli|qatʼiyatli|a
+tutkulu|ehtirosli|a
+ılımlı|moʻtadil|a
+titiz|sinchkov|a
+özenli|puxta|a
+özensiz|beparvo|a
+kayıtsız|befarq|a
+ilgisiz|qiziqmaydigan|a
+alaycı|masxaraomuz|a
+kırıcı|ranjituvchi|a
+nankör|noshukr|a
+vefalı|vafodor|a
+vefasız|vafosiz|a
+saygısız|hurmatsiz|a
+sorumsuz|masʼuliyatsiz|a
+# 175-dars: sifatlar: xulq
+konuşkan|gapdon|a
+suskun|kamgap|a
+girişken|tashabbuskor, dadil|a
+ağırbaşlı|vazmin|a
+şakacı|hazilkash|a
+esprili|hazil-mutoyibali|a
+ürkek|qoʻrqoq, hurkovchi|a
+çekingen|tortinchoq|a
+kötümser|badbin|a
+şüpheci|shubhachi|a
+umutlu|umidvor|a
+umutsuz|umidsiz|a
+bağnaz|mutaassib|a
+tutucu|konservativ, eskicha|a
+içe dönük|ichimdan, introvert|a
+dışa dönük|ochiqkoʻngil, ekstravert|a
+mantıksal|mantiqiy|a
+akılcı|oqilona|a
+bilinçsiz|ongsiz|a
+kasıtlı|qasddan qilingan|a

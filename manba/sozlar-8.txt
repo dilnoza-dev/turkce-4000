@@ -1,0 +1,210 @@
+# 91-dars: feʼllar 8
+ayırmak|ajratmoq|v
+birleştirmek|birlashtirmoq|v
+eşleştirmek|moslashtirmoq, juftlamoq|v
+sınıflandırmak|tasniflamoq|v
+saymak|sanamoq|v
+hesaplamak|hisoblamoq|v
+tartmak|tortmoq (tarozida)|v
+tartı|tarozi|n
+seçilmek|saylanmoq, tanlanmoq|v
+kazandırmak|yutuq keltirmoq|v
+kaçırmak|oʻtkazib yubormoq|v
+yakalamak|tutib olmoq|v
+fırlatmak|uloqtirmoq|v
+tırmanmak|tirmashmoq|v
+zıplamak|sakramoq|v
+eğilmek|egilmoq|v
+uzanmak|choʻzilmoq, yotmoq|v
+yaslanmak|suyanmoq|v
+dayanmak|chidamoq; tayanmoq|v
+titremek|titramoq|v
+# 92-dars: feʼllar 9
+söz etmek|tilga olmoq|v
+bahsetmek|gapirmoq (haqida)|v
+belirtmek|taʼkidlamoq|v
+vurgulamak|urgʻu bermoq|v
+tanımlamak|taʼriflamoq|v
+özetlemek|xulosalamoq|v
+tercüme etmek|tarjima qilmoq|v
+telaffuz etmek|talaffuz qilmoq|v
+hecelemek|hijjalamoq|v
+not almak|yozib olmoq (eslatma)|v
+işaret etmek|ishora qilmoq|v
+sorun çıkarmak|muammo chiqarmoq|v
+sorgulamak|soʻroq qilmoq|v
+itiraz etmek|eʼtiroz bildirmoq|v
+ikna etmek|ishontirmoq|v
+uyarmak|ogohlantirmoq|v
+tavsiye etmek|tavsiya qilmoq|v
+emretmek|buyurmoq|v
+yasaklamak|taqiqlamoq|v
+izin istemek|ruxsat soʻramoq|v
+# 93-dars: sifatlar 5
+tanıdık|tanish|a
+samimi|samimiy|a
+özgün|oʻziga xos|a
+eşsiz|tengsiz|a
+değişik|har xil, boshqacha|a
+yetenekli|qobiliyatli|a
+deneyimli|tajribali|a
+meşgul|band|a
+müsait|boʻsh (vaqti bor)|a
+geçici|vaqtincha|a
+kalıcı|doimiy|a
+güvenli|xavfsiz|a
+sağlam|mustahkam; sogʻlom|a
+yumuşak başlı|yuvosh|a
+yorucu|charchatadigan|a
+rahatsız|noqulay; bezovta|a
+heyecanlı|hayajonli|a
+şanslı|omadli|a
+şanssız|omadsiz|a
+memnun kalmak|mamnun boʻlmoq|v
+# 94-dars: ish joyida
+rapor|hisobot|n
+sunum|taqdimot|n
+müşteri hizmetleri|mijozlarga xizmat|n
+departman|boʻlim|n
+şube|filial|n
+merkez ofis|bosh ofis|n
+fabrika|fabrika, zavod|n
+üretim|ishlab chiqarish|n
+satış|sotuv|n
+pazarlama|marketing|n
+muhasebe|buxgalteriya|n
+hedef|maqsad, nishon|n
+strateji|strategiya|n
+verimli|samarali|a
+son tarih|oxirgi muddat|n
+toplantı odası|majlislar zali|n
+özgeçmiş|rezyume|n
+staj|amaliyot|n
+stajyer|amaliyotchi|n
+serbest çalışan|frilanser|n
+# 95-dars: sogʻlom turmush
+alışkanlık|odat|n
+egzersiz|mashq (jismoniy)|n
+yoga|yoga|n
+meditasyon|meditatsiya|n
+beslenme|ovqatlanish|n
+dengeli|muvozanatli|a
+kalori|kaloriya|n
+protein|oqsil|n
+lif|tola, kletchatka|n
+şekersiz|shakarsiz|a
+tam buğday|butun bugʻdoyli|a
+organik|organik|a
+susuz kalmak|suvsiz qolmoq|v
+uyku düzeni|uyqu tartibi|n
+erken yatmak|erta yotmoq|v
+zinde|tetik, bardam|a
+enerji|energiya|n
+vücut ağırlığı|tana vazni|n
+fazla kilo|ortiqcha vazn|n
+sigarayı bırakmak|chekishni tashlamoq|v
+# 96-dars: atrof-muhit
+doğa koruma|tabiatni muhofaza qilish|n
+kirlilik|ifloslanish|n
+hava kirliliği|havo ifloslanishi|n
+atık|chiqindi|n
+plastik atık|plastik chiqindi|n
+enerji tasarrufu|energiya tejash|n
+tasarruf etmek|tejamoq|v
+güneş enerjisi|quyosh energiyasi|n
+rüzgar enerjisi|shamol energiyasi|n
+iklim değişikliği|iqlim oʻzgarishi|n
+küresel ısınma|global isish|n
+sera gazı|issiqxona gazi|n
+kuraklık|qurgʻoqchilik|n
+orman yangını|oʻrmon yongʻini|n
+nesli tükenmek|yoʻqolib ketmoq (tur)|v
+koruma altında|muhofaza ostida|a
+yeşil alan|yashil hudud|n
+fidan|koʻchat|n
+ağaç dikmek|daraxt ekmoq|v
+çevreci|ekologiyaga eʼtiborli|a
+# 97-dars: bayram va dam olish
+yılbaşı|yangi yil|n
+Nevruz|Navroʻz|n
+Ramazan Bayramı|Ramazon hayiti|n
+bayramlaşmak|bayram bilan tabriklashmoq|v
+hediyeleşmek|sovgʻa almashmoq|v
+mum|sham|n
+pasta kesmek|tort kesmoq|v
+parti|bazm; partiya|n
+piknik|piknik|n
+mangal|manqal|n
+dinlence|dam olish|n
+izin günü|dam olish kuni|n
+resmi tatil|rasmiy bayram kuni|n
+yaz tatili|yozgi taʼtil|n
+kış tatili|qishki taʼtil|n
+tatile çıkmak|taʼtilga chiqmoq|v
+hafta içi|ish kunlari|n
+vakit|vaqt|n
+vakit geçirmek|vaqt oʻtkazmoq|v
+keyif|huzur, kayf|n
+# 98-dars: munosabatlar
+ilişki|munosabat|n
+arkadaş olmak|doʻst boʻlmoq|v
+sevgili|sevgili|n
+flört|ishqiy munosabat|n
+evlilik|nikoh|n
+boşanma|ajralish|n
+kavga|janjal|n
+kavga etmek|janjallashmoq|v
+barışmak|yarashmoq|v
+affetmek|kechirmoq|v
+gücenmek|ranjimoq|v
+gönül|koʻngil|n
+sadakat|sadoqat|n
+sadık|sodiq|a
+ihanet|xiyonat|n
+yardımlaşmak|bir-biriga yordam bermoq|v
+anlayış|tushunish, bagʻrikenglik|n
+dostluk|doʻstlik|n
+dost|doʻst|n
+düşman|dushman|n
+# 99-dars: dunyo va xalqlar
+kıta|qitʼa|n
+Asya|Osiyo|n
+Avrupa|Yevropa|n
+Afrika|Afrika|n
+Orta Asya|Oʻrta Osiyo|n
+Kazakistan|Qozogʻiston|n
+Kırgızistan|Qirgʻiziston|n
+Azerbaycan|Ozarbayjon|n
+Çin|Xitoy|n
+Japonya|Yaponiya|n
+Kore|Koreya|n
+Hindistan|Hindiston|n
+İngiltere|Angliya|n
+Fransa|Fransiya|n
+İtalya|Italiya|n
+Arap|arab|n
+dünya dilleri|dunyo tillari|n
+lehçe|sheva, dialekt|n
+Türk dünyası|turkiy dunyo|n
+Türk dilleri|turkiy tillar|n
+# 100-dars: yakun: muhim iboralar
+bir yandan|bir tomondan|d
+öte yandan|boshqa tomondan|d
+aslına bakarsan|aslini olganda|d
+bana kalırsa|menimcha|d
+kısacası|qisqasi|d
+her halde|ehtimol, shekilli|d
+ne olursa olsun|nima boʻlsa ham|d
+en azından|hech boʻlmaganda|d
+her ihtimale karşı|har ehtimolga qarshi|d
+ilk önce|eng avvalo|d
+son olarak|soʻnggida|d
+bunun yanında|buning yonida, qolaversa|d
+buna rağmen|shunga qaramay|d
+sonuç olarak|xulosa qilib|d
+genel olarak|umuman olganda|d
+özellikle de|ayniqsa|d
+diğer bir deyişle|boshqacha aytganda|d
+açıkçası|ochigʻi|d
+bu nedenle|shu sababli|d
+kim bilir|kim biladi|x

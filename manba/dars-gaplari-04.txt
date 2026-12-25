@@ -1,0 +1,175 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+31|Bu şey ne?|Bu narsa nima?
+31|Burası çok güzel bir yer.|Bu juda chiroyli joy.
+31|Kendi odam var.|Oʻz xonam bor.
+31|Başka bir sorun var mı?|Boshqa muammo bormi?
+31|Diğer öğrenciler nerede?|Boshqa talabalar qayerda?
+31|Biraz daha çay ister misin?|Yana biroz choy xohlaysanmi?
+31|O sınıfın en iyi öğrencisi.|U sinfning eng yaxshi oʻquvchisi.
+31|Sadece bir dakika bekle.|Faqat bir daqiqa kut.
+31|Artık sigara içmiyorum.|Endi sigaret chekmayman.
+31|Hiç Türkiye'ye gittin mi?|Hech Turkiyaga borganmisan?
+31|Annem bile bunu bilmiyor.|Hatto onam ham buni bilmaydi.
+31|Akşama kadar çalıştım.|Kechgacha ishladim.
+31|Bana göre bu doğru değil.|Menimcha, bu toʻgʻri emas.
+31|Bana yardımın gerek.|Menga yordaming kerak.
+31|Bize ekmek lazım.|Bizga non kerak.
+31|Hemen gel!|Darhol kel!
+31|Yine geç kaldın.|Yana kechikding.
+31|Lütfen tekrar söyle.|Iltimos, yana ayt.
+31|Ben zaten biliyorum.|Men allaqachon bilaman.
+32|Gelmedim çünkü hastaydım.|Kelmadim, chunki kasal edim.
+32|Eğer vaktin varsa bize gel.|Agar vaqting boʻlsa, bizga kel.
+32|Çay veya kahve?|Choymi yoki qahva?
+32|Yarın ya da öbür gün gelirim.|Ertaga yoki indinga kelaman.
+32|Gitmek istiyorum, fakat param yok.|Ketmoqchiman, lekin pulim yoʻq.
+32|Biliyorum ki sen haklısın.|Bilaman-ki, sen haqsan.
+32|Böyle konuşma!|Bunday gapirma!
+32|Öyle mi? Bilmiyordum.|Shundaymi? Bilmagan ekanman.
+32|Şöyle yap: önce oku, sonra yaz.|Mana bunday qil: avval oʻqi, keyin yoz.
+32|Bütün gün evdeydim.|Kun boʻyi uyda edim.
+32|Tüm öğrenciler geldi.|Barcha talabalar keldi.
+32|Bazı kelimeleri bilmiyorum.|Baʼzi soʻzlarni bilmayman.
+32|Birkaç gün sonra döneceğim.|Bir necha kundan keyin qaytaman.
+32|Öğrencilerin çoğu burada.|Talabalarning koʻpchiligi shu yerda.
+32|Bugün çok fazla iş var.|Bugun ish juda koʻp.
+32|Saat tam beşte buluşalım.|Soat roppa-rosa beshda uchrashaylik.
+32|Henüz yemek yemedim.|Hali ovqat yemadim.
+32|Bu gerçekten çok güzel.|Bu haqiqatan juda chiroyli.
+32|Aslında ben de gelmek istiyorum.|Aslida men ham kelmoqchiman.
+32|Ancak yarın gelebilirim.|Faqat ertaga kela olaman.
+33|Sağlık her şeyden önemli.|Sogʻliq hammasidan muhim.
+33|Bu ilacı günde üç kez iç.|Bu dorini kuniga uch marta ich.
+33|Başımda çok ağrı var.|Boshimda kuchli ogʻriq bor.
+33|Grip oldum, öksürüyorum.|Gripp boʻldim, yoʻtalyapman.
+33|Nezle oldum.|Tumov boʻldim.
+33|Doktordan randevu aldım.|Shifokordan qabul vaqti oldim.
+33|Hemen ambulans çağırın!|Tezda tez yordam chaqiring!
+33|Dişim ağrıyor.|Tishim ogʻriyapti.
+33|Umarım çabuk iyileşirsin.|Tezda tuzalib ketasan degan umiddaman.
+33|Geçmiş olsun!|Tezroq tuzaling!
+33|Sağlıklı yemek yemek lazım.|Sogʻlom ovqatlanish kerak.
+33|İyi bir uyku çok önemli.|Yaxshi uyqu juda muhim.
+33|Her sabah spor yapıyorum.|Har kuni ertalab sport qilaman.
+33|Doktor beni muayene etti.|Shifokor meni koʻrikdan oʻtkazdi.
+33|Günde bir hap içiyorum.|Kuniga bitta tabletka ichaman.
+33|Bu hastalık tehlikeli değil.|Bu kasallik xavfli emas.
+34|Menüyü alabilir miyim?|Menyuni olsam boʻladimi?
+34|Hesap lütfen.|Hisob, iltimos.
+34|Siparişinizi alabilir miyim?|Buyurtmangizni olsam boʻladimi?
+34|Bir fincan kahve istiyorum.|Bir finjon qahva xohlayman.
+34|Çatal ve bıçak yok.|Vilka va pichoq yoʻq.
+34|Bir kaşık daha getirir misiniz?|Yana bitta qoshiq olib kelasizmi?
+34|Tabak çok sıcak.|Likopcha juda issiq.
+34|Yemek çok lezzetli!|Ovqat juda mazali!
+34|Afiyet olsun!|Yoqimli ishtaha!
+34|Ne içecek istersiniz?|Qanday ichimlik xohlaysiz?
+34|Ben dondurma istiyorum.|Men muzqaymoq xohlayman.
+34|Doğum günü için pasta aldık.|Tugʻilgan kun uchun tort oldik.
+34|Türk kebabı çok meşhur.|Turk kabobi juda mashhur.
+34|Kebapla ayran içilir.|Kabob bilan ayron ichiladi.
+34|Garsona bahşiş bıraktık.|Ofitsiantga choychaqa qoldirdik.
+34|Bu kafede börek çok güzel.|Bu kafeda boʻrek juda mazali.
+34|Bir peçete verir misiniz?|Salfetka berasizmi?
+35|Futbol oynamayı seviyorum.|Futbol oʻynashni yaxshi koʻraman.
+35|Topu bana at!|Toʻpni menga ot!
+35|Hangi takımı tutuyorsun?|Qaysi jamoaga muxlislik qilasan?
+35|Bu akşam maç var.|Bugun kechqurun oʻyin bor.
+35|Takımımız kazandı!|Jamoamiz yutdi!
+35|Yüzmeyi bilmiyorum.|Suzishni bilmayman.
+35|Kız kardeşim dans ediyor.|Singlim raqs tushyapti.
+35|Hangi müziği seviyorsun?|Qanday musiqani yoqtirasan?
+35|Bu şarkı çok güzel.|Bu qoʻshiq juda chiroyli.
+35|Akşam sinemaya gidelim.|Kechqurun kinoga boraylik.
+35|Tiyatroya hiç gitmedim.|Teatrga hech bormaganman.
+35|Konser saat sekizde.|Konsert soat sakkizda.
+35|Hobin ne?|Xobbing nima?
+35|Boş zamanlarımda resim yapıyorum.|Boʻsh vaqtlarimda rasm chizaman.
+35|Partide çok eğlendik.|Bazmda juda maza qildik.
+35|Okulda bir yarışma var.|Maktabda musobaqa bor.
+35|Bu oyun çok eğlenceli.|Bu oʻyin juda qiziqarli.
+36|Pasaportunuzu görebilir miyim?|Pasportingizni koʻrsam boʻladimi?
+36|Türkiye için vize lazım mı?|Turkiya uchun viza kerakmi?
+36|Bavulum çok ağır.|Chamadonim juda ogʻir.
+36|Otelde rezervasyonum var.|Mehmonxonada band qilingan joyim bor.
+36|Resepsiyon nerede?|Qabulxona qayerda?
+36|Haritada müzeyi gösterir misiniz?|Xaritada muzeyni koʻrsatasizmi?
+36|Şehirde çok turist var.|Shaharda sayyohlar koʻp.
+36|Rehberimiz Türkçe ve İngilizce biliyor.|Gidimiz turk va ingliz tilini biladi.
+36|Plaja gitmek istiyoruz.|Plyajga bormoqchimiz.
+36|Buradan manzara çok güzel.|Bu yerdan manzara juda chiroyli.
+36|Annem için bir hediye aldım.|Onam uchun sovgʻa oldim.
+36|Bu benim için güzel bir hatıra.|Bu men uchun yoqimli xotira.
+36|Burada fotoğraf çekebilir miyim?|Bu yerda surat olsam boʻladimi?
+36|Gümrükte uzun kuyruk vardı.|Bojxonada uzun navbat bor edi.
+36|Döviz bürosu nerede?|Valyuta ayirboshlash joyi qayerda?
+36|Otogara nasıl gidebilirim?|Avtovokzalga qanday borsam boʻladi?
+36|Yabancı turistler İstanbul'u çok seviyor.|Chet ellik sayyohlar Istanbulni juda yaxshi koʻradi.
+37|Ne düşünüyorsun?|Nima deb oʻylayapsan?
+37|Sana inanıyorum.|Senga ishonaman.
+37|Öğretmene bir soru sordum.|Oʻqituvchiga savol berdim.
+37|Bana yolu gösterir misin?|Menga yoʻlni koʻrsatasanmi?
+37|Sana yardım edebilir miyim?|Senga yordam bera olamanmi?
+37|Bu yemeği denemek istiyorum.|Bu ovqatni tatib koʻrmoqchiman.
+37|Karar verdim, Türkiye'ye gidiyorum.|Qaror qildim, Turkiyaga ketyapman.
+37|Hangi rengi seçtin?|Qaysi rangni tanlading?
+37|Şehir çok değişti.|Shahar juda oʻzgarib ketdi.
+37|Bu bilgisayarı kullanabilir miyim?|Bu kompyuterdan foydalansam boʻladimi?
+37|Onu tanıyor musun?|Uni taniysanmi?
+37|Kız annesine çok benziyor.|Qiz onasiga juda oʻxshaydi.
+37|Çantamı burada bıraktım.|Sumkamni shu yerda qoldirdim.
+37|Elimi tut.|Qoʻlimni ushla.
+37|Bana bu hikayeyi anlat.|Menga bu hikoyani aytib ber.
+37|Bu kutuyu taşıyabilir misin?|Bu qutini koʻtara olasanmi?
+38|Çocuk düştü ama ağlamadı.|Bola yiqildi, lekin yigʻlamadi.
+38|Çöpü at, lütfen.|Iltimos, axlatni tashla.
+38|Ekmeği bıçakla kes.|Nonni pichoq bilan kes.
+38|Bardağı kim kırdı?|Stakanni kim sindirdi?
+38|Saat sekizi geçti.|Soat sakkizdan oʻtdi.
+38|Sonunda eve ulaştık.|Nihoyat uyga yetib keldik.
+38|Kız bana gülümsedi.|Qiz menga jilmaydi.
+38|Akşam film izliyoruz.|Kechqurun film koʻramiz.
+38|Bu sırrı sakla.|Bu sirni saqla.
+38|Durun! Kırmızı ışık yanıyor.|Toʻxtang! Qizil chiroq yonyapti.
+38|Derse devam edelim.|Darsni davom ettiraylik.
+38|İşimi bitirdim.|Ishimni tugatdim.
+38|Kedi köpekten kaçtı.|Mushuk itdan qochdi.
+38|Anne çocuğunu korur.|Ona bolasini himoya qiladi.
+38|Bu ev ne zaman yapıldı?|Bu uy qachon qurilgan?
+38|Okula saat yedide vardık.|Maktabga soat yettida yetib bordik.
+38|Telefonum yerde bulundu.|Telefonim yerda topildi.
+38|Bu dizi uzun süre devam etti.|Bu serial uzoq davom etdi.
+39|Buzdolabında süt var mı?|Muzlatkichda sut bormi?
+39|Ekmek fırında.|Non pechda.
+39|Çamaşır makinesi çalışmıyor.|Kir yuvish mashinasi ishlamayapti.
+39|Yastık ve battaniye getir.|Yostiq va adyol olib kel.
+39|Havlu banyoda.|Sochiq hammomda.
+39|Sabun ve diş fırçası aldım.|Sabun va tish choʻtkasi oldim.
+39|Çaydanlıkta su kaynıyor.|Choynakda suv qaynayapti.
+39|Tencere ve tava mutfakta.|Qozon va tova oshxonada.
+39|Kutunun içinde ne var?|Qutining ichida nima bor?
+39|Bir şişe su lütfen.|Bir shisha suv, iltimos.
+39|Poşet ister misiniz?|Paket kerakmi?
+39|Çöpü dışarı çıkar.|Axlatni tashqariga chiqar.
+39|Perdeyi aç, oda karanlık.|Pardani och, xona qorongʻi.
+39|Ütü çok sıcak, dikkat et.|Dazmol juda issiq, ehtiyot boʻl.
+39|Bu eşyalar kimin?|Bu buyumlar kimniki?
+39|Telefonu prize tak.|Telefonni rozetkaga ulab qoʻy.
+39|Odayı süpürgeyle temizledim.|Xonani changyutgich bilan tozaladim.
+40|Postane saat kaçta açılıyor?|Pochta soat nechada ochiladi?
+40|Arkadaşıma bir mektup gönderdim.|Doʻstimga xat yubordim.
+40|Bu paket senin.|Bu posilka seniki.
+40|Adresinizi yazar mısınız?|Manzilingizni yozib berasizmi?
+40|Kütüphanede kitap okuyorum.|Kutubxonada kitob oʻqiyapman.
+40|Alışveriş merkezi çok kalabalık.|Savdo markazi juda gavjum.
+40|Fırıncıdan sıcak ekmek aldım.|Novvoydan issiq non oldim.
+40|Berbere gidip saçımı kestirdim.|Sartaroshga borib, sochimni oldirdim.
+40|Arabayı otoparka bıraktım.|Mashinani avtoturargohga qoʻydim.
+40|Bu sabah trafik çok yoğun.|Bugun ertalab tirbandlik kuchli.
+40|Trafik ışığı kırmızı, bekle.|Svetofor qizil, kut.
+40|Yayalar kaldırımda yürür.|Piyodalar trotuarda yuradi.
+40|Şehir merkezi buraya uzak mı?|Shahar markazi bu yerdan uzoqmi?
+40|Hangi semtte oturuyorsun?|Qaysi tumanda yashaysan?
+40|Kuyrukta çok insan var.|Navbatda odam koʻp.
+40|Belediye yeni bir park yaptı.|Hokimiyat yangi park qurdi.
+40|Benzinlik yolun sağında.|Yoqilgʻi quyish shoxobchasi yoʻlning oʻng tomonida.

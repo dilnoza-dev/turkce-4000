@@ -1,0 +1,210 @@
+# 81-dars: davlat va jamiyat
+hükümet|hukumat|n
+cumhurbaşkanı|prezident|n
+bakan|vazir|n
+meclis|majlis, parlament|n
+seçim|saylov|n
+oy|ovoz (saylovda)|n
+yasa|qonun|n
+kanun|qonun|n
+mahkeme|sud|n
+hakim|sudya|n
+suç|jinoyat|n
+ceza|jazo; jarima|n
+asker|askar|n
+ordu|armiya|n
+polis memuru|politsiya xodimi|n
+vatan|vatan|n
+bayrak|bayroq|n
+özgürlük|erkinlik|n
+eşitlik|tenglik|n
+adalet|adolat|n
+# 82-dars: taʼlim va fan
+bilim|fan; bilim|n
+bilim insanı|olim|n
+araştırma|tadqiqot|n
+araştırmak|tadqiq qilmoq|v
+deney|tajriba (ilmiy)|n
+keşif|kashfiyot|n
+keşfetmek|kashf qilmoq|v
+icat|ixtiro|n
+matematik|matematika|n
+fizik|fizika|n
+kimya|kimyo|n
+biyoloji|biologiya|n
+coğrafya|geografiya|n
+edebiyat|adabiyot|n
+felsefe|falsafa|n
+bilimsel|ilmiy|a
+profesör|professor|n
+öğretim görevlisi|oʻqituvchi (oliygohda)|n
+makale|maqola|n
+kaynak|manba|n
+# 83-dars: sanʼat va madaniyat
+sanat|sanʼat|n
+eser|asar|n
+roman|roman|n
+şiir|sheʼr|n
+şair|shoir|n
+hikaye|hikoya|n
+masal|ertak|n
+ressam|rassom|n
+heykel|haykal|n
+sergi|koʻrgazma|n
+aktör|aktyor|n
+yönetmen|rejissor|n
+sahne|sahna|n
+seyirci|tomoshabin|n
+şarkıcı|xonanda|n
+çalgı|cholgʻu asbobi|n
+çalmak|chalmoq; oʻgʻirlamoq|v
+şarkı söylemek|qoʻshiq aytmoq|v
+dizi|serial|n
+belgesel|hujjatli film|n
+# 84-dars: media
+gazete|gazeta|n
+dergi|jurnal|n
+muhabir|muxbir|n
+gazeteci|jurnalist|n
+röportaj|intervyu|n
+yayın|efir, nashr|n
+yayınlamak|nashr qilmoq|v
+kanal|kanal|n
+program|dastur|n
+reklam|reklama|n
+manşet|sarlavha (gazetada)|n
+başlık|sarlavha|n
+duyuru|eʼlon|n
+ilan|eʼlon|n
+bilgi vermek|maʼlumot bermoq|v
+haberci|xabarchi|n
+iddia|daʼvo|n
+yorum|izoh, sharh|n
+eleştiri|tanqid|n
+okuyucu|oʻquvchi (kitobxon)|n
+# 85-dars: muloqot iboralari 2
+ne yazık ki|afsuski|d
+bir şey değil|arzimaydi|x
+olur|boʻladi, mayli|x
+olmaz|boʻlmaydi|x
+tabii ki|albatta|d
+aynen|xuddi shunday|x
+haklısın|haqsan|x
+emin misin|ishonchingiz komilmi|x
+ne güzel|qanday yaxshi|x
+çok yaşa|salomat boʻl (aksirganda)|x
+sen de gör|sen ham koʻr (javob)|x
+başın sağ olsun|bosh sogʻligʻi tilayman|x
+gözün aydın|koʻzing yorugʻ boʻlsin|x
+hayırlı olsun|muborak boʻlsin|x
+iyi yolculuklar|oq yoʻl|x
+kendine iyi bak|oʻzingga ehtiyot boʻl|x
+merak etme|xavotir olma|x
+boş ver|qoʻy, eʼtibor berma|x
+eyvallah|rahmat (soʻzlashuvda)|x
+vay|voy|x
+# 86-dars: vaqt 3
+yüzyıl|asr|n
+on yıl|oʻn yil|n
+çağ|davr, asr|n
+geçmiş|oʻtmish|n
+şimdiki|hozirgi|a
+gelecekte|kelajakda|d
+eskiden|ilgari|d
+önceden|oldindan|d
+sonradan|keyinroq|d
+o sırada|oʻsha paytda|d
+bu arada|aytgancha; shu orada|d
+zamanında|oʻz vaqtida|d
+hemen hemen|deyarli|d
+neredeyse|deyarli|d
+tam zamanında|ayni vaqtida|d
+günümüzde|bugungi kunda|d
+ertesi gün|ertasi kuni|d
+öbür gün|indinga|d
+evvelki gün|oʻtgan kuni|d
+saatlerce|soatlab|d
+# 87-dars: xarid 2
+mağaza|magazin|n
+vitrin|vitrina|n
+reyon|boʻlim (doʻkonda)|n
+etiket|yorliq|n
+garanti|kafolat|n
+iade|qaytarish (tovarni)|n
+değiştirme|almashtirish|n
+sepet|savat|n
+kampanya|aksiya|n
+alıcı|xaridor|n
+ürün|mahsulot|n
+marka|brend, marka|n
+kalite|sifat|n
+kaliteli|sifatli|a
+stok|zaxira|n
+sipariş vermek|buyurtma bermoq|v
+kargo|yetkazib berish (pochta)|n
+teslim etmek|topshirmoq|v
+teslimat|yetkazib berish|n
+tüketici|isteʼmolchi|n
+# 88-dars: uy ishlari
+ev işi|uy ishi|n
+bulaşık|idish-tovoq (yuviladigan)|n
+bulaşık makinesi|idish yuvish mashinasi|n
+çamaşır|kir (yuviladigan kiyim)|n
+kurutmak|quritmoq|v
+toz|chang|n
+toz almak|chang artmoq|v
+paspas|polartgich|n
+düzenli|tartibli; muntazam|a
+dağınık|tartibsiz|a
+ortalığı toplamak|uy-joyni yigʻishtirmoq|v
+çöp kutusu|axlat qutisi|n
+geri dönüşüm|qayta ishlash|n
+tamirci|usta|n
+tesisatçı|santexnik|n
+boya yapmak|boʻyamoq (devor)|v
+alet|asbob|n
+çekiç|bolgʻa|n
+çivi|mix|n
+makas|qaychi|n
+# 89-dars: sayohat 3
+yurt dışı|chet el|n
+yurt içi|mamlakat ichi|n
+seyahat acentesi|sayyohlik agentligi|n
+otel odası|mehmonxona xonasi|n
+tek kişilik|bir kishilik|a
+çift kişilik|ikki kishilik|a
+kahvaltı dahil|nonushta bilan|a
+manzaralı|manzarali|a
+tarihi yer|tarixiy joy|n
+kale|qalʼa|n
+saray|saroy|n
+kilise|cherkov|n
+liman|port, bandargoh|n
+kapalıçarşı|yopiq bozor|n
+hamam|hammom (turk)|n
+kartpostal|otkritka|n
+hatıra eşya|esdalik buyum|n
+turistik|sayyohlik|a
+rehberli tur|gid bilan sayohat|n
+ziyaretçi|tashrif buyuruvchi|n
+# 90-dars: shaxsiy maʼlumot
+kimlik|shaxsiy guvohnoma|n
+nüfus cüzdanı|pasport (ichki)|n
+doğum yeri|tugʻilgan joy|n
+doğum tarihi|tugʻilgan sana|n
+medeni durum|oilaviy holat|n
+uyruk|fuqarolik|n
+cinsiyet|jins|n
+imza|imzo|n
+imzalamak|imzolamoq|v
+form|anketa, shakl|n
+dilekçe|ariza|n
+belge|hujjat|n
+fotokopi|nusxa|n
+başvurmak|murojaat qilmoq|v
+onaylamak|tasdiqlamoq|v
+reddetmek|rad etmoq|v
+geçerli|amaldagi, haqiqiy|a
+süresi dolmak|muddati tugamoq|v
+yenilemek|yangilamoq|v
+kayıt|roʻyxat, qayd|n

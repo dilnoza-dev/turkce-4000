@@ -1,0 +1,145 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+11|Saat kaç?|Soat necha?
+11|Saat sekiz buçuk.|Soat sakkiz yarim.
+11|Beş dakika bekle, lütfen.|Iltimos, besh daqiqa kut.
+11|Bir günde yirmi dört saat var.|Bir kunda yigirma toʻrt soat bor.
+11|Haftada iki gün spor yapıyorum.|Haftada ikki kun sport bilan shugʻullanaman.
+11|Sabah erken kalkıyorum.|Ertalab erta turaman.
+11|Akşam ne yapıyorsun?|Kechqurun nima qilyapsan?
+11|Gece geç uyuyorum.|Kechasi kech uxlayman.
+11|Hafta sonu ailemle oluyorum.|Dam olish kunlari oilam bilan boʻlaman.
+11|Geçen yıl Türkiye'ye gittim.|Oʻtgan yili Turkiyaga bordim.
+11|Gelecek ay tatile gidiyoruz.|Kelasi oy taʼtilga ketyapmiz.
+11|Saat üçü çeyrek geçiyor.|Soat uchdan chorak oʻtyapti.
+11|Her gün Türkçe çalışıyorum.|Har kuni turk tilini oʻrganyapman.
+11|Zamanım yok.|Vaqtim yoʻq.
+12|Bugün pazartesi.|Bugun dushanba.
+12|Salı ve perşembe günleri dersim var.|Seshanba va payshanba kunlari darsim bor.
+12|Cuma günü camiye gidiyoruz.|Juma kuni masjidga boramiz.
+12|Cumartesi ve pazar tatil.|Shanba va yakshanba dam olish kuni.
+12|Çarşamba akşamı görüşelim.|Chorshanba kechqurun koʻrishaylik.
+12|En sevdiğin mevsim hangisi?|Eng yoqtirgan faslingiz qaysi?
+12|İlkbaharda her yer yeşil.|Bahorda hamma joy yashil.
+12|Yazın hava çok sıcak.|Yozda havo juda issiq.
+12|Sonbaharda yağmur yağıyor.|Kuzda yomgʻir yogʻadi.
+12|Kışın kar yağıyor.|Qishda qor yogʻadi.
+12|Bugün güneş var ama rüzgar da var.|Bugun quyosh bor, lekin shamol ham bor.
+12|Gökyüzünde bulut yok.|Osmonda bulut yoʻq.
+12|Hava sıcaklığı otuz derece.|Havo harorati oʻttiz daraja.
+13|Ocak ayında çok soğuk.|Yanvarda juda sovuq.
+13|Benim doğum günüm mart ayında.|Mening tugʻilgan kunim mart oyida.
+13|Okul eylülde başlıyor.|Maktab sentabrda boshlanadi.
+13|Haziran, temmuz ve ağustos yaz ayları.|Iyun, iyul va avgust yoz oylari.
+13|Ben mayısta doğdum.|Men mayda tugʻilganman.
+13|Bugünün tarihi ne?|Bugun nechanchi sana?
+13|Takvimde bayram günleri kırmızı.|Kalendarda bayram kunlari qizil.
+13|Nisan ve ekim ayları çok güzel.|Aprel va oktabr oylari juda chiroyli.
+13|Kasım ve aralıkta hava soğuk.|Noyabr va dekabrda havo sovuq.
+13|Şubat en kısa ay.|Fevral eng qisqa oy.
+13|Tatilin ilk günü denize gittik.|Taʼtilning birinchi kuni dengizga bordik.
+13|Yılın son günü aralığın otuz biri.|Yilning oxirgi kuni dekabrning oʻttiz biri.
+13|Yeniden başlayalım.|Qaytadan boshlaymiz.
+14|Ne yapıyorsun?|Nima qilyapsan?
+14|Ben öğretmen olmak istiyorum.|Men oʻqituvchi boʻlmoqchiman.
+14|Yarın bize gel.|Ertaga bizga kel.
+14|Bana su ver, lütfen.|Iltimos, menga suv ber.
+14|Ekmek aldım.|Non oldim.
+14|Bunu biliyor musun?|Buni bilasanmi?
+14|Seni gördüm.|Seni koʻrdim.
+14|Ne dedin?|Nima deding?
+14|Ona doğruyu söyle.|Unga rostini ayt.
+14|Bana bak!|Menga qara!
+14|Ders saat dokuzda başlıyor.|Dars soat toʻqqizda boshlanadi.
+14|Film bitti.|Film tugadi.
+14|Seni seviyorum.|Seni sevaman.
+14|Anlamadım, tekrar söyler misin?|Tushunmadim, yana aytasanmi?
+15|Ne içmek istersin?|Nima ichishni xohlaysan?
+15|Gece on birde uyuyorum.|Kechasi oʻn birda uxlayman.
+15|Sabah yedide kalkıyorum.|Ertalab yettida turaman.
+15|Lütfen oturun.|Iltimos, oʻtiring.
+15|Okula yürüyerek gidiyorum.|Maktabga piyoda boraman.
+15|Çocuklar parkta koşuyor.|Bolalar parkda yugurishyapti.
+15|Akşamları kitap okuyorum.|Kechqurunlari kitob oʻqiyman.
+15|Arkadaşıma mektup yazıyorum.|Doʻstimga xat yozyapman.
+15|Türkçe konuşuyor musun?|Turkcha gaplashasanmi?
+15|Müzik dinlemeyi seviyorum.|Musiqa tinglashni yoqtiraman.
+15|Seni duymuyorum.|Seni eshitmayapman.
+15|Türkçe öğreniyorum.|Turk tilini oʻrganyapman.
+15|Babam bankada çalışıyor.|Otam bankda ishlaydi.
+15|Çocuklar bahçede oynuyor.|Bolalar hovlida oʻynayapti.
+15|Burada bekle, hemen geliyorum.|Shu yerda kut, hozir kelaman.
+15|Kapıyı aç, pencereyi kapat.|Eshikni och, derazani yop.
+15|Annem yemek pişiriyor.|Onam ovqat pishiryapti.
+15|Biz Taşkent'te yaşıyoruz.|Biz Toshkentda yashaymiz.
+16|İstanbul çok büyük bir şehir.|Istanbul juda katta shahar.
+16|Dedem köyde yaşıyor.|Bobom qishloqda yashaydi.
+16|Hangi ülkedensin?|Qaysi mamlakatdansan?
+16|Bu sokak çok sakin.|Bu koʻcha juda tinch.
+16|Okul bu caddede.|Maktab shu koʻchada.
+16|Köprüden geçiyoruz.|Koʻprikdan oʻtyapmiz.
+16|Parkta çok çocuk var.|Parkda bolalar koʻp.
+16|Hastane nerede?|Kasalxona qayerda?
+16|Eczane bankanın yanında.|Dorixona bankning yonida.
+16|Bu otel çok pahalı.|Bu mehmonxona juda qimmat.
+16|Akşam restorana gidelim.|Kechqurun restoranga boraylik.
+16|Müze pazartesi kapalı.|Muzey dushanba kuni yopiq.
+16|Bizim mahallede büyük bir cami var.|Bizning mahallada katta masjid bor.
+16|Üniversite şehrin merkezinde.|Universitet shahar markazida.
+17|Okula otobüsle gidiyorum.|Maktabga avtobusda boraman.
+17|Babamın arabası yeni.|Otamning mashinasi yangi.
+17|Tren saat kaçta kalkıyor?|Poyezd soat nechada joʻnaydi?
+17|Uçakla İstanbul'a gittik.|Samolyotda Istanbulga bordik.
+17|Taksi çok pahalı, metroya binelim.|Taksi juda qimmat, metroga chiqaylik.
+17|Otobüs durağı nerede?|Avtobus bekati qayerda?
+17|Havalimanına nasıl gidebilirim?|Aeroportga qanday borsam boʻladi?
+17|İki bilet lütfen.|Ikkita chipta, iltimos.
+17|Bir sonraki durakta iniyorum.|Keyingi bekatda tushaman.
+17|Ağabeyim araba sürüyor.|Akam mashina haydaydi.
+17|Çocuklar bisiklete biniyor.|Bolalar velosiped minyapti.
+17|Gemiyle seyahat etmek istiyorum.|Kemada sayohat qilmoqchiman.
+17|Yolculuk nasıldı?|Safar qanday oʻtdi?
+17|Hafta sonu şehri geziyoruz.|Dam olish kunlari shaharni aylanamiz.
+17|Şoför çok yavaş sürüyor.|Haydovchi juda sekin haydayapti.
+18|Sağa dön, sonra düz git.|Oʻngga buril, keyin toʻgʻri yur.
+18|Banka solda.|Bank chap tomonda.
+18|Eczane hemen köşede.|Dorixona shundoq burchakda.
+18|Okul evimize çok yakın.|Maktab uyimizga juda yaqin.
+18|Havalimanı şehirden uzak.|Aeroport shahardan uzoq.
+18|Kedi masanın altında.|Mushuk stolning tagida.
+18|Kitap masanın üstünde.|Kitob stolning ustida.
+18|Evin önünde bir araba var.|Uyning oldida mashina bor.
+18|Bahçe evin arkasında.|Bogʻ uyning orqasida.
+18|Benim yanıma otur.|Mening yonimga oʻtir.
+18|Market okulun karşısında.|Market maktabning roʻparasida.
+18|Yukarı çık, sonra aşağı in.|Yuqoriga chiq, keyin pastga tush.
+18|Odanın ortasında bir masa var.|Xonaning oʻrtasida stol bor.
+18|İçeri gel, dışarısı soğuk.|Ichkariga kir, tashqarida sovuq.
+18|Biraz ileri git, sonra geri dön.|Biroz oldinga yur, keyin orqaga qayt.
+19|En sevdiğin renk ne?|Eng yoqtirgan ranging qaysi?
+19|Gökyüzü mavi.|Osmon koʻk.
+19|Kar beyaz, gece siyah.|Qor oq, tun qora.
+19|Kırmızı bir elma aldım.|Qizil olma oldim.
+19|Ağaçlar yeşil.|Daraxtlar yashil.
+19|Onun sarı bir arabası var.|Uning sariq mashinasi bor.
+19|Kızım pembe ve mor seviyor.|Qizim pushti va binafsha rangni yaxshi koʻradi.
+19|Kahverengi çantam nerede?|Jigarrang sumkam qayerda?
+19|Bugün gökyüzü gri.|Bugun osmon kulrang.
+19|Açık mavi mi, koyu mavi mi?|Och koʻkmi yoki toʻq koʻkmi?
+19|Turuncu portakal çok güzel.|Toʻq sariq apelsin juda chiroyli.
+19|Duvarı beyaza boyadık.|Devorni oqqa boʻyadik.
+19|Kara bulutlar geliyor.|Qora bulutlar kelyapti.
+19|Renkli kalemlerim var.|Rangli qalamlarim bor.
+20|Bu elbise çok güzel.|Bu koʻylak juda chiroyli.
+20|Beyaz bir gömlek istiyorum.|Oq koʻylak xohlayman.
+20|Bu pantolon bana küçük.|Bu shim menga kichik.
+20|Ayakkabılarını çıkar, lütfen.|Iltimos, poyabzalingni yech.
+20|Kışın kalın mont giyiyoruz.|Qishda qalin kurtka kiyamiz.
+20|Şapka ve eldiven al.|Shlyapa va qoʻlqop ol.
+20|Kazağın çok yakışmış.|Sviteringiz juda yarashibdi.
+20|Hangi beden giyiyorsunuz?|Qaysi oʻlchamni kiyasiz?
+20|Çantam çok ağır.|Sumkam juda ogʻir.
+20|Telefonum cebimde.|Telefonim choʻntagimda.
+20|Yazın tişört ve etek giyerim.|Yozda futbolka va yubka kiyaman.
+20|Ceketini giy, hava soğuk.|Pidjagingni kiy, havo sovuq.
+20|Çoraplarım nerede?|Paypoqlarim qayerda?
+20|Bu giysiler çok eski.|Bu kiyimlar juda eski.

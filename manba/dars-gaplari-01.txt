@@ -1,0 +1,132 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+1|Merhaba, ben Aziz.|Salom, men Azizman.
+1|Nasılsın?|Qalaysan?
+1|İyiyim, teşekkürler.|Yaxshiman, rahmat.
+1|Siz nasılsınız?|Siz qalaysiz?
+1|Adın ne?|Isming nima?
+1|Sen öğrenci misin?|Sen talabamisan?
+1|Evet, ben öğrenciyim.|Ha, men talabaman.
+1|O kim?|U kim?
+1|O benim öğretmenim.|U mening oʻqituvchim.
+1|Bu ne? Şu ne?|Bu nima? Anavi nima?
+1|Hayır, biz öğretmen değiliz.|Yoʻq, biz oʻqituvchi emasmiz.
+1|Onlar iyi öğrenciler.|Ular yaxshi talabalar.
+1|Lütfen, adınız ne?|Iltimos, ismingiz nima?
+2|Evde su var mı?|Uyda suv bormi?
+2|Hayır, su yok.|Yoʻq, suv yoʻq.
+2|Bu ev çok büyük.|Bu uy juda katta.
+2|Benim odam küçük ama güzel.|Mening xonam kichik, lekin chiroyli.
+2|Bu kitap yeni değil, eski.|Bu kitob yangi emas, eski.
+2|Ben de öğrenciyim ama o öğretmen.|Men ham talabaman, lekin u oʻqituvchi.
+2|Çay için teşekkürler.|Choy uchun rahmat.
+2|Annem ile geliyorum.|Onam bilan kelyapman.
+2|Hava kötü mü?|Havo yomonmi?
+2|Günaydın, nasılsın?|Xayrli tong, qalaysan?
+2|Tamam, yarın görüşelim.|Boʻpti, ertaga koʻrishamiz.
+2|Az şeker lütfen.|Iltimos, shakar oz boʻlsin.
+2|O bir çocuk gibi gülüyor.|U boladek kulyapti.
+3|Bir, iki, üç, dört, beş.|Bir, ikki, uch, toʻrt, besh.
+3|Benim iki kardeşim var.|Mening ikkita aka-ukam bor.
+3|Kaç yaşındasın?|Necha yoshdasan?
+3|Ben yirmi yaşındayım.|Men yigirma yoshdaman.
+3|Sınıfta otuz öğrenci var.|Sinfda oʻttizta talaba bor.
+3|Telefon numaran ne?|Telefon raqaming nechchi?
+3|Bu çanta yüz lira.|Bu sumka yuz lira.
+3|Babam kırk beş yaşında.|Otam qirq besh yoshda.
+3|Saat dokuzda geliyorum.|Soat toʻqqizda kelaman.
+3|Bin teşekkürler!|Ming rahmat!
+3|Altı, yedi, sekiz, on.|Olti, yetti, sakkiz, oʻn.
+3|Kaç tane elma istiyorsun?|Nechta olma xohlaysan?
+3|Sayı sıfır değil, elli.|Raqam nol emas, ellik.
+4|Neredesin?|Qayerdasan?
+4|Ben buradayım.|Men shu yerdaman.
+4|Nereye gidiyorsun?|Qayerga ketyapsan?
+4|Nereden geliyorsun?|Qayerdan kelyapsan?
+4|Ne zaman geliyorsun?|Qachon kelasan?
+4|Neden ağlıyorsun?|Nega yigʻlayapsan?
+4|Hangi kitap senin?|Qaysi kitob seniki?
+4|Şimdi evdeyim, sonra okula gidiyorum.|Hozir uydaman, keyin maktabga boraman.
+4|Bugün hava güzel.|Bugun havo yaxshi.
+4|Dün okula gitmedim.|Kecha maktabga bormadim.
+4|Yarın ne yapıyorsun?|Ertaga nima qilyapsan?
+4|Ben hep çay içiyorum.|Men doim choy ichaman.
+4|Bazen sinemaya gidiyoruz.|Baʼzan kinoga boramiz.
+4|Belki yarın gelirim.|Balki ertaga kelarman.
+5|Benim ailem büyük.|Mening oilam katta.
+5|Annem öğretmen, babam doktor.|Onam oʻqituvchi, otam shifokor.
+5|Kaç kardeşin var?|Nechta aka-ukang (opa-singling) bor?
+5|Ablam İstanbul'da yaşıyor.|Opam Istanbulda yashaydi.
+5|Ağabeyim evli.|Akam uylangan.
+5|Onların bir oğlu ve bir kızı var.|Ularning bitta oʻgʻli va bitta qizi bor.
+5|Bebek uyuyor.|Chaqaloq uxlayapti.
+5|Dedem ve ninem köyde yaşıyor.|Bobom va buvim qishloqda yashaydi.
+5|Amcam bize geliyor.|Amakim bizga kelyapti.
+5|Teyzem çok iyi yemek yapıyor.|Xolam juda yaxshi ovqat pishiradi.
+5|O benim en iyi arkadaşım.|U mening eng yaxshi doʻstim.
+5|Komşumuz çok nazik.|Qoʻshnimiz juda xushmuomala.
+5|Eşim ve çocuklarım evde.|Turmush oʻrtogʻim va bolalarim uyda.
+6|O adam kim?|U odam kim?
+6|Bu kadın benim annem.|Bu ayol mening onam.
+6|Herkes burada mı?|Hamma shu yerdami?
+6|Odada üç kişi var.|Xonada uch kishi bor.
+6|Dedem yaşlı ama çok güçlü.|Bobom keksa, lekin juda kuchli.
+6|O genç bir doktor.|U yosh shifokor.
+6|İsminiz ne, bayan?|Ismingiz nima, xonim?
+6|Soyadım Karimov.|Familiyam Karimov.
+6|Bugün benim doğum günüm.|Bugun mening tugʻilgan kunim.
+6|Siz evli misiniz?|Siz turmush qurganmisiz?
+6|Hayır, ben bekarım.|Yoʻq, men boʻydoqman.
+6|Tanıştığımıza memnun oldum.|Tanishganimizdan xursandman.
+6|Hoş geldiniz!|Xush kelibsiz!
+6|Erkekler ve kadınlar burada.|Erkaklar va ayollar shu yerda.
+7|Başım ağrıyor.|Boshim ogʻriyapti.
+7|Onun gözleri mavi.|Uning koʻzlari koʻk.
+7|Kızın saçı çok uzun.|Qizning sochi juda uzun.
+7|Ellerini yıka, lütfen.|Iltimos, qoʻllaringni yuv.
+7|Dişlerini fırçaladın mı?|Tishlaringni tozaladingmi?
+7|Ayağım üşüyor.|Oyogʻim sovqotyapti.
+7|Kulağım iyi duymuyor.|Qulogʻim yaxshi eshitmayapti.
+7|Kolum kırıldı.|Qoʻlim sindi.
+7|Ağzını aç.|Ogʻzingni och.
+7|Kalbim hızlı atıyor.|Yuragim tez uryapti.
+7|Elimde beş parmak var.|Qoʻlimda beshta barmoq bor.
+7|Sırtım ve boynum ağrıyor.|Orqam va boʻynim ogʻriyapti.
+7|Türkçe benim için yeni bir dil.|Turk tili men uchun yangi til.
+8|Evimiz büyük değil.|Uyimiz katta emas.
+8|Evde dört oda var.|Uyda toʻrtta xona bor.
+8|Kapıyı kapat, lütfen.|Iltimos, eshikni yop.
+8|Pencereyi açabilir misin?|Derazani ochib bera olasanmi?
+8|Annem mutfakta.|Onam oshxonada.
+8|Banyo nerede?|Hammom qayerda?
+8|Masada bir lamba var.|Stolda chiroq bor.
+8|Sandalye ve koltuk yeni.|Stul va kreslo yangi.
+8|Kıyafetler dolapta.|Kiyimlar shkafda.
+8|Biz üçüncü katta oturuyoruz.|Biz uchinchi qavatda yashaymiz.
+8|Bahçede çiçekler var.|Bogʻda gullar bor.
+8|Anahtarım nerede?|Kalitim qayerda?
+8|Duvarda büyük bir ayna var.|Devorda katta koʻzgu bor.
+9|Ben ekmek ve peynir yiyorum.|Men non va pishloq yeyapman.
+9|Bir bardak su, lütfen.|Bir stakan suv, iltimos.
+9|Çay mı, kahve mi?|Choymi yoki qahvami?
+9|Kahvaltıda yumurta yeriz.|Nonushtada tuxum yeymiz.
+9|Annem pilav pişiriyor.|Onam palov pishiryapti.
+9|Çorba çok sıcak.|Shoʻrva juda issiq.
+9|Ben et yemiyorum.|Men goʻsht yemayman.
+9|Tavuk mu, balık mı istersin?|Tovuqmi yoki baliq xohlaysanmi?
+9|Çayıma şeker koymuyorum.|Choyimga shakar solmayman.
+9|Yemekte tuz az.|Ovqatda tuz kam.
+9|Süt içmeyi seviyorum.|Sut ichishni yaxshi koʻraman.
+9|Meyve ve sebze sağlıklı.|Meva va sabzavot foydali.
+9|Pirinç ve yağ al, lütfen.|Iltimos, guruch va yogʻ ol.
+10|Elma kırmızı, muz sarı.|Olma qizil, banan sariq.
+10|Yazın karpuz ve kavun yeriz.|Yozda tarvuz va qovun yeymiz.
+10|Bir kilo domates istiyorum.|Bir kilo pomidor xohlayman.
+10|Salata için salatalık ve soğan lazım.|Salat uchun bodring va piyoz kerak.
+10|Portakal suyu çok tatlı.|Apelsin sharbati juda shirin.
+10|Bu biber çok acı.|Bu qalampir juda achchiq.
+10|Öğle yemeği saat birde.|Tushlik soat birda.
+10|Akşam yemeğinde ne var?|Kechki ovqatga nima bor?
+10|Patates ve havuç pişiriyorum.|Kartoshka va sabzi pishiryapman.
+10|Soğuk su içme, hastasın.|Sovuq suv ichma, kasalsan.
+10|Üzüm ve armut çok taze.|Uzum va nok juda yangi.
+10|Bir bardak meyve suyu lütfen.|Bir stakan sharbat, iltimos.

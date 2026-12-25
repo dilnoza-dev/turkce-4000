@@ -1,0 +1,160 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+141|Çok alçakgönüllü bir insan.|Juda kamtar inson.
+141|Kibirli insanları sevmem.|Kibrli odamlarni yoqtirmayman.
+141|Bu kadar bencil olma.|Bunchalik xudbin boʻlma.
+141|Anneler çok fedakârdır.|Onalar juda fidoyi boʻladi.
+141|Güvenilir bir arkadaş bulmak zor.|Ishonchli doʻst topish qiyin.
+141|O çok hırslı bir öğrenci.|U juda shijoatli talaba.
+141|Tutumlu olmak iyidir.|Tejamkor boʻlish yaxshi.
+141|Savurgan olma, para biriktir.|Isrofgar boʻlma, pul jamgʻar.
+141|Hoşgörülü olmalıyız.|Bagʻrikeng boʻlishimiz kerak.
+141|Ninem çok merhametli bir kadındı.|Buvim juda rahmdil ayol edi.
+141|Acımasız bir insan değil.|U shafqatsiz odam emas.
+141|Kararlı ol, pes etme.|Qatʼiyatli boʻl, taslim boʻlma.
+141|Hep kararsızsın.|Doim ikkilanasan.
+141|Çok düşünceli bir eşi var.|Uning juda gʻamxoʻr turmush oʻrtogʻi bor.
+141|İçten bir gülümsemesi var.|Uning samimiy tabassumi bor.
+141|O her zaman iyimser.|U doim optimist.
+142|Gazeteye şöyle bir göz attım.|Gazetaga bir koʻz yugurtirib chiqdim.
+142|Bu hataya göz yumamam.|Bu xatoga koʻz yuma olmayman.
+142|Öğretmenin sözlerine kulak ver.|Oʻqituvchining soʻzlariga quloq sol.
+142|Tavsiyelerime hiç kulak asmadı.|Maslahatlarimga umuman quloq solmadi.
+142|Yeni bir işe el attı.|Yangi ishga qoʻl urdi.
+142|Haberi duyunca ağzı açık kaldı.|Xabarni eshitib ogʻzi ochilib qoldi.
+142|Burnu havada biri.|Burni koʻtarilgan odam.
+142|Evde oturmaktan canım sıkıldı.|Uyda oʻtiraverib zerikdim.
+142|Canım istemiyor, gelmeyeceğim.|Koʻnglim tusamayapti, kelmayman.
+142|Bu soruya çok kafa yordum.|Bu savolga koʻp bosh qotirdim.
+142|Bu işe çok kafa yoruyorum.|Bu ishga koʻp bosh qotiryapman.
+142|Aklı başında bir insan.|Aqli joyida inson.
+142|Dedem çok eli açık biriydi.|Bobom juda saxiy inson edi.
+142|Komşumuz biraz eli sıkı.|Qoʻshnimiz biroz xasis.
+142|Çocuğu görünce yüzü güldü.|Bolani koʻrib yuzi kuldi.
+142|Ayağını denk al, burası tehlikeli.|Ehtiyot boʻl, bu yer xavfli.
+143|Bu durum çok can sıkıcı.|Bu vaziyat juda bezovta qiladi.
+143|Gönlü olursa gelir.|Rozi boʻlsa, keladi.
+143|Bana içini döktü.|U menga dardini toʻkdi.
+143|Çocuğa çok yüz verme.|Bolani juda erkalatib yuborma.
+143|Başı belaya girdi.|Boshi balo-qazoga qoldi.
+143|Bunlar herkesin başına gelir.|Bular har kimning boshiga tushadi.
+143|Baş başa konuşalım.|Yuzma-yuz gaplashaylik.
+143|Göz göre göre yalan söyledi.|Koʻz oʻngida yolgʻon gapirdi.
+143|El ele yürüdüler.|Qoʻlma-qoʻl yurishdi.
+143|Tatili dört gözle bekliyorum.|Taʼtilni intiq kutyapman.
+143|Bayram eli kulağında.|Bayram yaqinlashib qoldi.
+143|Hayırdır, neden geldin?|Tinchlikmi, nega kelding?
+143|Pes etmek yok!|Taslim boʻlish yoʻq!
+143|Artık iş işten geçti.|Endi ish oʻtib ketdi.
+143|Damlaya damlaya göl olur, para biriktir.|Tomchi-tomchi koʻl boʻlar, pul jamgʻar.
+143|Taş çatlasa bir saat sürer.|Nari borsa bir soat davom etadi.
+144|Haber ajansları olayı duyurdu.|Axborot agentliklari voqeani eʼlon qildi.
+144|Basın özgür olmalı.|Matbuot erkin boʻlishi kerak.
+144|Bakan bir basın toplantısı yaptı.|Vazir matbuot anjumani oʻtkazdi.
+144|Kitabım bir yayınevinde basılacak.|Kitobim nashriyotda chop etiladi.
+144|Her sabah köşe yazılarını okurum.|Har ertalab sharhlovchilar maqolalarini oʻqiyman.
+144|Son dakika: deprem oldu!|Tezkor xabar: zilzila boʻldi!
+144|Kamuoyu bu kararı desteklemiyor.|Jamoatchilik bu qarorni qoʻllab-quvvatlamayapti.
+144|Bir anket yaptık.|Soʻrovnoma oʻtkazdik.
+144|Yalan haberlere inanmayın.|Soxta xabarlarga ishonmang.
+144|Sansür ifade özgürlüğüne aykırıdır.|Senzura soʻz erkinligiga ziddir.
+144|Program milyonlarca izleyiciye ulaştı.|Dastur millionlab tomoshabinga yetib bordi.
+144|Radyonun dinleyicileri çok.|Radioning tinglovchilari koʻp.
+144|Spiker haberleri okudu.|Diktor yangiliklarni oʻqidi.
+144|Akşam haber bültenini izledik.|Kechqurun axborot dasturini koʻrdik.
+144|Maç canlı yayında gösterildi.|Oʻyin jonli efirda koʻrsatildi.
+145|Yağmur yağma olasılığı yüksek.|Yomgʻir yogʻish ehtimoli yuqori.
+145|Gelme ihtimali çok düşük.|Kelish ehtimoli juda past.
+145|Bu bir gereklilik.|Bu zarurat.
+145|Askerlik bir zorunluluktur.|Harbiy xizmat majburiyatdir.
+145|Bu telefonun en iyi özelliği ne?|Bu telefonning eng yaxshi xususiyati nima?
+145|İki dil arasında çok benzerlik var.|Ikki til orasida oʻxshashlik koʻp.
+145|Farklılıklarımıza saygı duyalım.|Farqlarimizni hurmat qilaylik.
+145|Hayatta denge önemli.|Hayotda muvozanat muhim.
+145|Sözlerinde bir çelişki var.|Soʻzlarida ziddiyat bor.
+145|Aralarında büyük bir uyum var.|Ular orasida katta uygʻunlik bor.
+145|Bu bir hayal değil, gerçeklik.|Bu xayol emas, voqelik.
+145|Eksikliklerimizi bilmeliyiz.|Kamchiliklarimizni bilishimiz kerak.
+145|Türkçe bilmek bir avantaj.|Turk tilini bilish afzallik.
+145|Bu işin dezavantajı ne?|Bu ishning salbiy tomoni nima?
+145|Takımın üstünlüğü açıktı.|Jamoaning ustunligi aniq edi.
+146|Ruh sağlığı da beden sağlığı kadar önemli.|Ruhiy salomatlik ham jismoniy salomatlik kabi muhim.
+146|Bir psikologla konuştum.|Psixolog bilan gaplashdim.
+146|Terapi bana çok yardımcı oldu.|Terapiya menga juda yordam berdi.
+146|Depresyon ciddi bir hastalık.|Depressiya jiddiy kasallik.
+146|Sınav kaygısı yaşıyorum.|Imtihon tashvishini boshdan kechiryapman.
+146|Uykusuzluk beni yoruyor.|Uyqusizlik meni charchatyapti.
+146|Telefon bağımlılığı artıyor.|Telefonga qaramlik oshyapti.
+146|Kronik bir hastalığı var.|Uning surunkali kasalligi bor.
+146|Grip bulaşıcı bir hastalıktır.|Gripp yuqumli kasallikdir.
+146|Hastalığın ilk belirtileri nedir?|Kasallikning dastlabki alomatlari qanday?
+146|Bu ilacın yan etkisi var mı?|Bu dorining nojoʻya taʼsiri bormi?
+146|Salgına karşı önlem aldık.|Epidemiyaga qarshi chora koʻrdik.
+146|Hijyen kurallarına uyun.|Gigiyena qoidalariga rioya qiling.
+146|Otobüste maske takıyorum.|Avtobusda niqob taqaman.
+146|On dört gün karantinada kaldık.|Oʻn toʻrt kun karantinda qoldik.
+146|Sağlık sigortam var.|Tibbiy sugʻurtam bor.
+147|Gazetede bir iş ilanı gördüm.|Gazetada ish eʼlonini koʻrdim.
+147|İş başvurum kabul edildi.|Ishga arizam qabul qilindi.
+147|Nitelikli işçilere ihtiyaç var.|Malakali ishchilarga ehtiyoj bor.
+147|Tam zamanlı bir iş arıyorum.|Toʻliq stavkali ish qidiryapman.
+147|Öğrenciyken yarı zamanlı çalıştım.|Talabaligimda yarim stavkada ishladim.
+147|Evden uzaktan çalışıyorum.|Uydan masofadan ishlayman.
+147|İşverenim çok anlayışlı.|Ish beruvchim juda tushunadigan inson.
+147|Sendika işçileri temsil eder.|Kasaba uyushmasi ishchilarni himoya qiladi.
+147|İşçiler greve gitti.|Ishchilar ish tashlashga chiqdi.
+147|Asgari ücret arttı.|Eng kam ish haqi oshdi.
+147|Yıl sonunda prim aldık.|Yil oxirida mukofot puli oldik.
+147|Kıdemim on yıl.|Ish stajim oʻn yil.
+147|Performansın çok iyi.|Natijalaring juda yaxshi.
+147|Geri bildiriminiz için teşekkürler.|Fikr-mulohazangiz uchun rahmat.
+147|İş yükü çok fazla.|Ish hajmi juda koʻp.
+147|Motivasyonumu kaybettim.|Motivatsiyamni yoʻqotdim.
+148|Seyahat sigortası yaptırdın mı?|Sayohat sugʻurtasini qildirdingmi?
+148|Vize için konsolosluğa gittim.|Viza uchun konsullikka bordim.
+148|Özbekistan'ın Ankara Büyükelçiliği nerede?|Oʻzbekistonning Anqaradagi elchixonasi qayerda?
+148|Oturma izni almak istiyorum.|Yashash ruxsatnomasini olmoqchiman.
+148|Pasaport kontrolünde kuyruk vardı.|Pasport nazoratida navbat bor edi.
+148|Biniş kartınızı gösterin.|Bort taloningizni koʻrsating.
+148|Uçuş numaranız ne?|Reys raqamingiz qanday?
+148|El bagajı yedi kiloyu geçmemeli.|Qoʻl yuki yetti kilodan oshmasligi kerak.
+148|Fazla bagaj için ödeme yaptım.|Ortiqcha yuk uchun toʻlov qildim.
+148|Bugün döviz kuru ne?|Bugungi valyuta kursi qanday?
+148|Havalimanında para bozdurdum.|Aeroportda pul maydalatdim.
+148|Yol arkadaşım çok eğlenceli.|Yoʻl hamrohim juda quvnoq.
+148|Küçük bir pansiyonda konakladık.|Kichik pansionatda tunadik.
+148|Ucuz bir hostel bulduk.|Arzon xostel topdik.
+148|Yerel mutfağı denemek istiyorum.|Mahalliy taomlarni tatib koʻrmoqchiman.
+148|İlk ay kültür şoku yaşadım.|Birinchi oy madaniy shokni boshdan kechirdim.
+149|Sınavdan önce çok heyecanlandım.|Imtihondan oldin juda hayajonlandim.
+149|Şaşkınlıktan konuşamadım.|Hayratdan gapira olmadim.
+149|Neden bu kadar şaşkınsın?|Nega bunchalik hayronsan?
+149|Çocuk korkmuş görünüyordu.|Bola qoʻrqib ketganga oʻxshardi.
+149|Bu habere çok öfkelendim.|Bu xabardan juda gʻazablandim.
+149|Gözlerinde bir hüzün var.|Koʻzlarida bir mungʻ bor.
+149|Hüzünlü bir şarkı dinledim.|Mahzun qoʻshiq tingladim.
+149|Ev neşe doldu.|Uy shodlikka toʻldi.
+149|Taraftarların coşkusu muhteşemdi.|Muxlislarning jushi ajoyib edi.
+149|Müzik onun tutkusu.|Musiqa uning ehtirosi.
+149|Nefret değil, sevgi yayalım.|Nafrat emas, mehr tarqataylik.
+149|Annemin şefkati her şeyden değerli.|Onamning mehri hammasidan qimmatli.
+149|Size minnettarım.|Sizdan minnatdorman.
+149|Büyük bir pişmanlık duyuyorum.|Katta pushaymonlik his qilyapman.
+149|Onun sesine hayranım.|Uning ovoziga maftunman.
+149|Bu işten bıkkınlık geldi.|Bu ishdan toʻyib ketdim.
+150|Araştırmaya göre insanlar daha az uyuyor.|Tadqiqotga koʻra odamlar kamroq uxlayapti.
+150|Uzmanlara göre bu ilaç güvenli.|Mutaxassislarga koʻra bu dori xavfsiz.
+150|Bir başka deyişle, hepimiz sorumluyuz.|Boshqacha qilib aytganda, hammamiz masʼulmiz.
+150|Örnek olarak Türkiye'yi verebiliriz.|Misol tariqasida Turkiyani keltirishimiz mumkin.
+150|Kısaca söylemek gerekirse, proje başarılı.|Qisqacha aytganda, loyiha muvaffaqiyatli.
+150|Belirtmek gerekir ki bu konu çok önemli.|Taʼkidlash kerakki, bu mavzu juda muhim.
+150|İkinci olarak bütçeyi konuşalım.|Ikkinchidan, byudjetni muhokama qilaylik.
+150|Sonuç itibariyle herkes memnun.|Natija eʼtibori bilan hamma mamnun.
+150|Genel anlamda olumlu bir yıl geçti.|Umumiy maʼnoda ijobiy yil oʻtdi.
+150|Bu açıdan bakınca haklısın.|Bu jihatdan qaralsa, haqsan.
+150|Bu bağlamda eğitim çok önemli.|Shu munosabat bilan taʼlim juda muhim.
+150|Söz konusu kitap çok popüler.|Soʻz yuritilayotgan kitob juda ommabop.
+150|Bu konuyu bir sonraki derste ele alacağız.|Bu mavzuni keyingi darsda koʻrib chiqamiz.
+150|Kitapta çok güzel örnekler yer alıyor.|Kitobda juda yaxshi misollar oʻrin olgan.
+150|Aile çocuğun gelişiminde büyük rol oynar.|Oila bola rivojlanishida katta rol oʻynaydi.
+150|Herkes projeye katkıda bulundu.|Hamma loyihaga hissa qoʻshdi.
+150|Yeni yöntem iyi sonuç verdi.|Yangi usul yaxshi natija berdi.

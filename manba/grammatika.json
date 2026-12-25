@@ -1,0 +1,2442 @@
+[
+ {
+  "t": "-ım / -sın / -ız — «-man, -san, -miz»",
+  "d": "Turkchada ham oʻzbekchadagidek «boʻlmoq» feʼli koʻrinmaydi: «Men talabaman» = «Ben öğrenciyim». Shaxs qoʻshimchasi soʻz oxiriga qoʻshiladi. Soʻz unli bilan tugasa, oldidan y qoʻshiladi (öğrenci-y-im).",
+  "f": "ben -(y)ım · sen -sın · o — · biz -(y)ız · siz -sınız · onlar -lar (unli uygʻunligi: ı/i/u/ü)",
+  "ex": [
+   [
+    "Ben öğrenciyim.",
+    "Men talabaman."
+   ],
+   [
+    "Sen çok akıllısın.",
+    "Sen juda aqllisan."
+   ],
+   [
+    "Biz Özbekiz.",
+    "Biz oʻzbekmiz."
+   ]
+  ],
+  "q": [
+   [
+    "Ben doktor___.",
+    [
+     "-um",
+     "-sun",
+     "-uz"
+    ],
+    0,
+    "ben bilan -(y)ım: doktorum."
+   ],
+   [
+    "Siz öğretmen___.",
+    [
+     "-im",
+     "-siniz",
+     "-iz"
+    ],
+    1,
+    "siz bilan -sınız: öğretmensiniz."
+   ],
+   [
+    "Biz hazır___.",
+    [
+     "-ız",
+     "-sın",
+     "-ım"
+    ],
+    0,
+    "biz bilan -ız: hazırız."
+   ],
+   [
+    "Sen mutlu___.",
+    [
+     "-yum",
+     "-sun",
+     "-yuz"
+    ],
+    1,
+    "sen bilan -sın, mutlu → mutlusun."
+   ]
+  ]
+ },
+ {
+  "t": "var / yok — «bor / yoʻq»",
+  "d": "«Bor» — var, «yoʻq» — yok. Ega boʻlishni aytish uchun egalik qoʻshimchasi + var: «Kitobim bor» = «Kitabım var». Savolda: var mı? yok mu?",
+  "f": "… var · … yok · … var mı? · Benim … -ım var",
+  "ex": [
+   [
+    "Evde su var.",
+    "Uyda suv bor."
+   ],
+   [
+    "Benim arabam yok.",
+    "Mening mashinam yoʻq."
+   ],
+   [
+    "Kalemin var mı?",
+    "Ruchkang bormi?"
+   ]
+  ],
+  "q": [
+   [
+    "Bugün dersim ___. (bor)",
+    [
+     "var",
+     "yok",
+     "değil"
+    ],
+    0,
+    "bor — var."
+   ],
+   [
+    "Param ___. (yoʻq)",
+    [
+     "var",
+     "yok",
+     "mı"
+    ],
+    1,
+    "yoʻq — yok."
+   ],
+   [
+    "Çayınız var ___?",
+    [
+     "mi",
+     "mı",
+     "mu"
+    ],
+    1,
+    "var → mı (a unlisidan keyin ı)."
+   ],
+   [
+    "Kardeşin ___ mı?",
+    [
+     "var",
+     "yok",
+     "değil"
+    ],
+    0,
+    "«Aka-ukang bormi?» — var mı?"
+   ]
+  ]
+ },
+ {
+  "t": "Unli uygʻunligi va koʻplik: -lar / -ler",
+  "d": "Turk tilining eng muhim qoidasi: qoʻshimchadagi unli soʻzning oxirgi unlisiga moslashadi. Oxirgi unli a, ı, o, u boʻlsa -lar; e, i, ö, ü boʻlsa -ler. Oʻzbekchada esa doim -lar.",
+  "f": "a ı o u → -lar (kitaplar) · e i ö ü → -ler (evler)",
+  "ex": [
+   [
+    "Kitaplar masada.",
+    "Kitoblar stolda."
+   ],
+   [
+    "Evler çok büyük.",
+    "Uylar juda katta."
+   ],
+   [
+    "Öğrenciler geldi.",
+    "Talabalar keldi."
+   ]
+  ],
+  "q": [
+   [
+    "çocuk___",
+    [
+     "-lar",
+     "-ler",
+     "-lır"
+    ],
+    0,
+    "oxirgi unli u → -lar."
+   ],
+   [
+    "göz___",
+    [
+     "-lar",
+     "-ler",
+     "-lur"
+    ],
+    1,
+    "oxirgi unli ö → -ler."
+   ],
+   [
+    "kadın___",
+    [
+     "-ler",
+     "-lar",
+     "-lin"
+    ],
+    1,
+    "oxirgi unli ı → -lar."
+   ],
+   [
+    "gün___",
+    [
+     "-lar",
+     "-ler",
+     "-lün"
+    ],
+    1,
+    "oxirgi unli ü → -ler."
+   ]
+  ]
+ },
+ {
+  "t": "-da / -a / -dan — «-da, -ga, -dan»",
+  "d": "Oʻzbekchadagi kelishiklar turkchada deyarli bir xil: oʻrin -da/-de (evde = uyda), joʻnalish -a/-e (eve = uyga), chiqish -dan/-den (evden = uydan). Jarangsiz undoshdan keyin d → t: okulda, lekin kitapta.",
+  "f": "-da/-de/-ta/-te (qayerda) · -(y)a/-(y)e (qayerga) · -dan/-den/-tan/-ten (qayerdan)",
+  "ex": [
+   [
+    "Annem evde.",
+    "Onam uyda."
+   ],
+   [
+    "Okula gidiyorum.",
+    "Maktabga ketyapman."
+   ],
+   [
+    "Taşkent'ten geldim.",
+    "Toshkentdan keldim."
+   ]
+  ],
+  "q": [
+   [
+    "Ben İstanbul___ yaşıyorum.",
+    [
+     "'da",
+     "'a",
+     "'dan"
+    ],
+    0,
+    "qayerda yashash — -da."
+   ],
+   [
+    "Yarın Ankara___ gidiyoruz.",
+    [
+     "'da",
+     "'ya",
+     "'dan"
+    ],
+    1,
+    "qayerga — -ya (unlidan keyin y)."
+   ],
+   [
+    "Babam iş___ geldi.",
+    [
+     "-te",
+     "-e",
+     "-ten"
+    ],
+    2,
+    "qayerdan — iş + ten (ş jarangsiz)."
+   ],
+   [
+    "Kitap çanta___.",
+    [
+     "-da",
+     "-ya",
+     "-dan"
+    ],
+    0,
+    "sumkada — çantada."
+   ]
+  ]
+ },
+ {
+  "t": "Egalik: evim, evin, evi — «uyim, uying, uyi»",
+  "d": "Egalik qoʻshimchalari oʻzbekchaga juda oʻxshash. Ega olmoshi (benim, senin, onun) koʻpincha tushib qoladi. Unli bilan tugagan soʻzga: anne-m, anne-n, anne-si.",
+  "f": "(benim) -(ı)m · (senin) -(ı)n · (onun) -(s)ı · (bizim) -(ı)mız · (sizin) -(ı)nız · (onların) -ları",
+  "ex": [
+   [
+    "Benim evim küçük.",
+    "Mening uyim kichik."
+   ],
+   [
+    "Senin adın ne?",
+    "Sening isming nima?"
+   ],
+   [
+    "Onun annesi öğretmen.",
+    "Uning onasi oʻqituvchi."
+   ]
+  ],
+  "q": [
+   [
+    "benim kitab___",
+    [
+     "-ım",
+     "-ın",
+     "-ı"
+    ],
+    0,
+    "benim → -ım: kitabım."
+   ],
+   [
+    "onun araba___",
+    [
+     "-m",
+     "-sı",
+     "-n"
+    ],
+    1,
+    "unlidan keyin -sı: arabası."
+   ],
+   [
+    "bizim ev___",
+    [
+     "-imiz",
+     "-iniz",
+     "-i"
+    ],
+    0,
+    "bizim → -imiz: evimiz."
+   ],
+   [
+    "senin baba___",
+    [
+     "-m",
+     "-n",
+     "-sı"
+    ],
+    1,
+    "senin → -n: baban."
+   ]
+  ]
+ },
+ {
+  "t": "Hozirgi zamon: -ıyor — «-yapman»",
+  "d": "Hozir boʻlayotgan ish -(ı)yor bilan aytiladi: gel-iyor-um = kelyapman. Feʼl unli bilan tugasa, u unli tushadi: bekle → bekliyor. Qoʻshimchaning oʻzi oʻzgarmaydi (-yor), faqat oldidagi unli (ı, i, u, ü) uygʻunlashadi.",
+  "f": "feʼl oʻzagi + (ı/i/u/ü)yor + shaxs: geliyorum, geliyorsun, geliyor, geliyoruz, geliyorsunuz, geliyorlar",
+  "ex": [
+   [
+    "Şimdi kitap okuyorum.",
+    "Hozir kitob oʻqiyapman."
+   ],
+   [
+    "Ne yapıyorsun?",
+    "Nima qilyapsan?"
+   ],
+   [
+    "Çocuklar oynuyor.",
+    "Bolalar oʻynayapti."
+   ]
+  ],
+  "q": [
+   [
+    "Ben Türkçe öğren___.",
+    [
+     "-iyorum",
+     "-iyorsun",
+     "-iyor"
+    ],
+    0,
+    "ben → -iyorum."
+   ],
+   [
+    "O şimdi uyu___.",
+    [
+     "-yorum",
+     "-yor",
+     "-yoruz"
+    ],
+    1,
+    "o → -yor (shaxs qoʻshimchasi yoʻq)."
+   ],
+   [
+    "Biz çay iç___.",
+    [
+     "-iyoruz",
+     "-iyorsunuz",
+     "-iyorlar"
+    ],
+    0,
+    "biz → -iyoruz."
+   ],
+   [
+    "Sen nereye git___?",
+    [
+     "-iyorum",
+     "-iyorsun",
+     "-iyoruz"
+    ],
+    1,
+    "sen → -iyorsun (git → gidiyorsun)."
+   ]
+  ]
+ },
+ {
+  "t": "Savol: mı / mi / mu / mü — «-mi?»",
+  "d": "Oʻzbekchadagi «-mi» turkchada alohida yoziladi va unli uygʻunligiga boʻysunadi. Shaxs qoʻshimchasi mi ga qoʻshiladi: Öğrenci misin? (Talabamisan?)",
+  "f": "a ı → mı · e i → mi · o u → mu · ö ü → mü",
+  "ex": [
+   [
+    "Çay sıcak mı?",
+    "Choy issiqmi?"
+   ],
+   [
+    "Sen öğrenci misin?",
+    "Sen talabamisan?"
+   ],
+   [
+    "Bugün okul var mı?",
+    "Bugun maktab bormi?"
+   ]
+  ],
+  "q": [
+   [
+    "Bu ev büyük ___?",
+    [
+     "mı",
+     "mi",
+     "mü"
+    ],
+    2,
+    "büyük — oxirgi unli ü → mü."
+   ],
+   [
+    "Siz Türk ___?",
+    [
+     "müsünüz",
+     "misiniz",
+     "musunuz"
+    ],
+    0,
+    "Türk — ü → müsünüz."
+   ],
+   [
+    "Yemek güzel ___?",
+    [
+     "mı",
+     "mi",
+     "mu"
+    ],
+    1,
+    "güzel — e → mi."
+   ],
+   [
+    "Okul yakın ___?",
+    [
+     "mı",
+     "mi",
+     "mu"
+    ],
+    0,
+    "yakın — ı → mı."
+   ]
+  ]
+ },
+ {
+  "t": "Inkor: değil va -me / -ma",
+  "d": "Ot va sifatda «emas» — değil: Öğretmen değilim (oʻqituvchi emasman). Feʼlda inkor -me/-ma qoʻshimchasi bilan: gelmiyorum (kelmayapman), gitmedim (bormadim).",
+  "f": "ot/sifat + değil + shaxs · feʼl + me/ma (+ iyor/di …)",
+  "ex": [
+   [
+    "Ben doktor değilim.",
+    "Men shifokor emasman."
+   ],
+   [
+    "Bugün gelmiyorum.",
+    "Bugun kelmayapman."
+   ],
+   [
+    "Et yemedim.",
+    "Goʻsht yemadim."
+   ]
+  ],
+  "q": [
+   [
+    "O öğrenci ___.",
+    [
+     "değil",
+     "yok",
+     "mı"
+    ],
+    0,
+    "«emas» — değil."
+   ],
+   [
+    "Ben kahve iç___.",
+    [
+     "-miyorum",
+     "-medim",
+     "-mıyorum"
+    ],
+    0,
+    "iç + mi + yorum = içmiyorum."
+   ],
+   [
+    "Biz yorgun ___.",
+    [
+     "değiliz",
+     "yokuz",
+     "değilsin"
+    ],
+    0,
+    "biz → değiliz."
+   ],
+   [
+    "Dün okula git___.",
+    [
+     "-medim",
+     "-miyorum",
+     "-mez"
+    ],
+    0,
+    "oʻtgan zamon inkori: gitmedim."
+   ]
+  ]
+ },
+ {
+  "t": "Oʻtgan zamon: -dı — «-di»",
+  "d": "Oʻtgan zamon oʻzbekchadagi -di ga juda oʻxshaydi: geldim (keldim), geldin (kelding), geldi (keldi). Jarangsiz undoshdan keyin d → t: gittim, içtim.",
+  "f": "feʼl + dı/di/du/dü (tı/ti/tu/tü) + m, n, —, k, nız, lar",
+  "ex": [
+   [
+    "Dün sinemaya gittim.",
+    "Kecha kinoga bordim."
+   ],
+   [
+    "Ne yedin?",
+    "Nima yeding?"
+   ],
+   [
+    "Biz erken kalktık.",
+    "Biz erta turdik."
+   ]
+  ],
+  "q": [
+   [
+    "Ben dün çok çalış___.",
+    [
+     "-tım",
+     "-tın",
+     "-tık"
+    ],
+    0,
+    "ben → -tım (ş jarangsiz: çalıştım)."
+   ],
+   [
+    "Sen kitabı oku___ mu?",
+    [
+     "-dum",
+     "-dun",
+     "-duk"
+    ],
+    1,
+    "sen → -dun: okudun."
+   ],
+   [
+    "Biz eve dön___.",
+    [
+     "-dük",
+     "-dü",
+     "-dünüz"
+    ],
+    0,
+    "biz → -dük."
+   ],
+   [
+    "Onlar geç gel___.",
+    [
+     "-diler",
+     "-dik",
+     "-din"
+    ],
+    0,
+    "onlar → -diler."
+   ]
+  ]
+ },
+ {
+  "t": "Kelasi zamon: -acak / -ecek — «-moqchiman, -aman»",
+  "d": "Kelajakdagi ish -(y)acak/-(y)ecek bilan aytiladi: gelecek (keladi), gideceğim (boraman). Shaxs qoʻshimchasi unli bilan boshlansa, k → ğ: gideceğim, lekin gideceksin.",
+  "f": "feʼl + (y)acak/(y)ecek + ım, sın, —, ız, sınız, lar (k → ğ unlidan oldin)",
+  "ex": [
+   [
+    "Yarın sana geleceğim.",
+    "Ertaga senga kelaman."
+   ],
+   [
+    "Akşam ne yapacaksın?",
+    "Kechqurun nima qilasan?"
+   ],
+   [
+    "Yağmur yağacak.",
+    "Yomgʻir yogʻadi."
+   ]
+  ],
+  "q": [
+   [
+    "Ben yarın İstanbul'a git___.",
+    [
+     "-eceğim",
+     "-eceksin",
+     "-ecek"
+    ],
+    0,
+    "ben → -eceğim (k → ğ)."
+   ],
+   [
+    "O bize yardım ed___.",
+    [
+     "-eceğiz",
+     "-ecek",
+     "-eceksiniz"
+    ],
+    1,
+    "o → -ecek."
+   ],
+   [
+    "Biz film izle___.",
+    [
+     "-yeceğiz",
+     "-yecekler",
+     "-yeceksin"
+    ],
+    0,
+    "biz → -yeceğiz (unlidan keyin y)."
+   ],
+   [
+    "Sen ne al___?",
+    [
+     "-acağım",
+     "-acaksın",
+     "-acak"
+    ],
+    1,
+    "sen → -acaksın."
+   ]
+  ]
+ },
+ {
+  "t": "Keng zamon: -ır / -ar — «-aman, -adi»",
+  "d": "Odat, doimiy ish va umumiy haqiqat keng zamon bilan aytiladi: Her gün çay içerim (Har kuni choy ichaman). Bir boʻgʻinli feʼllarning koʻpi -ar/-er oladi (yazar, gider), koʻp boʻgʻinlilar -ır/-ir (çalışır, gelir — istisno). Inkori: -maz/-mez (içmez — ichmaydi).",
+  "f": "feʼl + (ı)r / ar / er + shaxs · inkor: -mam, -mazsın, -maz",
+  "ex": [
+   [
+    "Her sabah kahve içerim.",
+    "Har ertalab qahva ichaman."
+   ],
+   [
+    "Güneş doğudan doğar.",
+    "Quyosh sharqdan chiqadi."
+   ],
+   [
+    "Babam et yemez.",
+    "Otam goʻsht yemaydi."
+   ]
+  ],
+  "q": [
+   [
+    "Ben her gün kitap oku___.",
+    [
+     "-rum",
+     "-rsun",
+     "-r"
+    ],
+    0,
+    "ben → okurum."
+   ],
+   [
+    "O sigara iç___.",
+    [
+     "-mez",
+     "-memiz",
+     "-mem"
+    ],
+    0,
+    "o → inkor -mez: içmez."
+   ],
+   [
+    "Biz pazar günü çalış___.",
+    [
+     "-mayız",
+     "-mazsın",
+     "-maz"
+    ],
+    0,
+    "biz → -mayız."
+   ],
+   [
+    "Kedi süt sev___.",
+    [
+     "-er",
+     "-ir",
+     "-ar"
+    ],
+    0,
+    "sev → sever."
+   ]
+  ]
+ },
+ {
+  "t": "Tushum kelishigi: -ı / -i — «-ni»",
+  "d": "Aniq narsa toʻldiruvchi boʻlsa, -(y)ı/-(y)i/-(y)u/-(y)ü qoʻshiladi, xuddi oʻzbekchadagi -ni kabi: Kitabı okudum (Kitobni oʻqidim). Noaniq boʻlsa qoʻshilmaydi: Kitap okudum (Kitob oʻqidim).",
+  "f": "ot + (y)ı/i/u/ü · undoshdan keyin k → ğ, p → b, t → d, ç → c",
+  "ex": [
+   [
+    "Kapıyı kapat.",
+    "Eshikni yop."
+   ],
+   [
+    "Bu filmi gördün mü?",
+    "Bu filmni koʻrdingmi?"
+   ],
+   [
+    "Ekmeği masaya koy.",
+    "Nonni stolga qoʻy."
+   ]
+  ],
+  "q": [
+   [
+    "Kapı___ aç.",
+    [
+     "-yı",
+     "-ı",
+     "-yi"
+    ],
+    0,
+    "unli bilan tugagan: kapı + y + ı → kapıyı."
+   ],
+   [
+    "Anahtar___ buldum.",
+    [
+     "-ı",
+     "-i",
+     "-u"
+    ],
+    0,
+    "oxirgi unli a → -ı: anahtarı."
+   ],
+   [
+    "Su___ iç.",
+    [
+     "-yu",
+     "-u",
+     "-yi"
+    ],
+    0,
+    "unlidan keyin y + u: suyu."
+   ],
+   [
+    "Bu kitab___ okudun mu?",
+    [
+     "-ı",
+     "-i",
+     "-yı"
+    ],
+    0,
+    "kitap → kitabı (p → b)."
+   ]
+  ]
+ },
+ {
+  "t": "Qaratqich + egalik: okulun bahçesi — «maktabning bogʻi»",
+  "d": "«-ning» = -(n)ın/-(n)in/-(n)un/-(n)ün, egasi esa -(s)ı oladi: Ali'nin arabası (Alining mashinasi). Qaratqich tushib qolsa ham egalik qoladi: okul bahçesi (maktab bogʻi).",
+  "f": "egalik qiluvchi + (n)ın · egalik qilinuvchi + (s)ı",
+  "ex": [
+   [
+    "Annemin adı Gulnora.",
+    "Onamning ismi Gulnora."
+   ],
+   [
+    "Evin kapısı açık.",
+    "Uyning eshigi ochiq."
+   ],
+   [
+    "Türkiye'nin başkenti Ankara.",
+    "Turkiyaning poytaxti Anqara."
+   ]
+  ],
+  "q": [
+   [
+    "Okul___ bahçesi büyük.",
+    [
+     "-un",
+     "-ın",
+     "-in"
+    ],
+    0,
+    "okul — oxirgi unli u → -un."
+   ],
+   [
+    "Kardeşim___ odası küçük.",
+    [
+     "-in",
+     "-ın",
+     "-un"
+    ],
+    0,
+    "kardeşim → -in."
+   ],
+   [
+    "Araba___ rengi kırmızı.",
+    [
+     "-nın",
+     "-ın",
+     "-nin"
+    ],
+    0,
+    "unlidan keyin n: arabanın."
+   ],
+   [
+    "Ali'nin araba___",
+    [
+     "-sı",
+     "-ı",
+     "-m"
+    ],
+    0,
+    "unli bilan tugagan: arabası."
+   ]
+  ]
+ },
+ {
+  "t": "-abilmek — «-a olmoq»",
+  "d": "Qobiliyat va imkoniyat -(y)abil/-(y)ebil bilan aytiladi: Yüzebilirim (Suza olaman). Inkori -(y)ama/-(y)eme: Gelemem (Kela olmayman). Ruxsat soʻrash: Girebilir miyim? (Kirsam boʻladimi?)",
+  "f": "feʼl + (y)abil/(y)ebil + zamon · inkor: (y)ama/(y)eme",
+  "ex": [
+   [
+    "Türkçe konuşabiliyorum.",
+    "Turkcha gapira olaman."
+   ],
+   [
+    "Bugün gelemem.",
+    "Bugun kela olmayman."
+   ],
+   [
+    "Pencereyi açabilir misin?",
+    "Derazani ochib bera olasanmi?"
+   ]
+  ],
+  "q": [
+   [
+    "Ben yüz___.",
+    [
+     "-ebilirim",
+     "-abilirim",
+     "-ebilirsin"
+    ],
+    0,
+    "yüz — ü → -ebilirim."
+   ],
+   [
+    "O araba sür___.",
+    [
+     "-ebilir",
+     "-abilir",
+     "-ebilirim"
+    ],
+    0,
+    "sür — ü → -ebilir."
+   ],
+   [
+    "Yarın gel___. (kela olmayman)",
+    [
+     "-emem",
+     "-amam",
+     "-mem"
+    ],
+    0,
+    "gel → gelemem."
+   ],
+   [
+    "Burada otur___ miyim?",
+    [
+     "-abilir",
+     "-ebilir",
+     "-abilirim"
+    ],
+    0,
+    "otur — u → -abilir."
+   ]
+  ]
+ },
+ {
+  "t": "Shart: -sa / -se — «-sa»",
+  "d": "Oʻzbekchadagi -sa bilan bir xil: Gelirsen (kelsang). Haqiqiy shart koʻpincha keng zamon bilan: Yağmur yağarsa evde kalırız (Yomgʻir yogʻsa uyda qolamiz). Eğer (agar) soʻzi ixtiyoriy.",
+  "f": "feʼl + sa/se + m, n, —, k, nız, lar",
+  "ex": [
+   [
+    "Vaktin olursa bize gel.",
+    "Vaqting boʻlsa bizga kel."
+   ],
+   [
+    "Param olsa araba alırım.",
+    "Pulim boʻlsa mashina olaman."
+   ],
+   [
+    "Eğer erken kalkarsam koşarım.",
+    "Agar erta tursam, yuguraman."
+   ]
+  ],
+  "q": [
+   [
+    "Yorgun___ dinlen.",
+    [
+     "-san",
+     "-sen",
+     "-sam"
+    ],
+    0,
+    "yorgun — u → -san (sen)."
+   ],
+   [
+    "Erken gel___ beni ara.",
+    [
+     "-irsen",
+     "-ırsan",
+     "-irsem"
+    ],
+    0,
+    "gel → gelirsen."
+   ],
+   [
+    "Biz kazan___ çok seviniriz.",
+    [
+     "-ırsak",
+     "-ırsan",
+     "-ırsam"
+    ],
+    0,
+    "biz → -sak: kazanırsak."
+   ],
+   [
+    "Hava güzel ol___ pikniğe gideriz.",
+    [
+     "-ursa",
+     "-ursan",
+     "-ursam"
+    ],
+    0,
+    "o → -sa: olursa."
+   ]
+  ]
+ },
+ {
+  "t": "Majburiyat: -malı / zorunda / lazım — «-ishi kerak»",
+  "d": "«Kerak» bir necha usulda aytiladi: -malı/-meli (Çalışmalıyım — ishlashim kerak), -mak zorunda (majbur), -mak lazım / gerek (kerak).",
+  "f": "feʼl + malı/meli + shaxs · feʼl + mak zorunda + shaxs · feʼl + mam lazım",
+  "ex": [
+   [
+    "Daha çok çalışmalısın.",
+    "Koʻproq oʻqishing kerak."
+   ],
+   [
+    "Bugün işe gitmek zorundayım.",
+    "Bugun ishga borishga majburman."
+   ],
+   [
+    "Erken yatmam lazım.",
+    "Erta yotishim kerak."
+   ]
+  ],
+  "q": [
+   [
+    "Sen doktora git___.",
+    [
+     "-melisin",
+     "-malısın",
+     "-meliyim"
+    ],
+    0,
+    "git — i → -melisin."
+   ],
+   [
+    "Biz erken kalk___.",
+    [
+     "-malıyız",
+     "-meliyiz",
+     "-malısınız"
+    ],
+    0,
+    "kalk — a → -malıyız."
+   ],
+   [
+    "Ben çalışmak ___.",
+    [
+     "zorundayım",
+     "zorundasın",
+     "zorunda"
+    ],
+    0,
+    "ben → zorundayım."
+   ],
+   [
+    "Ödevini yap___ lazım.",
+    [
+     "-man",
+     "-mam",
+     "-ması"
+    ],
+    0,
+    "sen → yapman lazım."
+   ]
+  ]
+ },
+ {
+  "t": "Qiyoslash: daha / en / -den daha",
+  "d": "«-roq» — daha: daha büyük (kattaroq). Kimdan/nimadan — -dan: Ali'den daha uzun (Alidan balandroq). «Eng» — en: en güzel (eng chiroyli).",
+  "f": "X, Y'den daha + sifat · en + sifat",
+  "ex": [
+   [
+    "İstanbul Ankara'dan daha büyük.",
+    "Istanbul Anqaradan kattaroq."
+   ],
+   [
+    "Bu en güzel gün.",
+    "Bu eng goʻzal kun."
+   ],
+   [
+    "Kardeşim benden daha uzun.",
+    "Ukam mendan balandroq."
+   ]
+  ],
+  "q": [
+   [
+    "Çay kahve___ daha ucuz.",
+    [
+     "-den",
+     "-ye",
+     "-de"
+    ],
+    0,
+    "«-dan» — kahveden."
+   ],
+   [
+    "Bu sınıfın ___ akıllı öğrencisi.",
+    [
+     "en",
+     "daha",
+     "çok"
+    ],
+    0,
+    "eng — en."
+   ],
+   [
+    "Uçak trenden ___ hızlı.",
+    [
+     "daha",
+     "en",
+     "çok daha en"
+    ],
+    0,
+    "-roq — daha."
+   ],
+   [
+    "Kış yaz___ daha soğuk.",
+    [
+     "-dan",
+     "-a",
+     "-da"
+    ],
+    0,
+    "yaz → yazdan."
+   ]
+  ]
+ },
+ {
+  "t": "Eshitilgan oʻtgan zamon: -mış — «-ibdi»",
+  "d": "Oʻzi koʻrmagan, eshitgan yoki keyin bilgan ish -mış/-miş/-muş/-müş bilan aytiladi, oʻzbekchadagi -ibdi kabi: Ali gelmiş (Ali kelibdi). Ertaklarda ham ishlatiladi: Bir varmış, bir yokmuş.",
+  "f": "feʼl + mış/miş/muş/müş + shaxs",
+  "ex": [
+   [
+    "Dün kar yağmış.",
+    "Kecha qor yogʻibdi."
+   ],
+   [
+    "Çok büyümüşsün!",
+    "Juda katta boʻlib qolibsan!"
+   ],
+   [
+    "Bir varmış, bir yokmuş.",
+    "Bor ekan, yoʻq ekan."
+   ]
+  ],
+  "q": [
+   [
+    "Ali İstanbul'a git___.",
+    [
+     "-miş",
+     "-mış",
+     "-muş"
+    ],
+    0,
+    "git — i → -miş."
+   ],
+   [
+    "Sen çok değiş___.",
+    [
+     "-mişsin",
+     "-mışsın",
+     "-mişim"
+    ],
+    0,
+    "değiş → -mişsin."
+   ],
+   [
+    "Bebek uyu___.",
+    [
+     "-muş",
+     "-mış",
+     "-müş"
+    ],
+    0,
+    "uyu — u → -muş."
+   ],
+   [
+    "Onlar evlen___.",
+    [
+     "-mişler",
+     "-mışlar",
+     "-miş"
+    ],
+    0,
+    "evlen — e → -mişler."
+   ]
+  ]
+ },
+ {
+  "t": "Sifatdosh: -an / -en — «-gan»",
+  "d": "Ish bajaruvchini ifodalovchi sifat: gelen adam (kelgan/kelayotgan odam), okuyan öğrenci (oʻqiyotgan talaba). Unlidan keyin -yan/-yen.",
+  "f": "feʼl + (y)an/(y)en + ot",
+  "ex": [
+   [
+    "Kapıda bekleyen kim?",
+    "Eshik oldida kutayotgan kim?"
+   ],
+   [
+    "Türkçe bilen biri lazım.",
+    "Turkcha biladigan kishi kerak."
+   ],
+   [
+    "Ağlayan çocuğu gördüm.",
+    "Yigʻlayotgan bolani koʻrdim."
+   ]
+  ],
+  "q": [
+   [
+    "Orada otur___ adam kim?",
+    [
+     "-an",
+     "-en",
+     "-yan"
+    ],
+    0,
+    "otur — u → -an."
+   ],
+   [
+    "Kitap oku___ kız benim kardeşim.",
+    [
+     "-yan",
+     "-an",
+     "-yen"
+    ],
+    0,
+    "unlidan keyin y: okuyan."
+   ],
+   [
+    "Bize gel___ misafirler.",
+    [
+     "-en",
+     "-an",
+     "-yen"
+    ],
+    0,
+    "gel → gelen."
+   ],
+   [
+    "Çay içme___ var mı?",
+    [
+     "-yen",
+     "-yan",
+     "-en"
+    ],
+    0,
+    "içme + yen → içmeyen (ichmaydigan)."
+   ]
+  ]
+ },
+ {
+  "t": "-ince / -ken — «-ganda, -yotganda»",
+  "d": "-(y)ınca/-(y)ince: bir ish boʻlgach, ikkinchisi boshlanadi (Eve gelince yemek yedim — uyga kelgach, ovqat yedim). -ken: bir vaqtda (Yemek yerken televizyon izlerim — ovqat yeyayotganda televizor koʻraman).",
+  "f": "feʼl + (y)ınca/(y)ince · feʼl + (ı)r/(a)r + ken",
+  "ex": [
+   [
+    "Okuldan çıkınca beni ara.",
+    "Maktabdan chiqqach, menga qoʻngʻiroq qil."
+   ],
+   [
+    "Yolda yürürken müzik dinlerim.",
+    "Yoʻlda ketayotib musiqa tinglayman."
+   ],
+   [
+    "Çocukken çok oynardım.",
+    "Bolaligimda koʻp oʻynardim."
+   ]
+  ],
+  "q": [
+   [
+    "Eve gel___ ara.",
+    [
+     "-ince",
+     "-ınca",
+     "-ken"
+    ],
+    0,
+    "gel — e → -ince."
+   ],
+   [
+    "Yemek ye___ konuşma.",
+    [
+     "-rken",
+     "-ince",
+     "-yince"
+    ],
+    0,
+    "yeyayotganda — yerken."
+   ],
+   [
+    "Kitabı bitir___ bana ver.",
+    [
+     "-ince",
+     "-ınca",
+     "-unca"
+    ],
+    0,
+    "bitir — i → -ince."
+   ],
+   [
+    "Ben çocuk___ köyde yaşardım.",
+    [
+     "-ken",
+     "-ince",
+     "-ınca"
+    ],
+    0,
+    "«bolaligimda» — çocukken."
+   ]
+  ]
+ },
+ {
+  "t": "Majhul nisbat: -ıl / -ın — «-il, -in»",
+  "d": "Ishni kim qilgani muhim boʻlmasa, majhul nisbat ishlatiladi, oʻzbekchadagi -il/-in kabi: yapıldı (qilindi), söylendi (aytildi). Feʼl unli yoki l bilan tugasa -n: okundu (oʻqildi), bilindi.",
+  "f": "feʼl + ıl/il/ul/ül (unli yoki l dan keyin: n / ın)",
+  "ex": [
+   [
+    "Bu ev 1990'da yapıldı.",
+    "Bu uy 1990-yilda qurildi."
+   ],
+   [
+    "Türkiye'de Türkçe konuşulur.",
+    "Turkiyada turkcha gaplashiladi."
+   ],
+   [
+    "Mektup dün gönderildi.",
+    "Xat kecha yuborildi."
+   ]
+  ],
+  "q": [
+   [
+    "Kapı aç___.",
+    [
+     "-ıldı",
+     "-tı",
+     "-ındı"
+    ],
+    0,
+    "aç → açıldı (ochildi)."
+   ],
+   [
+    "Kitap çok oku___.",
+    [
+     "-ndu",
+     "-ldu",
+     "-du"
+    ],
+    0,
+    "unlidan keyin n: okundu."
+   ],
+   [
+    "Bu kelime nasıl yaz___?",
+    [
+     "-ılır",
+     "-ar",
+     "-dırır"
+    ],
+    0,
+    "yaz → yazılır (yoziladi)."
+   ],
+   [
+    "Toplantı iptal ed___.",
+    [
+     "-ildi",
+     "-di",
+     "-tirdi"
+    ],
+    0,
+    "et → edildi."
+   ]
+  ]
+ },
+ {
+  "t": "Orttirma nisbat: -dır / -t — «-dir, -t»",
+  "d": "Ishni boshqaga qildirish: yaptırmak (qildirmoq), güldürmek (kuldirmoq), okutmak (oʻqitmoq). Unli yoki r/l dan keyin koʻpincha -t: bekletmek (kuttirmoq).",
+  "f": "feʼl + dır/dir/dur/dür (tır…) yoki + t",
+  "ex": [
+   [
+    "Saçımı kestirdim.",
+    "Sochimni oldirdim."
+   ],
+   [
+    "Bu film bizi çok güldürdü.",
+    "Bu film bizni juda kuldirdi."
+   ],
+   [
+    "Beni beklettin.",
+    "Meni kuttirib qoʻyding."
+   ]
+  ],
+  "q": [
+   [
+    "Arabamı tamir ___.",
+    [
+     "ettirdim",
+     "ettim",
+     "edildim"
+    ],
+    0,
+    "boshqaga qildirish: ettirdim."
+   ],
+   [
+    "Annem bebeği uyu___.",
+    [
+     "-ttu",
+     "-ndu",
+     "-ştu"
+    ],
+    0,
+    "uyu + t → uyuttu (uxlatdi)."
+   ],
+   [
+    "Öğretmen bize şiir oku___.",
+    [
+     "-ttu",
+     "-ndu",
+     "-du"
+    ],
+    0,
+    "oku + t → okuttu (oʻqitdi)."
+   ],
+   [
+    "Bu haber beni çok sevin___.",
+    [
+     "-dirdi",
+     "-di",
+     "-ildi"
+    ],
+    0,
+    "sevin + dir → sevindirdi."
+   ]
+  ]
+ },
+ {
+  "t": "Birgalik va oʻzlik: -ış / -ın",
+  "d": "-ış/-iş: birgalikda yoki bir-biriga qilinadigan ish (görüşmek — koʻrishmoq, tanışmak — tanishmoq). -ın/-in: oʻziga qaratilgan ish (yıkanmak — yuvinmoq, giyinmek — kiyinmoq).",
+  "f": "feʼl + ış/iş/uş/üş (birgalik) · feʼl + ın/in/un/ün (oʻzlik)",
+  "ex": [
+   [
+    "Yarın görüşelim.",
+    "Ertaga koʻrishaylik."
+   ],
+   [
+    "Kardeşler kucaklaştı.",
+    "Aka-ukalar quchoqlashdi."
+   ],
+   [
+    "Sabah yıkanıp giyindim.",
+    "Ertalab yuvinib kiyindim."
+   ]
+  ],
+  "q": [
+   [
+    "Biz okulda tanı___.",
+    [
+     "-ştık",
+     "-ndık",
+     "-ttık"
+    ],
+    0,
+    "bir-biri bilan: tanıştık."
+   ],
+   [
+    "Çocuk kendi kendine giy___.",
+    [
+     "-indi",
+     "-işti",
+     "-dirdi"
+    ],
+    0,
+    "oʻziga: giyindi."
+   ],
+   [
+    "Arkadaşlarla mesajla___.",
+    [
+     "-ştık",
+     "-ndık",
+     "-ttık"
+    ],
+    0,
+    "bir-biriga: mesajlaştık."
+   ],
+   [
+    "Duşta yıka___.",
+    [
+     "-ndım",
+     "-ştım",
+     "-ttım"
+    ],
+    0,
+    "oʻzini: yıkandım."
+   ]
+  ]
+ },
+ {
+  "t": "Sifatdosh: -dığı / -acağı — «-gan, -adigan»",
+  "d": "Ega boshqa shaxs boʻlsa: okuduğum kitap (men oʻqigan kitob), geleceğin gün (sen keladigan kun). Egalik qoʻshimchasi kim qilganini koʻrsatadi.",
+  "f": "feʼl + dık/acak + egalik (ım, ın, ı, ımız …) + ot",
+  "ex": [
+   [
+    "Okuduğum kitap çok güzel.",
+    "Men oʻqigan kitob juda yaxshi."
+   ],
+   [
+    "Doğduğum şehir Buhara.",
+    "Men tugʻilgan shahar — Buxoro."
+   ],
+   [
+    "Gideceğimiz yer uzak.",
+    "Biz boradigan joy uzoq."
+   ]
+  ],
+  "q": [
+   [
+    "Dün izle___ film çok güzeldi.",
+    [
+     "-diğim",
+     "-yen",
+     "-mek"
+    ],
+    0,
+    "men koʻrgan: izlediğim."
+   ],
+   [
+    "Senin yaşa___ ev nerede?",
+    [
+     "-dığın",
+     "-yan",
+     "-dığı"
+    ],
+    0,
+    "sen yashaydigan: yaşadığın."
+   ],
+   [
+    "Yarın gid___ yer neresi?",
+    [
+     "-eceğimiz",
+     "-en",
+     "-ip"
+    ],
+    0,
+    "biz boradigan: gideceğimiz."
+   ],
+   [
+    "Annemin yap___ yemek.",
+    [
+     "-tığı",
+     "-an",
+     "-tığım"
+    ],
+    0,
+    "onam qilgan: yaptığı."
+   ]
+  ]
+ },
+ {
+  "t": "Harakat nomi: -mak, -ma, -dığını",
+  "d": "Feʼlni otga aylantirish: okumak (oʻqish), gelmesi (uning kelishi). «…ishini istayman» — gelmesini istiyorum. «…ganini bilaman» — geldiğini biliyorum.",
+  "f": "feʼl + ma/me + egalik + kelishik · feʼl + dığ + egalik + ı",
+  "ex": [
+   [
+    "Kitap okumayı severim.",
+    "Kitob oʻqishni yaxshi koʻraman."
+   ],
+   [
+    "Erken gelmeni istiyorum.",
+    "Erta kelishingni istayman."
+   ],
+   [
+    "Hasta olduğunu bilmiyordum.",
+    "Kasal ekaningni bilmasdim."
+   ]
+  ],
+  "q": [
+   [
+    "Senin gel___ istiyorum.",
+    [
+     "-meni",
+     "-mek",
+     "-diğin"
+    ],
+    0,
+    "sening kelishing + ni: gelmeni."
+   ],
+   [
+    "Onun doktor ol___ biliyorum.",
+    [
+     "-duğunu",
+     "-mak",
+     "-ması"
+    ],
+    0,
+    "«…ekanini bilaman»: olduğunu."
+   ],
+   [
+    "Yüz___ seviyorum.",
+    [
+     "-meyi",
+     "-mesi",
+     "-düğü"
+    ],
+    0,
+    "suzishni: yüzmeyi."
+   ],
+   [
+    "Babam sigara iç___ bıraktı.",
+    [
+     "-meyi",
+     "-mek",
+     "-tiğini"
+    ],
+    0,
+    "chekishni tashladi: içmeyi."
+   ]
+  ]
+ },
+ {
+  "t": "Koʻchirma gap: diye, -dığını söyledi",
+  "d": "Birovning gapini yetkazish: «Gelirim» dedi → Geleceğini söyledi (Kelishini aytdi). diye — «deb»: Yorgunum diye erken yattı (Charchadim deb erta yotdi).",
+  "f": "… diye + feʼl · feʼl + dığını / acağını + söyledi",
+  "ex": [
+   [
+    "Ali yarın geleceğini söyledi.",
+    "Ali ertaga kelishini aytdi."
+   ],
+   [
+    "Hasta olduğunu söyledi.",
+    "Kasal ekanini aytdi."
+   ],
+   [
+    "Geç kalırım diye koştum.",
+    "Kechikaman deb yugurdim."
+   ]
+  ],
+  "q": [
+   [
+    "O, Türkçe bil___ söyledi.",
+    [
+     "-diğini",
+     "-mek",
+     "-en"
+    ],
+    0,
+    "bilishini aytdi: bildiğini."
+   ],
+   [
+    "Yarın gel___ söyledi.",
+    [
+     "-eceğini",
+     "-diğini",
+     "-meyi"
+    ],
+    0,
+    "kelajak: geleceğini."
+   ],
+   [
+    "Yağmur yağacak ___ şemsiye aldım.",
+    [
+     "diye",
+     "için",
+     "gibi"
+    ],
+    0,
+    "«deb» — diye."
+   ],
+   [
+    "Annem bana dikkatli ol___ söyledi.",
+    [
+     "-mamı",
+     "-duğumu",
+     "-ması"
+    ],
+    0,
+    "buyruq yetkazish: olmamı (boʻlishimni)."
+   ]
+  ]
+ },
+ {
+  "t": "Shart va istak: -sa … -ır, -saydı … -ırdı",
+  "d": "Real boʻlmagan shart: Param olsa araba alırdım (Pulim boʻlsa mashina olardim). Oʻtmishdagi: Bilseydim gelirdim (Bilganimda kelardim). Keşke + -sa/-saydı — istak: Keşke burada olsan.",
+  "f": "-sa + ır+dı (hozirgi orzu) · -saydı + ır+dı (oʻtmish) · keşke + -sa/-saydı",
+  "ex": [
+   [
+    "Zengin olsam dünyayı gezerdim.",
+    "Boy boʻlsam, dunyoni kezardim."
+   ],
+   [
+    "Erken kalksaydın geç kalmazdın.",
+    "Erta turganingda kechikmasding."
+   ],
+   [
+    "Keşke Türkçeyi daha önce öğrenseydim.",
+    "Qani endi turk tilini avvalroq oʻrgangan boʻlsam."
+   ]
+  ],
+  "q": [
+   [
+    "Vaktim ol___ gelirdim.",
+    [
+     "-saydı",
+     "-acak",
+     "-du"
+    ],
+    0,
+    "oʻtmishdagi shart: olsaydı."
+   ],
+   [
+    "Param olsa ev al___.",
+    [
+     "-ırdım",
+     "-dım",
+     "-acağım"
+    ],
+    0,
+    "orzu: alırdım."
+   ],
+   [
+    "Keşke burada ol___.",
+    [
+     "-san",
+     "-ursun",
+     "-duğun"
+    ],
+    0,
+    "keşke + -sa: olsan."
+   ],
+   [
+    "Bilseydim söyle___.",
+    [
+     "-rdim",
+     "-dim",
+     "-yeceğim"
+    ],
+    0,
+    "söylerdim."
+   ]
+  ]
+ },
+ {
+  "t": "Ravishdosh: -arak, -ıp — «-ib»",
+  "d": "Ikki ishni bogʻlash: Kalkıp yüzümü yıkadım (Turib yuzimni yuvdim). -arak/-erek — qanday qilib: Koşarak geldi (Yugurib keldi). -madan — «-masdan»: Kahvaltı yapmadan çıktı.",
+  "f": "feʼl + ıp/ip/up/üp · feʼl + arak/erek · feʼl + madan/meden",
+  "ex": [
+   [
+    "Eve gidip dinlendim.",
+    "Uyga borib dam oldim."
+   ],
+   [
+    "Gülerek konuştu.",
+    "Kulib gapirdi."
+   ],
+   [
+    "Kimseye söylemeden gitti.",
+    "Hech kimga aytmasdan ketdi."
+   ]
+  ],
+  "q": [
+   [
+    "Markete gid___ ekmek aldım.",
+    [
+     "-ip",
+     "-erek",
+     "-meden"
+    ],
+    0,
+    "borib: gidip."
+   ],
+   [
+    "Şarkı söyle___ yürüdük.",
+    [
+     "-yerek",
+     "-ip",
+     "-meden"
+    ],
+    0,
+    "qanday qilib — söyleyerek."
+   ],
+   [
+    "Düşün___ konuşma!",
+    [
+     "-meden",
+     "-ip",
+     "-erek"
+    ],
+    0,
+    "oʻylamasdan: düşünmeden."
+   ],
+   [
+    "Oturup kitap oku___.",
+    [
+     "-dum",
+     "-yup",
+     "-yarak"
+    ],
+    0,
+    "oxirgi feʼl zamon oladi: okudum."
+   ]
+  ]
+ },
+ {
+  "t": "-dıktan sonra / -madan önce / -dığı için",
+  "d": "Vaqt va sabab: Yemek yedikten sonra (ovqat yegandan keyin), Yatmadan önce (yotishdan oldin), Hasta olduğu için gelmedi (kasal boʻlgani uchun kelmadi).",
+  "f": "feʼl + dıktan sonra · feʼl + madan önce · feʼl + dığı için",
+  "ex": [
+   [
+    "Ders bittikten sonra beni ara.",
+    "Dars tugagandan keyin menga qoʻngʻiroq qil."
+   ],
+   [
+    "Yatmadan önce dişlerini fırçala.",
+    "Yotishdan oldin tishlaringni tozala."
+   ],
+   [
+    "Yorgun olduğum için erken yattım.",
+    "Charchaganim uchun erta yotdim."
+   ]
+  ],
+  "q": [
+   [
+    "Yemek ye___ sonra çay içeriz.",
+    [
+     "-dikten",
+     "-meden",
+     "-diği"
+    ],
+    0,
+    "yegandan keyin: yedikten sonra."
+   ],
+   [
+    "Çık___ önce ışığı kapat.",
+    [
+     "-madan",
+     "-tıktan",
+     "-tığı"
+    ],
+    0,
+    "chiqishdan oldin: çıkmadan önce."
+   ],
+   [
+    "Yağmur yağ___ için evde kaldık.",
+    [
+     "-dığı",
+     "-madan",
+     "-arak"
+    ],
+    0,
+    "yogʻgani uchun: yağdığı için."
+   ],
+   [
+    "Okulu bitir___ sonra çalıştım.",
+    [
+     "-dikten",
+     "-meden",
+     "-diğim"
+    ],
+    0,
+    "bitirdikten sonra."
+   ]
+  ]
+ },
+ {
+  "t": "Oʻtgan zamon turlari: -ıyordu, -mıştı",
+  "d": "-ıyordu: oʻtmishda davom etayotgan ish (Okuyordum — oʻqiyotgan edim). -mıştı: boshqa ishdan oldin tugagan ish (Geldiğimde film başlamıştı — kelganimda film boshlangan edi).",
+  "f": "feʼl + ıyor + du + shaxs · feʼl + mış + tı + shaxs",
+  "ex": [
+   [
+    "Sen aradığında uyuyordum.",
+    "Sen qoʻngʻiroq qilganingda uxlayotgan edim."
+   ],
+   [
+    "Eve geldiğimde annem yemeği pişirmişti.",
+    "Uyga kelganimda onam ovqatni pishirib qoʻygan edi."
+   ],
+   [
+    "O zaman İstanbul'da yaşıyorduk.",
+    "U paytda Istanbulda yashayotgan edik."
+   ]
+  ],
+  "q": [
+   [
+    "Telefon çaldığında yemek yi___.",
+    [
+     "-yordum",
+     "-dim",
+     "-yorum"
+    ],
+    0,
+    "davom etayotgan: yiyordum."
+   ],
+   [
+    "Ben geldiğimde o çoktan git___.",
+    [
+     "-mişti",
+     "-iyordu",
+     "-ecek"
+    ],
+    0,
+    "oldin tugagan: gitmişti."
+   ],
+   [
+    "Biz o sırada televizyon izli___.",
+    [
+     "-yorduk",
+     "-yoruz",
+     "-yeceğiz"
+    ],
+    0,
+    "izliyorduk."
+   ],
+   [
+    "Daha önce hiç Türkiye'ye gelme___.",
+    [
+     "-miştim",
+     "-yordum",
+     "-yeceğim"
+    ],
+    0,
+    "gelmemiştim."
+   ]
+  ]
+ },
+ {
+  "t": "-dıkça — «-gan sari, -gan sayin»",
+  "d": "Bir ish kuchaygan sari ikkinchisi ham oʻzgaradi: Okudukça öğrenirsin (Oʻqigan sari oʻrganasan). Ko‘pincha ikki tomonda ham shu shakl bo‘ladi: Konuştukça açıldı (Gapirgan sari ochildi).",
+  "f": "feʼl + dıkça / dikçe / dukça / dükçe (t, k, p… dan keyin: tıkça)",
+  "ex": [
+   [
+    "Okudukça daha çok öğreniyorum.",
+    "Oʻqigan sari koʻproq oʻrganyapman."
+   ],
+   [
+    "Para kazandıkça harcıyor.",
+    "Pul topgan sari sarflayapti."
+   ],
+   [
+    "Yaşlandıkça daha sabırlı oldu.",
+    "Qarigan sari sabrliroq boʻldi."
+   ]
+  ],
+  "q": [
+   [
+    "Çalış___ başarırsın.",
+    [
+     "-tıkça",
+     "-ınca",
+     "-arak"
+    ],
+    0,
+    "«ishlagan sari»: çalıştıkça."
+   ],
+   [
+    "Bu şarkıyı dinle___ ağlıyorum.",
+    [
+     "-dikçe",
+     "-yince",
+     "-yip"
+    ],
+    0,
+    "dinle + dikçe: dinledikçe."
+   ],
+   [
+    "Gör___ daha çok seviyorum.",
+    [
+     "-dükçe",
+     "-erek",
+     "-meden"
+    ],
+    0,
+    "gör + dükçe: gördükçe."
+   ],
+   [
+    "Zaman geç___ her şey unutulur.",
+    [
+     "-tikçe",
+     "-ip",
+     "-meden"
+    ],
+    0,
+    "geç + tikçe: geçtikçe."
+   ]
+  ]
+ },
+ {
+  "t": "-sa bile / -sa da — «-sa ham»",
+  "d": "Toʻsiqsiz shart: Yağmur yağsa da gideceğiz (Yomgʻir yogʻsa ham boramiz). bile kuchliroq: Bütün gün çalışsam bile bitiremem (Kun boʻyi ishlasam ham tugata olmayman). ne kadar … -sa da — «qanchalik … -masin».",
+  "f": "feʼl + sa / se + da/de yoki bile · ne kadar + feʼl + sa da",
+  "ex": [
+   [
+    "Yorgun olsam da geleceğim.",
+    "Charchagan boʻlsam ham kelaman."
+   ],
+   [
+    "Pahalı olsa bile alacağım.",
+    "Qimmat boʻlsa ham olaman."
+   ],
+   [
+    "Ne kadar çalışsa da sınavı geçemedi.",
+    "Qanchalik harakat qilmasin, imtihondan oʻtolmadi."
+   ]
+  ],
+  "q": [
+   [
+    "Hasta ol___ da işe gitti.",
+    [
+     "-sa",
+     "-up",
+     "-unca"
+    ],
+    0,
+    "«boʻlsa ham»: olsa da."
+   ],
+   [
+    "Ne kadar ara___ da bulamadım.",
+    [
+     "-sam",
+     "-yınca",
+     "-dım"
+    ],
+    0,
+    "ne kadar + -sa da: arasam da."
+   ],
+   [
+    "Sen gelmesen ___ biz gideceğiz.",
+    [
+     "bile",
+     "için",
+     "gibi"
+    ],
+    0,
+    "«-sa ham» kuchli shakli: bile."
+   ],
+   [
+    "Kar yağ___ da okul açık.",
+    [
+     "-sa",
+     "-ınca",
+     "-arak"
+    ],
+    0,
+    "yağsa da — yogʻsa ham."
+   ]
+  ]
+ },
+ {
+  "t": "-mış gibi / -casına — «-gandek, -yotgandek»",
+  "d": "Oʻxshatish, aslida boʻlmagan holat: Hiçbir şey olmamış gibi davrandı (Hech narsa boʻlmagandek oʻzini tutdi). -ıyormuş gibi — «-yotgandek»: Uyuyormuş gibi yaptı. -casına kitobiyroq: Delicesine sevdi (Telbalarcha sevdi).",
+  "f": "feʼl + mış gibi · feʼl + ıyormuş gibi · ot/feʼl + casına / cesine",
+  "ex": [
+   [
+    "Beni hiç tanımıyormuş gibi davrandı.",
+    "Meni umuman tanimaydigandek oʻzini tutdi."
+   ],
+   [
+    "Sanki yıllardır tanışıyormuşuz gibi konuştuk.",
+    "Goʻyo yillardan beri tanishdek gaplashdik."
+   ],
+   [
+    "Çocuk uyuyormuş gibi yaptı.",
+    "Bola uxlayotgandek qildi."
+   ]
+  ],
+  "q": [
+   [
+    "Hiçbir şey duyma___ gibi yürüdü.",
+    [
+     "-mış",
+     "-dık",
+     "-yacak"
+    ],
+    0,
+    "«eshitmagandek»: duymamış gibi."
+   ],
+   [
+    "Ders çalışıyor___ gibi yapıyor.",
+    [
+     "-muş",
+     "-du",
+     "-sa"
+    ],
+    0,
+    "«-yotgandek»: çalışıyormuş gibi."
+   ],
+   [
+    "Hiçbir şey olmamış ___ davrandı.",
+    [
+     "gibi",
+     "için",
+     "kadar"
+    ],
+    0,
+    "oʻxshatish: gibi."
+   ],
+   [
+    "Onu deli___ seviyor.",
+    [
+     "-cesine",
+     "-ince",
+     "-dikçe"
+    ],
+    0,
+    "«telbalarcha»: delicesine."
+   ]
+  ]
+ },
+ {
+  "t": "-dığı halde / -masına rağmen — «-ganiga qaramay»",
+  "d": "Kutilmagan natija: Çok çalıştığı halde başaramadı (Koʻp harakat qilganiga qaramay uddalay olmadi). rağmen bilan: Yağmura rağmen maç oynandı. Feʼldan keyin: -masına/-mesine rağmen.",
+  "f": "feʼl + dığı/dığım … halde · feʼl + ma + egalik + a rağmen · ot + a rağmen",
+  "ex": [
+   [
+    "Hasta olduğu halde işe geldi.",
+    "Kasal boʻlganiga qaramay ishga keldi."
+   ],
+   [
+    "Erken yatmama rağmen yorgunum.",
+    "Erta yotganimga qaramay charchaganman."
+   ],
+   [
+    "Soğuğa rağmen denize girdiler.",
+    "Sovuqqa qaramay dengizga tushishdi."
+   ]
+  ],
+  "q": [
+   [
+    "Bil___ halde söylemedi.",
+    [
+     "-diği",
+     "-ip",
+     "-ince"
+    ],
+    0,
+    "«bilganiga qaramay»: bildiği halde."
+   ],
+   [
+    "Çok yemesi___ rağmen zayıf.",
+    [
+     "-ne",
+     "-nde",
+     "-yle"
+    ],
+    0,
+    "-masına/-mesine + rağmen: yemesine."
+   ],
+   [
+    "Kar___ rağmen yola çıktık.",
+    [
+     "-a",
+     "-da",
+     "-dan"
+    ],
+    0,
+    "ot + -a rağmen: kara rağmen."
+   ],
+   [
+    "Söz ver___ halde gelmedin.",
+    [
+     "-diğin",
+     "-dikçe",
+     "-erek"
+    ],
+    0,
+    "sen: verdiğin halde."
+   ]
+  ]
+ },
+ {
+  "t": "-mak üzere, -acakken — «-ay deb turibdi, -moqchi edi»",
+  "d": "Ish boshlanish arafasida: Tren kalkmak üzere (Poyezd joʻnay deb turibdi). -acaktı — «-moqchi edi»: Gelecektim ama işim çıktı. -acakken — «-moqchi boʻlib turganda»: Çıkacakken telefon çaldı.",
+  "f": "feʼl + mak/mek üzere + (y)ım… · feʼl + acaktı · feʼl + acakken",
+  "ex": [
+   [
+    "Film başlamak üzere, acele et.",
+    "Film boshlanay deb turibdi, shoshil."
+   ],
+   [
+    "Seni arayacaktım, unuttum.",
+    "Senga qoʻngʻiroq qilmoqchi edim, unutdim."
+   ],
+   [
+    "Uyuyacakken kapı çaldı.",
+    "Uxlamoqchi boʻlib turganimda eshik taqilladi."
+   ]
+  ],
+  "q": [
+   [
+    "Uçak kalkmak ___.",
+    [
+     "üzere",
+     "için",
+     "diye"
+    ],
+    0,
+    "«joʻnay deb turibdi»: kalkmak üzere."
+   ],
+   [
+    "Dün sana gel___ ama hastalandım.",
+    [
+     "-ecektim",
+     "-diğim",
+     "-erek"
+    ],
+    0,
+    "«kelmoqchi edim»: gelecektim."
+   ],
+   [
+    "Evden çık___ yağmur başladı.",
+    [
+     "-acakken",
+     "-ınca",
+     "-dıkça"
+    ],
+    0,
+    "«chiqmoqchi boʻlib turganda»: çıkacakken."
+   ],
+   [
+    "Biz de tam çık___ üzereydik.",
+    [
+     "-mak",
+     "-acak",
+     "-tık"
+    ],
+    0,
+    "«chiqay deb turgan edik»: çıkmak üzereydik."
+   ]
+  ]
+ },
+ {
+  "t": "Ehtimollik: -abilir, -mış olmalı, -sa gerek — «-sa kerak»",
+  "d": "Taxmin darajalari: Yağmur yağabilir (Yomgʻir yogʻishi mumkin). Yorulmuş olmalı (Charchagan boʻlsa kerak). Evde olsa gerek (Uyda boʻlsa kerak). -acaktır — kuchli taxmin: Şimdi varmıştır (Hozir yetib borgan boʻlsa kerak).",
+  "f": "feʼl + abilir · feʼl + mış olmalı · feʼl/ot + sa gerek · feʼl + mıştır",
+  "ex": [
+   [
+    "Kapıyı açmıyor, uyuyor olmalı.",
+    "Eshikni ochmayapti, uxlayotgan boʻlsa kerak."
+   ],
+   [
+    "Bu saatte trafik olabilir.",
+    "Bu vaqtda tirbandlik boʻlishi mumkin."
+   ],
+   [
+    "Mektubu çoktan almıştır.",
+    "Xatni allaqachon olgan boʻlsa kerak."
+   ]
+  ],
+  "q": [
+   [
+    "Telefonu kapalı, uçakta ol___.",
+    [
+     "-malı",
+     "-sın",
+     "-ır"
+    ],
+    0,
+    "taxmin: uçakta olmalı."
+   ],
+   [
+    "Yarın kar yağ___.",
+    [
+     "-abilir",
+     "-mış",
+     "-sın"
+    ],
+    0,
+    "ehtimol: yağabilir."
+   ],
+   [
+    "Anahtarı evde unut___ olmalıyım.",
+    [
+     "-muş",
+     "-acak",
+     "-an"
+    ],
+    0,
+    "oʻtmishdagi taxmin: unutmuş olmalıyım."
+   ],
+   [
+    "Saat on oldu, çocuklar uyu___.",
+    [
+     "-muştur",
+     "-sun",
+     "-malı"
+    ],
+    0,
+    "kuchli taxmin: uyumuştur."
+   ]
+  ]
+ },
+ {
+  "t": "Yordamchi feʼllar: -ıp durmak, -a kalmak, -ıvermek",
+  "d": "-ıp durmak — doim takrorlash: Sorup duruyor (Soʻrayveradi). -a kalmak — qotib qolish: Şaşırıp baka kaldım (Hayron boʻlib qarab qoldim). -ıvermek — tez, oson qilish: Kapıyı açıver (Eshikni ochib yubor).",
+  "f": "feʼl + ıp durmak · feʼl + a/e kalmak · feʼl + ıvermek / ivermek",
+  "ex": [
+   [
+    "Bebek sabahtan beri ağlayıp duruyor.",
+    "Chaqaloq ertalabdan beri yigʻlayveryapti."
+   ],
+   [
+    "Haberi duyunca donakaldı.",
+    "Xabarni eshitib qotib qoldi."
+   ],
+   [
+    "Şu kitabı bana veriver.",
+    "Shu kitobni menga berib yubor."
+   ]
+  ],
+  "q": [
+   [
+    "Bütün gün telefona bakıp ___.",
+    [
+     "duruyor",
+     "veriyor",
+     "kalıyor"
+    ],
+    0,
+    "takrorlash: bakıp duruyor."
+   ],
+   [
+    "Çantamı tutu___ misin?",
+    [
+     "-ver",
+     "-p dur",
+     "-a kal"
+    ],
+    0,
+    "tez, oson: tutuver."
+   ],
+   [
+    "Şaşkınlıktan bak___ kaldım.",
+    [
+     "-a",
+     "-ıp",
+     "-arak"
+    ],
+    0,
+    "bakakaldım — -a kalmak."
+   ],
+   [
+    "Aynı şeyi söyleyip ___.",
+    [
+     "duruyorsun",
+     "veriyorsun",
+     "kalıyorsun"
+    ],
+    0,
+    "doim takrorlash: söyleyip duruyorsun."
+   ]
+  ]
+ },
+ {
+  "t": "Juft bogʻlovchilar: hem…hem, ne…ne, ya…ya, gerek…gerek",
+  "d": "hem … hem — «ham … ham»; ne … ne — «na … na» (feʼl tasdiq shaklda qoladi!); ya … ya — «yo … yo»; gerek … gerek — «xoh … xoh». Ne çay ne kahve içerim (Na choy, na qahva ichaman).",
+  "f": "hem A hem B · ne A ne B + tasdiq feʼl · ya A ya B · gerek A gerek B",
+  "ex": [
+   [
+    "Hem çalışıyor hem okuyor.",
+    "Ham ishlayapti, ham oʻqiyapti."
+   ],
+   [
+    "Ne aradı ne sordu.",
+    "Na qoʻngʻiroq qildi, na soʻradi."
+   ],
+   [
+    "Ya bugün ya yarın gelecek.",
+    "Yo bugun, yo ertaga keladi."
+   ]
+  ],
+  "q": [
+   [
+    "Ne et ___ balık yerim.",
+    [
+     "ne",
+     "ya",
+     "hem"
+    ],
+    0,
+    "«na … na»: ne et ne balık."
+   ],
+   [
+    "Ne sen geldin ne o ___.",
+    [
+     "geldi",
+     "gelmedi",
+     "gelmez"
+    ],
+    0,
+    "ne … ne bilan feʼl tasdiqda: geldi."
+   ],
+   [
+    "Ya şimdi ___ hiçbir zaman!",
+    [
+     "ya",
+     "ne",
+     "hem"
+    ],
+    0,
+    "«yo … yo»: ya şimdi ya hiçbir zaman."
+   ],
+   [
+    "Bu kitap hem ucuz ___ faydalı.",
+    [
+     "hem",
+     "ne",
+     "ya"
+    ],
+    0,
+    "«ham … ham»: hem ucuz hem faydalı."
+   ]
+  ]
+ },
+ {
+  "t": "-mak yerine / -maktansa — «-ish oʻrniga, -gandan koʻra»",
+  "d": "Bir ish oʻrniga boshqasi: Ders çalışmak yerine oyun oynadı (Dars qilish oʻrniga oʻynadi). -maktansa — afzal koʻrish: Taksiye binmektense yürürüm (Taksiga chiqqandan koʻra piyoda yuraman).",
+  "f": "feʼl + mak/mek yerine · feʼl + maktansa / mektense",
+  "ex": [
+   [
+    "Şikâyet etmek yerine çözüm bul.",
+    "Shikoyat qilish oʻrniga yechim top."
+   ],
+   [
+    "Evde oturmaktansa yürüyüşe çıkalım.",
+    "Uyda oʻtirgandan koʻra sayrga chiqaylik."
+   ],
+   [
+    "Otobüs beklemektense yürüdüm.",
+    "Avtobus kutgandan koʻra piyoda yurdim."
+   ]
+  ],
+  "q": [
+   [
+    "Uyumak ___ film izledi.",
+    [
+     "yerine",
+     "için",
+     "kadar"
+    ],
+    0,
+    "«uxlash oʻrniga»: uyumak yerine."
+   ],
+   [
+    "Yalan söyle___ susarım.",
+    [
+     "-mektense",
+     "-dikçe",
+     "-yince"
+    ],
+    0,
+    "afzal koʻrish: söylemektense."
+   ],
+   [
+    "Araba al___ yerine ev aldılar.",
+    [
+     "-mak",
+     "-an",
+     "-ıp"
+    ],
+    0,
+    "feʼl + mak yerine: almak yerine."
+   ],
+   [
+    "Beklemek___ başka yere gidelim.",
+    [
+     "-tense",
+     "-ten",
+     "-ince"
+    ],
+    0,
+    "beklemektense."
+   ]
+  ]
+ },
+ {
+  "t": "Bilvosita soʻroq: ne olduğunu, -ıp -madığını — «-mi yoʻqmi»",
+  "d": "Savolni gap ichiga kiritish: Nerede oturduğunu biliyor musun? (Qayerda yashashini bilasanmi?). Ha/yoʻq savoli: Gelip gelmeyeceğini sordum (Keladimi yoʻqmi deb soʻradim).",
+  "f": "soʻroq soʻzi + feʼl + dığını / acağını · feʼl + ıp + feʼl + madığını / mayacağını",
+  "ex": [
+   [
+    "Saatin kaç olduğunu bilmiyorum.",
+    "Soat necha boʻlganini bilmayman."
+   ],
+   [
+    "Neden geç kaldığını sordu.",
+    "Nega kechikkaningni soʻradi."
+   ],
+   [
+    "Sınavı geçip geçmediğimi bilmiyorum.",
+    "Imtihondan oʻtdimmi yoʻqmi, bilmayman."
+   ]
+  ],
+  "q": [
+   [
+    "Nerede otur___ biliyor musun?",
+    [
+     "-duğunu",
+     "-ur mu",
+     "-acak"
+    ],
+    0,
+    "bilvosita soʻroq: oturduğunu."
+   ],
+   [
+    "Yarın gelip gel___ sordum.",
+    [
+     "-meyeceğini",
+     "-mediğini",
+     "-mesini"
+    ],
+    0,
+    "kelajak, «-mi yoʻqmi»: gelip gelmeyeceğini."
+   ],
+   [
+    "Kitabı okuyup oku___ bilmiyorum.",
+    [
+     "-madığını",
+     "-mayacak",
+     "-maz"
+    ],
+    0,
+    "oʻtmish: okuyup okumadığını."
+   ],
+   [
+    "Ne iste___ söyle.",
+    [
+     "-diğini",
+     "-r misin",
+     "-yecek"
+    ],
+    0,
+    "«nima istashingni ayt»: ne istediğini."
+   ]
+  ]
+ }
+]

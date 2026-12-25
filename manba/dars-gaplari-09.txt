@@ -1,0 +1,158 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+86|Yirminci yüzyılda çok savaş oldu.|Yigirmanchi asrda koʻp urushlar boʻldi.
+86|Son on yılda şehir çok değişti.|Soʻnggi oʻn yilda shahar juda oʻzgardi.
+86|Teknoloji çağında yaşıyoruz.|Texnologiya asrida yashayapmiz.
+86|Geçmişi unutma.|Oʻtmishni unutma.
+86|Şimdiki evimiz daha büyük.|Hozirgi uyimiz kattaroq.
+86|Gelecekte doktor olmak istiyorum.|Kelajakda shifokor boʻlmoqchiman.
+86|Eskiden burada bir park vardı.|Ilgari bu yerda park bor edi.
+86|Bileti önceden almalısın.|Chiptani oldindan olishing kerak.
+86|Bunu sonradan öğrendim.|Buni keyinroq bildim.
+86|O sırada ben evde yoktum.|Oʻsha paytda men uyda yoʻq edim.
+86|Bu arada, yarın ne yapıyorsun?|Aytgancha, ertaga nima qilyapsan?
+86|Treni zamanında yakaladık.|Poyezdga oʻz vaqtida yetib oldik.
+86|İş neredeyse bitti.|Ish deyarli tugadi.
+86|Günümüzde herkesin telefonu var.|Bugungi kunda hammaning telefoni bor.
+86|Ertesi gün yine geldi.|Ertasi kuni yana keldi.
+86|Saatlerce seni bekledim.|Soatlab seni kutdim.
+86|Öbür gün tatile çıkıyoruz.|Indinga taʼtilga chiqamiz.
+87|Bu mağaza saat onda açılıyor.|Bu magazin soat oʻnda ochiladi.
+87|Vitrindeki elbiseyi görebilir miyim?|Vitrinadagi koʻylakni koʻrsam boʻladimi?
+87|Meyve reyonu nerede?|Meva boʻlimi qayerda?
+87|Etikette fiyat yazmıyor.|Yorliqda narx yozilmagan.
+87|Bu telefonun iki yıl garantisi var.|Bu telefonning ikki yillik kafolati bor.
+87|Bu ayakkabıyı iade etmek istiyorum.|Bu poyabzalni qaytarmoqchiman.
+87|Sepete biraz meyve koy.|Savatga biroz meva qoʻy.
+87|Mağazada büyük bir kampanya var.|Magazinda katta aksiya bor.
+87|Bu ürün Türkiye'de üretildi.|Bu mahsulot Turkiyada ishlab chiqarilgan.
+87|Hangi markayı tercih edersin?|Qaysi brendni afzal koʻrasan?
+87|Kalitesi çok iyi.|Sifati juda yaxshi.
+87|İnternetten sipariş verdim.|Internetdan buyurtma berdim.
+87|Kargo yarın gelecek.|Posilka ertaga keladi.
+87|Paketi kapıda teslim ettiler.|Paketni eshik oldida topshirishdi.
+87|Tüketicilerin hakları var.|Isteʼmolchilarning huquqlari bor.
+88|Ev işi çok yorucu.|Uy ishi juda charchatadi.
+88|Bulaşıkları ben yıkarım.|Idishlarni men yuvaman.
+88|Bulaşık makinesini çalıştır.|Idish yuvish mashinasini yoq.
+88|Çamaşırları balkonda kuruttum.|Kirlarni balkonda quritdim.
+88|Masada çok toz var.|Stolda chang koʻp.
+88|Bugün toz aldım ve yerleri sildim.|Bugun chang artdim va pollarni artdim.
+88|Odan çok dağınık!|Xonang juda tartibsiz!
+88|Misafir gelmeden ortalığı toplayalım.|Mehmon kelmasdan uyni yigʻishtiraylik.
+88|Çöp kutusu dolu.|Axlat qutisi toʻla.
+88|Plastik şişeleri geri dönüşüme at.|Plastik shishalarni qayta ishlashga tashla.
+88|Tesisatçı musluğu tamir etti.|Santexnik jumrakni tuzatdi.
+88|Çekiç ve çivi lazım.|Bolgʻa va mix kerak.
+88|Makası nereye koydun?|Qaychini qayerga qoʻyding?
+88|Düzenli bir insansın.|Sen tartibli insonsan.
+88|Usta yarın gelecek, tamirci çağırdık.|Usta ertaga keladi, taʼmirchi chaqirdik.
+89|Hiç yurt dışına çıktın mı?|Hech chet elga chiqqanmisan?
+89|Seyahat acentesinden bilet aldık.|Sayyohlik agentligidan chipta oldik.
+89|Çift kişilik bir oda istiyorum.|Ikki kishilik xona xohlayman.
+89|Fiyata kahvaltı dahil mi?|Narxga nonushta kiradimi?
+89|Deniz manzaralı bir oda lütfen.|Iltimos, dengiz manzarali xona.
+89|Topkapı Sarayı'nı gezdik.|Toʻpqopi saroyini aylandik.
+89|Eski kaleye çıktık.|Eski qalʼaga chiqdik.
+89|Kapalıçarşı çok kalabalıktı.|Yopiq bozor juda gavjum edi.
+89|Türk hamamına gittik.|Turk hammomiga bordik.
+89|Arkadaşlarıma kartpostal gönderdim.|Doʻstlarimga otkritka yubordim.
+89|Bu hatıra eşyayı annem için aldım.|Bu esdalik buyumni onam uchun oldim.
+89|Rehberli tura katıldık.|Gid bilan sayohatga qatnashdik.
+89|Müzede çok ziyaretçi vardı.|Muzeyda tashrif buyuruvchilar koʻp edi.
+89|Gemi limana yaklaşıyor.|Kema portga yaqinlashyapti.
+89|Burası çok turistik bir yer.|Bu juda sayyohlik joy.
+90|Kimliğinizi görebilir miyim?|Shaxsiy guvohnomangizni koʻrsam boʻladimi?
+90|Doğum yeriniz neresi?|Tugʻilgan joyingiz qayer?
+90|Doğum tarihinizi yazın.|Tugʻilgan sanangizni yozing.
+90|Medeni durumunuz nedir?|Oilaviy holatingiz qanday?
+90|Uyruğum Özbek.|Fuqaroligim oʻzbek.
+90|Buraya imzanızı atın.|Bu yerga imzoyingizni qoʻying.
+90|Belgeyi imzaladım.|Hujjatni imzoladim.
+90|Bu formu doldurmanız gerekiyor.|Bu anketani toʻldirishingiz kerak.
+90|Belgelerin fotokopisini getirin.|Hujjatlarning nusxasini olib keling.
+90|Vize için başvurdum.|Viza uchun murojaat qildim.
+90|Başvurum onaylandı.|Arizam tasdiqlandi.
+90|Maalesef başvurunuz reddedildi.|Afsuski, arizangiz rad etildi.
+90|Pasaportunun süresi doldu.|Pasportingning muddati tugadi.
+90|Pasaportumu yenilemem lazım.|Pasportimni yangilashim kerak.
+90|Kayıt için dilekçe yazdım.|Roʻyxatdan oʻtish uchun ariza yozdim.
+90|Bu belge hâlâ geçerli mi?|Bu hujjat hali ham amaldami?
+91|Kırmızı ve beyaz kalemleri ayır.|Qizil va oq qalamlarni ajrat.
+91|İki parçayı birleştir.|Ikki boʻlakni birlashtir.
+91|Kelimeleri anlamlarıyla eşleştirin.|Soʻzlarni maʼnolari bilan moslashtiring.
+91|Çocuk ondan geriye saydı.|Bola oʻndan orqaga sanadi.
+91|Toplam fiyatı hesapladım.|Umumiy narxni hisobladim.
+91|Satıcı elmaları tarttı.|Sotuvchi olmalarni tortdi.
+91|Tartı yirmi kilo gösteriyor.|Tarozi yigirma kilo koʻrsatyapti.
+91|Sınıf başkanı seçildi.|U sinf sardori etib saylandi.
+91|Otobüsü kaçırdım.|Avtobusni oʻtkazib yubordim.
+91|Kedi fareyi yakaladı.|Mushuk sichqonni tutib oldi.
+91|Topu havaya fırlattı.|Toʻpni havoga uloqtirdi.
+91|Dağa tırmandık.|Togʻga chiqdik.
+91|Çocuklar yatakta zıplıyor.|Bolalar karavotda sakrayapti.
+91|Kanepeye uzandım.|Divanga choʻzildim.
+91|Duvara yaslanma, boya yeni.|Devorga suyanma, boʻyoq yangi.
+91|Bu soğuğa dayanamıyorum.|Bu sovuqqa chiday olmayapman.
+91|Soğuktan titriyorum.|Sovuqdan titrayapman.
+92|Bana senden bahsetti.|U menga sen haqingda gapirdi.
+92|Öğretmen bu konuyu vurguladı.|Oʻqituvchi bu mavzuga urgʻu berdi.
+92|Belgede adınızı belirtin.|Hujjatda ismingizni koʻrsating.
+92|Bu kelimeyi tanımlar mısın?|Bu soʻzni taʼriflab bera olasanmi?
+92|Kitabı bir paragrafta özetle.|Kitobni bir xatboshida xulosala.
+92|Bu mektubu Türkçeye tercüme et.|Bu xatni turk tiliga tarjima qil.
+92|Bu kelimeyi nasıl telaffuz ediyorsun?|Bu soʻzni qanday talaffuz qilasan?
+92|Adını heceler misin?|Ismingni hijjalab berasanmi?
+92|Derste not alıyorum.|Darsda yozib olaman.
+92|Öğretmene itiraz etti.|Oʻqituvchiga eʼtiroz bildirdi.
+92|Onu gelmeye ikna ettim.|Uni kelishga koʻndirdim.
+92|Doktor beni uyardı.|Shifokor meni ogohlantirdi.
+92|Bu kitabı sana tavsiye ederim.|Bu kitobni senga tavsiya qilaman.
+92|Burada fotoğraf çekmek yasaklandı.|Bu yerda surat olish taqiqlandi.
+92|Bu çocuk hep sorun çıkarıyor.|Bu bola doim muammo chiqaradi.
+92|Toplantıda bu konudan söz etti.|Yigʻilishda bu mavzuni tilga oldi.
+93|Bu yüz bana tanıdık geliyor.|Bu yuz menga tanish koʻrinyapti.
+93|Çok samimi bir insan.|Juda samimiy inson.
+93|Türk mutfağı çok özgün.|Turk oshxonasi juda oʻziga xos.
+93|Kardeşim çok yetenekli bir ressam.|Ukam juda qobiliyatli rassom.
+93|Deneyimli bir öğretmen arıyoruz.|Tajribali oʻqituvchi qidiryapmiz.
+93|Şu an meşgulüm, sonra arayayım.|Hozir bandman, keyin qoʻngʻiroq qilay.
+93|Yarın müsait misin?|Ertaga boʻshmisan?
+93|Bu geçici bir çözüm.|Bu vaqtincha yechim.
+93|Kalıcı bir iş arıyorum.|Doimiy ish qidiryapman.
+93|Bu mahalle çok güvenli.|Bu mahalla juda xavfsiz.
+93|Bu masa çok sağlam.|Bu stol juda mustahkam.
+93|Yorucu bir gün oldu.|Charchatadigan kun boʻldi.
+93|Gürültüden rahatsız oldum.|Shovqindan bezovta boʻldim.
+93|Çok şanslısın!|Juda omadlisan!
+93|Hizmetten memnun kaldık.|Xizmatdan mamnun qoldik.
+93|Değişik bir tat bu.|Bu boshqacha taʼm.
+94|Raporu cumaya kadar bitir.|Hisobotni jumagacha tugat.
+94|Yarın bir sunum yapacağım.|Ertaga taqdimot qilaman.
+94|Müşteri hizmetlerini aradım.|Mijozlarga xizmat boʻlimiga qoʻngʻiroq qildim.
+94|Hangi departmanda çalışıyorsun?|Qaysi boʻlimda ishlaysan?
+94|Bankanın yeni bir şubesi açıldı.|Bankning yangi filiali ochildi.
+94|Babam bir fabrikada çalışıyor.|Otam fabrikada ishlaydi.
+94|Bu yıl satışlar arttı.|Bu yil sotuvlar oshdi.
+94|Pazarlama bölümünde çalışıyorum.|Marketing boʻlimida ishlayman.
+94|Hedefimiz yüzde yirmi büyüme.|Maqsadimiz yigirma foiz oʻsish.
+94|Çok verimli bir toplantıydı.|Juda samarali yigʻilish boʻldi.
+94|Son tarih yarın.|Oxirgi muddat ertaga.
+94|Özgeçmişimi gönderdim.|Rezyumemni yubordim.
+94|Yazın bir şirkette staj yaptım.|Yozda bir kompaniyada amaliyot oʻtadim.
+94|Serbest çalışan olarak çalışıyorum.|Frilanser boʻlib ishlayman.
+94|Toplantı odası ikinci katta.|Majlislar zali ikkinchi qavatda.
+95|Sağlıklı alışkanlıklar edin.|Sogʻlom odatlar orttir.
+95|Her sabah egzersiz yapıyorum.|Har ertalab mashq qilaman.
+95|Annem yoga yapıyor.|Onam yoga bilan shugʻullanadi.
+95|Dengeli beslenme çok önemli.|Muvozanatli ovqatlanish juda muhim.
+95|Bu tatlıda çok kalori var.|Bu shirinlikda kaloriya koʻp.
+95|Et ve yumurtada protein var.|Goʻsht va tuxumda oqsil bor.
+95|Şekersiz çay içiyorum.|Shakarsiz choy ichaman.
+95|Organik sebzeler daha pahalı.|Organik sabzavotlar qimmatroq.
+95|Yazın susuz kalma.|Yozda suvsiz qolma.
+95|Uyku düzenin çok önemli.|Uyqu tartibing juda muhim.
+95|Erken yatıp erken kalk.|Erta yotib, erta tur.
+95|Bugün kendimi çok zinde hissediyorum.|Bugun oʻzimni juda tetik his qilyapman.
+95|Sabah enerjim çok yüksek.|Ertalab energiyam juda yuqori.
+95|Babam sigarayı bıraktı.|Otam chekishni tashladi.
+95|Fazla kilo sağlığa zararlı.|Ortiqcha vazn sogʻliqqa zararli.

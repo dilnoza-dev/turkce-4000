@@ -1,0 +1,161 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+101|Hayat bir mücadeledir.|Hayot bu kurash.
+101|Duygularımı ifade etmekte zorlanıyorum.|Tuygʻularimni ifodalashda qiynalaman.
+101|Yardıma ihtiyacın var mı?|Yordamga ehtiyojing bormi?
+101|Bu konuya ilgim çok fazla.|Bu mavzuga qiziqishim juda katta.
+101|Bu meselenin önemi büyük.|Bu masalaning ahamiyati katta.
+101|Asıl mesele para değil, zaman.|Asosiy masala pul emas, vaqt.
+101|Bu çalışmanın esası nedir?|Bu ishning asosi nima?
+101|Bu tarz kıyafetleri sevmiyorum.|Bunday uslubdagi kiyimlarni yoqtirmayman.
+101|Markette her çeşit meyve var.|Marketda har xil meva bor.
+101|İşsizlik oranı arttı.|Ishsizlik darajasi oshdi.
+101|Bu noktada sana katılıyorum.|Bu nuqtada senga qoʻshilaman.
+101|Türkçe seviyem B1.|Turk tili darajam B1.
+101|Bu kavramı anlamadım.|Bu tushunchani tushunmadim.
+101|Yeni bir öğretim yöntemi deniyoruz.|Yangi oʻqitish usulini sinab koʻryapmiz.
+101|Başvuru süreci iki ay sürüyor.|Ariza jarayoni ikki oy davom etadi.
+101|Koşullar çok zor.|Sharoit juda ogʻir.
+102|Halkın talebi çok açık.|Xalqning talabi juda aniq.
+102|Habere herkes farklı tepki verdi.|Xabarga hamma turlicha munosabat bildirdi.
+102|İş yerinde çok baskı var.|Ish joyida bosim juda kuchli.
+102|Önümüzde büyük bir engel var.|Oldimizda katta toʻsiq bor.
+102|Şiddete hayır!|Zoʻravonlikka yoʻq!
+102|Cesaretin için teşekkürler.|Jasoratingiz uchun rahmat.
+102|Bu zafer hepimizin.|Bu gʻalaba hammamizniki.
+102|Yenilgiden ders çıkardık.|Magʻlubiyatdan saboq oldik.
+102|Annemin emeği çok büyük.|Onamning mehnati juda katta.
+102|Kitap okumaktan zevk alıyorum.|Kitob oʻqishdan zavq olaman.
+102|Akıl yaştan değil, baştandır.|Aql yoshda emas, boshda.
+102|Vicdanım rahat.|Vijdonim toza.
+102|Kadere inanır mısın?|Taqdirga ishonasanmi?
+102|Ümidini kaybetme.|Umidingni yoʻqotma.
+102|Çocukların hayal gücü çok geniş.|Bolalarning tasavvuri juda keng.
+102|Tehdit ve baskıya boyun eğmedi.|Tahdid va bosimga boʻyin egmadi.
+103|Manzara muhteşemdi.|Manzara ajoyib edi.
+103|Bu gizli bir bilgi.|Bu maxfiy maʼlumot.
+103|Dedem yaşlı ama çok aktif.|Bobom keksa, lekin juda faol.
+103|Mağaza pazar günü kapalı.|Magazin yakshanba kuni yopiq.
+103|Bugün ulusal bayram.|Bugun milliy bayram.
+103|O profesyonel bir fotoğrafçı.|U professional fotograf.
+103|Bu hafta çok yoğunum.|Bu hafta juda bandman.
+103|Aşırı sıcaktan bayıldı.|Haddan tashqari issiqdan hushidan ketdi.
+103|Mevcut durum çok iyi değil.|Mavjud vaziyat unchalik yaxshi emas.
+103|Özbekistan 1991'de bağımsız oldu.|Oʻzbekiston 1991-yilda mustaqil boʻldi.
+103|Kuşlar gibi özgür olmak istiyorum.|Qushlardek erkin boʻlishni istayman.
+103|Mekke kutsal bir şehirdir.|Makka muqaddas shahar.
+103|Mahkeme onun masum olduğuna karar verdi.|Sud uning begunohligi haqida qaror chiqardi.
+103|Olumlu düşünmeye çalış.|Ijobiy fikrlashga harakat qil.
+103|Bu hastalık çok yaygın.|Bu kasallik juda keng tarqalgan.
+103|Olağanüstü bir toplantı yapıldı.|Favqulodda yigʻilish oʻtkazildi.
+103|Bu imkansız değil.|Bu imkonsiz emas.
+103|Bu para sahte!|Bu pul soxta!
+104|Klasik müzik dinlemeyi severim.|Klassik musiqa tinglashni yoqtiraman.
+104|Bu şarkı gençler arasında çok popüler.|Bu qoʻshiq yoshlar orasida juda ommabop.
+104|Fiyatlar sabit kaldı.|Narxlar oʻzgarmay qoldi.
+104|Her şey ters gitti.|Hammasi teskari ketdi.
+104|Saf havaya ihtiyacım var.|Toza havoga ehtiyojim bor.
+104|Bu oda çok pis.|Bu xona juda iflos.
+104|Deli misin?|Jinnimisan?
+104|Kendini aptal gibi hissetme.|Oʻzingni ahmoqdek his qilma.
+104|Hiç fena değil!|Umuman yomon emas!
+104|Ufak bir sorun var.|Kichik muammo bor.
+104|Film gayet güzeldi.|Film ancha yaxshi edi.
+104|Psikolojik destek çok önemli.|Psixologik yordam juda muhim.
+104|Kapı otomatik açılıyor.|Eshik avtomatik ochiladi.
+104|Alternatif bir yol bulmalıyız.|Muqobil yoʻl topishimiz kerak.
+104|Elektronik cihazları kapatın.|Elektron qurilmalarni oʻchiring.
+104|Engelli bireyler için rampa yapıldı.|Nogironligi bor insonlar uchun panduslar qurildi.
+105|Muhtemelen yarın yağmur yağacak.|Ehtimol, ertaga yomgʻir yogʻadi.
+105|Cidden mi söylüyorsun?|Rostdan aytyapsanmi?
+105|Artık resmen öğrenciyim.|Endi rasman talabaman.
+105|Annem daima yanımda.|Onam doimo yonimda.
+105|Sırf seni görmek için geldim.|Faqat seni koʻrish uchun keldim.
+105|Yeterince uyumadım.|Yetarlicha uxlamadim.
+105|Tıpkı babasına benziyor.|Xuddi otasiga oʻxshaydi.
+105|Aksine, çok mutluyum.|Aksincha, juda xursandman.
+105|Madem geldin, çay iç.|Modomiki kelding, choy ich.
+105|Keşke sen de gelseydin.|Qani endi sen ham kelganingda.
+105|Umarım her şey yolunda gider.|Umid qilamanki, hammasi joyida boʻladi.
+105|Çok şükür, herkes sağlıklı.|Xudoga shukr, hamma sogʻ-salomat.
+105|Pazartesi hariç her gün açığız.|Dushanbadan tashqari har kuni ochiqmiz.
+105|Sabaha dek çalıştı.|Ertalabgacha ishladi.
+105|Yarından itibaren spor yapacağım.|Ertadan boshlab sport bilan shugʻullanaman.
+105|Saat beş civarında gelirim.|Soat beshlar atrofida kelaman.
+105|Durmadan konuşuyor.|Tinimsiz gapiryapti.
+105|Gelemedim, zira hastaydım.|Kela olmadim, chunki kasal edim.
+106|Siyasetle ilgilenmiyorum.|Siyosat bilan qiziqmayman.
+106|Hangi parti iktidarda?|Qaysi partiya hokimiyatda?
+106|Muhalefet yeni bir öneri sundu.|Muxolifat yangi taklif kiritdi.
+106|O partinin üyesi.|U partiyaning aʼzosi.
+106|İyi bir lider insanları dinler.|Yaxshi rahbar odamlarni tinglaydi.
+106|Demokrasi halkın yönetimidir.|Demokratiya xalq boshqaruvidir.
+106|Ülkemizi olimpiyatlarda temsil etti.|Olimpiadada mamlakatimiz nomidan qatnashdi.
+106|Vali okulu ziyaret etti.|Hokim maktabga tashrif buyurdi.
+106|Milletvekili halkı temsil eder.|Deputat xalq vakilidir.
+106|Kamu çalışanlarının maaşı arttı.|Davlat xizmatchilarining maoshi oshdi.
+106|Sivil toplum çok önemli.|Fuqarolik jamiyati juda muhim.
+106|Köyden şehre göç artıyor.|Qishloqdan shaharga koʻchish oshyapti.
+106|Göçmenler yeni bir hayat arıyor.|Muhojirlar yangi hayot qidiryapti.
+106|Öğrenciler protesto yaptı.|Talabalar norozilik namoyishi oʻtkazdi.
+106|Bu dernek yaşlılara yardım ediyor.|Bu uyushma keksalarga yordam beradi.
+106|İki ülke arasında işbirliği artıyor.|Ikki mamlakat oʻrtasida hamkorlik oshyapti.
+107|Hukuk fakültesinde okuyorum.|Huquq fakultetida oʻqiyman.
+107|Dava üç yıl sürdü.|Sud ishi uch yil davom etdi.
+107|Tanık mahkemede konuştu.|Guvoh sudda gapirdi.
+107|Sanık suçunu kabul etmedi.|Ayblanuvchi aybini tan olmadi.
+107|Polis hırsızı yakaladı.|Politsiya oʻgʻrini tutdi.
+107|Arabam çalındı!|Mashinam oʻgʻirlandi!
+107|Dolandırıcılara dikkat edin.|Firibgarlardan ehtiyot boʻling.
+107|Polis şüpheliyi tutukladı.|Politsiya gumondorni qamoqqa oldi.
+107|Beş yıl hapis cezası aldı.|Besh yillik qamoq jazosi oldi.
+107|Kanıt yoksa suçlu değildir.|Dalil boʻlmasa, aybdor emas.
+107|Komşular gürültüden şikayet etti.|Qoʻshnilar shovqindan shikoyat qildi.
+107|Bu iş yasal mı?|Bu ish qonuniymi?
+107|Yasadışı göç bir sorun.|Noqonuniy migratsiya muammo.
+107|Hırsızlık her yerde suçtur.|Oʻgʻrilik hamma joyda jinoyat.
+108|Piyasada fiyatlar yükseliyor.|Bozorda narxlar koʻtarilyapti.
+108|Enflasyon herkesi etkiliyor.|Inflyatsiya hammaga taʼsir qilyapti.
+108|Ekonomik kriz bitti mi?|Iqtisodiy inqiroz tugadimi?
+108|Özbekistan pamuk ihraç ediyor; ihracat artıyor.|Oʻzbekiston paxta eksport qiladi; eksport oshyapti.
+108|İthalat ihracattan fazla.|Import eksportdan koʻp.
+108|Sanayi hızla gelişiyor.|Sanoat tez rivojlanyapti.
+108|Tarım köylerde çok önemli.|Qishloqlarda qishloq xoʻjaligi juda muhim.
+108|Yerel üreticileri destekleyin.|Mahalliy ishlab chiqaruvchilarni qoʻllab-quvvatlang.
+108|Bu malın fiyatı ne kadar?|Bu tovarning narxi qancha?
+108|Turizm en büyük sektör.|Turizm eng katta soha.
+108|Bu yıl ekonomik büyüme yavaşladı.|Bu yil iqtisodiy oʻsish sekinlashdi.
+108|Şirket iflas etti.|Kompaniya bankrot boʻldi.
+108|Piyasada rekabet çok fazla.|Bozorda raqobat juda kuchli.
+108|Her ortağın payı eşit.|Har bir sherikning ulushi teng.
+108|Konser bedava.|Konsert tekin.
+108|Mali durumumuz iyi.|Moliyaviy ahvolimiz yaxshi.
+109|Tıp okumak çok zor.|Tibbiyotda oʻqish juda qiyin.
+109|Bir uzmana görünmelisin.|Mutaxassisga koʻrinishing kerak.
+109|Cerrah ameliyatı başarıyla yaptı.|Jarroh operatsiyani muvaffaqiyatli oʻtkazdi.
+109|Hemen acil servise gidin!|Darhol shoshilinch yordam boʻlimiga boring!
+109|Doktor doğru teşhis koydu.|Shifokor toʻgʻri tashxis qoʻydi.
+109|Kan tahlili yaptırdım.|Qon tahlili topshirdim.
+109|Röntgen çekmemiz lazım.|Rentgen qilishimiz kerak.
+109|Bu bir virüs, antibiyotik işe yaramaz.|Bu virus, antibiotik foyda bermaydi.
+109|Çocuklara aşı yapıldı.|Bolalarga emlash qilindi.
+109|Salgın tüm dünyaya yayıldı.|Epidemiya butun dunyoga tarqaldi.
+109|Bağışıklığını güçlendir.|Immunitetingni kuchaytir.
+109|Ağrı kesici iç ve dinlen.|Ogʻriq qoldiruvchi ich va dam ol.
+109|Dedesi geçen ay vefat etti.|Uning bobosi oʻtgan oy vafot etdi.
+109|Hekim bana iki gün hastalık izni verdi.|Shifokor menga ikki kunlik kasallik taʼtili berdi.
+110|İnsanlar uzayı keşfetmek istiyor.|Insonlar koinotni kashf qilmoqchi.
+110|Mars kırmızı bir gezegendir.|Mars qizil sayyora.
+110|Uydular dünyanın etrafında döner.|Sunʼiy yoʻldoshlar yer atrofida aylanadi.
+110|Roket uzaya fırlatıldı.|Raketa koinotga uchirildi.
+110|Astronot olmak istiyorum.|Kosmonavt boʻlmoqchiman.
+110|Güneş temiz bir enerji kaynağıdır.|Quyosh toza energiya manbai.
+110|Elektrikli arabalar çevreci.|Elektr mashinalari ekologik toza.
+110|Arabanın motoru bozuldu.|Mashinaning motori buzildi.
+110|Köprü çelikten yapılmış.|Koʻprik poʻlatdan qurilgan.
+110|Su bir sıvıdır.|Suv suyuqlikdir.
+110|Atom çok küçüktür.|Atom juda kichik.
+110|Nükleer enerji tehlikeli mi?|Yadro energiyasi xavflimi?
+110|Telefonun kamerası çok iyi.|Telefonning kamerasi juda yaxshi.
+110|Bu binanın tasarımı modern.|Bu binoning dizayni zamonaviy.
+110|Ağabeyim yazılımcı.|Akam dasturchi.
+110|Veriler çok önemli.|Maʼlumotlar juda muhim.

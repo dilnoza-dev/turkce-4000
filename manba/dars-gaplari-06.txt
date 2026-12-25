@@ -1,0 +1,229 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+51|Teklifinizi kabul ediyorum.|Taklifingizni qabul qilaman.
+51|Bu evin sahibi kim?|Bu uyning egasi kim?
+51|Kimse beni anlamıyor.|Meni hech kim tushunmayapti.
+51|Polis arabayı takip etti.|Politsiya mashinani kuzatib bordi.
+51|Dikkat et, yol kaygan!|Ehtiyot boʻl, yoʻl sirpanchiq!
+51|Bence bu film çok iyi.|Menimcha, bu film juda yaxshi.
+51|Bugün pek yorgun değilim.|Bugun unchalik charchamaganman.
+51|Acele et, yoksa geç kalacağız.|Shoshil, aks holda kechikamiz.
+51|Niye bu kadar üzgünsün?|Nega buncha xafasan?
+51|Bu yemek oldukça lezzetli.|Bu ovqat ancha mazali.
+51|Bu kitap kütüphaneye ait.|Bu kitob kutubxonaga tegishli.
+51|Her şey sana bağlı.|Hammasi senga bogʻliq.
+51|Ailemin desteği çok önemli.|Oilamning koʻmagi juda muhim.
+51|Sesini duyamıyorum.|Ovozingni eshitolmayapman.
+51|İki kelime arasındaki fark ne?|Ikki soʻz orasidagi farq nima?
+51|Bu saat bana uygun.|Bu vaqt menga mos.
+51|Biz ayrı odalarda uyuyoruz.|Biz alohida xonalarda uxlaymiz.
+51|Sürekli telefonla oynuyor.|U doim telefon oʻynaydi.
+51|Sıra sende.|Navbat senda.
+52|Bu manzara harika!|Bu manzara ajoyib!
+52|Türkçen mükemmel olmuş.|Turkchang mukammal boʻlibdi.
+52|Bu çok ciddi bir sorun.|Bu juda jiddiy muammo.
+52|Temel bilgileri öğrenmelisin.|Asosiy bilimlarni oʻrganishing kerak.
+52|Acaba yarın yağmur yağacak mı?|Qiziq, ertaga yomgʻir yogʻarmikan?
+52|Sanırım otobüs kaçtı.|Shekilli, avtobus ketib qoldi.
+52|Bugün çalışmak zorundayım.|Bugun ishlashga majburman.
+52|Sağlığın değerini bil.|Sogʻligʻingning qadriga yet.
+52|Bu mümkün değil.|Bu mumkin emas.
+52|Hafta sonu dedemi ziyaret ettik.|Dam olish kunlari bobomni borib koʻrdik.
+52|Bu işi yapacak gücüm yok.|Bu ishni qilishga kuchim yoʻq.
+52|Bütün insanlar barış istiyor.|Hamma odamlar tinchlik istaydi.
+52|Bu otelin hizmeti çok iyi.|Bu mehmonxonaning xizmati juda yaxshi.
+52|O ünlü bir şarkıcı.|U mashhur xonanda.
+52|Çok başarılı bir öğrenci.|Juda muvaffaqiyatli talaba.
+52|Ne zaman geleceği belli değil.|Qachon kelishi nomaʼlum.
+52|Sanki hiçbir şey olmamış gibi davranıyor.|Goʻyo hech narsa boʻlmagandek oʻzini tutyapti.
+52|Herhangi bir sorunuz var mı?|Biror savolingiz bormi?
+53|Yolculuk yaklaşık üç saat sürdü.|Safar taxminan uch soat davom etdi.
+53|Seni tamamen anlıyorum.|Seni butunlay tushunaman.
+53|Grubumuzda on kişi var.|Guruhimizda oʻn kishi bor.
+53|Genel olarak her şey yolunda.|Umuman olganda, hammasi joyida.
+53|Bu kitabın ana fikri ne?|Bu kitobning asosiy gʻoyasi nima?
+53|İkinci katta oturuyoruz.|Ikkinchi qavatda yashaymiz.
+53|Pazarda çeşitli meyveler var.|Bozorda turli mevalar bor.
+53|Bu durum çok normal.|Bu holat juda oddiy.
+53|Türkçe Türkiye'nin resmi dilidir.|Turk tili Turkiyaning rasmiy tili.
+53|Günlük hayatta Türkçe konuşuyorum.|Kundalik hayotda turkcha gaplashaman.
+53|Maçı canlı izledik.|Oʻyinni jonli tomosha qildik.
+53|Doğal ürünler daha sağlıklı.|Tabiiy mahsulotlar foydaliroq.
+53|Uluslararası bir şirkette çalışıyor.|Xalqaro kompaniyada ishlaydi.
+53|Milli takımımız kazandı.|Milliy jamoamiz yutdi.
+53|Yerel halk çok misafirperver.|Mahalliy aholi juda mehmondoʻst.
+53|Toplumda herkesin bir rolü var.|Jamiyatda har kimning oʻz oʻrni bor.
+53|Gençler sosyal medyayı çok kullanıyor.|Yoshlar ijtimoiy tarmoqlardan koʻp foydalanadi.
+54|Bu cümlenin anlamını anlamadım.|Bu gapning maʼnosini tushunmadim.
+54|Kırmızı ışık "dur" anlamına gelir.|Qizil chiroq «toʻxta» degani.
+54|Saçını kestirdiğini fark ettim.|Sochingni oldirganingni payqadim.
+54|Bana farketmez, sen seç.|Menga farqi yoʻq, sen tanla.
+54|Çocukken pilot olmayı hayal ederdim.|Bolaligimda uchuvchi boʻlishni orzu qilardim.
+54|Dün gece garip bir rüya gördüm.|Kecha kechasi gʻalati tush koʻrdim.
+54|Tatilimizi planlıyoruz.|Taʼtilimizni rejalashtiryapmiz.
+54|Kimin kazanacağını tahmin et.|Kim yutishini taxmin qil.
+54|Emin misin?|Ishonchingiz komilmi?
+54|Bundan hiç şüphem yok.|Bunga hech shubham yoʻq.
+54|Toplantıya katılacak mısın?|Yigʻilishga qatnashasanmi?
+54|İki fiyatı karşılaştırdım.|Ikki narxni solishtirdim.
+54|Öğretmen kuralı tekrar açıkladı.|Oʻqituvchi qoidani yana tushuntirdi.
+54|Çocukluğumu anımsıyorum.|Bolaligimni eslayapman.
+55|Onun karakteri çok güçlü.|Uning xarakteri juda kuchli.
+55|İtfaiyeci çok cesur bir adam.|Oʻt oʻchiruvchi juda jasur odam.
+55|Korkak olma, konuş!|Qoʻrqoq boʻlma, gapir!
+55|Dürüst insanları severim.|Halol odamlarni yaxshi koʻraman.
+55|Dedem çok cömert biriydi.|Bobom juda saxiy inson edi.
+55|O kadar cimri ki çay bile ısmarlamıyor.|U shunchalik xasiski, choy ham olib bermaydi.
+55|Kibar ol, teşekkür et.|Odobli boʻl, rahmat ayt.
+55|Neden bu kadar kaba konuşuyorsun?|Nega bunday qoʻpol gapiryapsan?
+55|Öğretmenler sabırlı olmalı.|Oʻqituvchilar sabrli boʻlishi kerak.
+55|Sabrım tükendi!|Sabrim tugadi!
+55|Kız kardeşim çok neşeli.|Singlim juda xushchaqchaq.
+55|Küçük oğlum biraz utangaç.|Kichik oʻgʻlim biroz uyatchan.
+55|Keçi gibi inatçısın!|Echkidek qaysarsan!
+55|Ne kadar sevimli bir bebek!|Qanday yoqimli chaqaloq!
+55|Çok komik bir hikaye anlattı.|Juda kulgili hikoya aytib berdi.
+56|Boyun kaç?|Boʻying necha?
+56|Ağabeyim uzun boylu ve zayıf.|Akam baland boʻyli va ozgʻin.
+56|Babamın sakalı ve bıyığı var.|Otamning soqoli va moʻylovi bor.
+56|Kızın saçları kıvırcık.|Qizning sochlari jingalak.
+56|Annem sarışın, babam esmer.|Onam sariq sochli, otam qoramagʻiz.
+56|Gözlüğümü bulamıyorum.|Koʻzoynagimni topolmayapman.
+56|Bugün çok yorgun görünüyorsun.|Bugun juda charchagan koʻrinyapsan.
+56|Görünüş her şey değildir.|Tashqi koʻrinish hamma narsa emas.
+56|İkiz kardeşler birbirine çok benzer.|Egizaklar bir-biriga juda oʻxshash.
+56|Ünlü oyuncu sokakta tanındı.|Mashhur aktyor koʻchada tanib olindi.
+56|Ne kadar yakışıklı bir damat!|Qanday kelishgan kuyov!
+56|Dedem tamamen kel.|Bobom butunlay kal.
+56|Yeni bir fotoğraf makinesi aldım.|Yangi fotoapparat oldim.
+56|Kısa boylu ama çok güçlü.|Past boʻyli, lekin juda kuchli.
+57|Ev sahibi kirayı artırdı.|Uy egasi ijarani oshirdi.
+57|Biz bu evde kiracıyız.|Biz bu uyda ijarachimiz.
+57|Misafirler oturma odasında.|Mehmonlar mehmonxonada.
+57|Yatak odası çok aydınlık.|Yotoqxona juda yorugʻ.
+57|Balkonda çay içiyoruz.|Balkonda choy ichamiz.
+57|Asansör bozuk, merdivenden çık.|Lift buzilgan, zinadan chiq.
+57|Çatıdan su akıyor.|Tomdan suv oqyapti.
+57|Tavan çok yüksek.|Shift juda baland.
+57|Kışın ısıtma çok pahalı.|Qishda isitish juda qimmat.
+57|Yazın klima açıyoruz.|Yozda konditsionerni yoqamiz.
+57|Musluk damlıyor, tamir etmek lazım.|Jumrak tomyapti, taʼmirlash kerak.
+57|Elektrik kesildi.|Elektr oʻchdi.
+57|Yeni mobilya aldık.|Yangi mebel oldik.
+57|Bodrumda eski eşyalar var.|Yertoʻlada eski buyumlar bor.
+58|Bu tarifi annemden öğrendim.|Bu retseptni onamdan oʻrgandim.
+58|Malzemeleri hazırladın mı?|Masalliqlarni tayyorladingmi?
+58|Yumurtayı on dakika haşla.|Tuxumni oʻn daqiqa qaynat.
+58|Patatesleri yağda kızart.|Kartoshkani yogʻda qovur.
+58|Suyu kaynatıp çayı demle.|Suvni qaynatib, choyni damla.
+58|Unu ve suyu karıştır.|Un va suvni aralashtir.
+58|Soğanı ince doğra.|Piyozni mayda toʻgʻra.
+58|Elmayı soyar mısın?|Olmani archib berasanmi?
+58|Biraz tuz ve biber ekle.|Biroz tuz va qalampir qoʻsh.
+58|Çorbanın tadına bak.|Shoʻrvaning tamini tatib koʻr.
+58|Hamur çok yumuşak oldu.|Xamir juda yumshoq boʻldi.
+58|Sarımsak ve limon ekledim.|Sarimsoq va limon qoʻshdim.
+58|Kahvaltıda bal ve reçel yeriz.|Nonushtada asal va murabbo yeymiz.
+58|Türkler kahvaltıda zeytin yer.|Turklar nonushtada zaytun yeydi.
+58|Mercimek çorbası çok lezzetli.|Yasmiq shoʻrvasi juda mazali.
+59|İstanbul çok kalabalık bir şehir.|Istanbul juda gavjum shahar.
+59|Şehrin gürültüsünden yoruldum.|Shahar shovqinidan charchadim.
+59|Köyde her yer sessiz.|Qishloqda hamma joy jimjit.
+59|Türkiye'nin nüfusu seksen beş milyon.|Turkiya aholisi sakson besh million.
+59|Bu şehrin mimarisi çok güzel.|Bu shaharning meʼmorchiligi juda chiroyli.
+59|Semerkant'ta tarihi binalar var.|Samarqandda tarixiy binolar bor.
+59|Taşkent modern bir şehir.|Toshkent zamonaviy shahar.
+59|Gökdelenler çok yüksek.|Osmonoʻpar binolar juda baland.
+59|Çevreyi temiz tutalım.|Atrof-muhitni toza tutaylik.
+59|Toplu taşıma burada çok ucuz.|Bu yerda jamoat transporti juda arzon.
+59|Bu bölgede çok fabrika var.|Bu hududda fabrikalar koʻp.
+59|Hangi ilçede oturuyorsunuz?|Qaysi tumanda yashaysiz?
+59|Türkiye'de seksen bir il var.|Turkiyada sakson bitta viloyat bor.
+59|Şehirde yaşam pahalı.|Shaharda turmush qimmat.
+59|Komşuluk ilişkileri çok önemli.|Qoʻshnichilik munosabatlari juda muhim.
+60|Okulla müzeye gezi yaptık.|Maktab bilan muzeyga ekskursiya qildik.
+60|Yazın kampa gidiyoruz.|Yozda lagerga boramiz.
+60|Çadırı göl kenarına kurduk.|Chodirni koʻl boʻyiga tikdik.
+60|Bir sırt çantası aldım.|Ryukzak oldim.
+60|Uçağın kalkış saati ne?|Samolyotning uchish vaqti qachon?
+60|Varış saati gece yarısı.|Yetib kelish vaqti yarim tun.
+60|Uçuşta iki saat gecikme var.|Reysda ikki soat kechikish bor.
+60|Tren seferi iptal edildi.|Poyezd qatnovi bekor qilindi.
+60|İstanbul'da aktarma yapacağız.|Istanbulda boshqa reysga oʻtamiz.
+60|Pencere kenarında oturmak istiyorum.|Deraza yonida oʻtirmoqchiman.
+60|Emniyet kemerinizi takın.|Xavfsizlik kamaringizni taqing.
+60|Pilot ve hostesler hazır.|Uchuvchi va styuardessalar tayyor.
+60|Bagajım kayboldu!|Bagajim yoʻqolib qoldi!
+60|Bu gezi büyük bir macera oldu.|Bu sayohat katta sarguzasht boʻldi.
+60|Şehirde kayboldum.|Shaharda adashib qoldim.
+61|Kış gelince çocuklar sık hastalanıyor.|Qish kelganda bolalar tez-tez kasal boʻladi.
+61|Tedavi iki hafta sürecek.|Davolash ikki hafta davom etadi.
+61|Babam dün ameliyat oldu.|Otam kecha operatsiya boʻldi.
+61|Doktor bana reçete yazdı.|Shifokor menga retsept yozdi.
+61|Çocuklar iğneden korkar.|Bolalar ukoldan qoʻrqadi.
+61|Kolunda bir kırık var.|Qoʻlida siniq bor.
+61|Elim yandı, yanık çok acıyor.|Qoʻlim kuydi, kuygan joy juda achishyapti.
+61|Burnum kanıyor.|Burnim qonayapti.
+61|Bulantım var, kusacağım.|Koʻnglim aynayapti, qusaman.
+61|Polene alerjim var.|Changga allergiyam bor.
+61|Dedemin tansiyonu yüksek.|Bobomning qon bosimi baland.
+61|Sigara sağlığa zararlı.|Sigaret sogʻliqqa zararli.
+61|Sebze yemek çok faydalı.|Sabzavot yeyish juda foydali.
+61|Diyet yapıyorum, beş kilo verdim.|Parhez qilyapman, besh kilo ozdim.
+61|Tatilde iki kilo aldım.|Taʼtilda ikki kilo semirdim.
+62|Omzum ağrıyor.|Yelkam ogʻriyapti.
+62|Dizim düştükten sonra şişti.|Yiqilganimdan keyin tizzam shishdi.
+62|Göğsümde bir ağrı var.|Koʻkragimda ogʻriq bor.
+62|Belim çok ağrıyor.|Belim juda ogʻriyapti.
+62|Midem bulanıyor.|Oshqozonim bezovta.
+62|Sigara akciğerlere zarar verir.|Sigaret oʻpkaga zarar yetkazadi.
+62|Beyin vücudun en önemli organı.|Miya tananing eng muhim aʼzosi.
+62|Süt kemikleri güçlendirir.|Sut suyaklarni mustahkamlaydi.
+62|Spor yapınca kaslarım ağrıyor.|Sport qilsam muskullarim ogʻriydi.
+62|Güneşte derimiz yanar.|Quyoshda terimiz kuyadi.
+62|Tırnaklarını kes.|Tirnoqlaringni ol.
+62|Dudakların kurumuş.|Lablaring qurib qolibdi.
+62|Derin bir nefes al.|Chuqur nafas ol.
+62|Bebeğin yanakları kırmızı.|Chaqaloqning yonoqlari qizil.
+63|Kardeşim lisede okuyor.|Ukam litseyda oʻqiydi.
+63|Kızım ilkokula başladı.|Qizim boshlangʻich maktabga bordi.
+63|Hangi fakültede okuyorsun?|Qaysi fakultetda oʻqiysan?
+63|Ben tarih bölümündeyim.|Men tarix yoʻnalishidaman.
+63|Öğrenci yurdunda kalıyorum.|Talabalar yotoqxonasida turaman.
+63|Burs alıyor musun?|Stipendiya olasanmi?
+63|Geçen yıl üniversiteden mezun oldum.|Oʻtgan yili universitetni bitirdim.
+63|Kursa kaydoldum.|Kursga roʻyxatdan oʻtdim.
+63|Başarının sırrı çok çalışmak.|Muvaffaqiyat siri koʻp mehnat qilish.
+63|Her akşam ders çalışıyorum.|Har kechqurun dars tayyorlayman.
+63|Yeni kelimeleri ezberledim.|Yangi soʻzlarni yodladim.
+63|Bu alıştırmayı tekrarla.|Bu mashqni takrorla.
+63|Okuma ve dinleme çok önemli.|Oʻqish va tinglash juda muhim.
+63|Sınıf arkadaşlarımla ödev yapıyoruz.|Sinfdoshlarim bilan vazifa qilyapmiz.
+63|Sınavda başarısız oldum ama pes etmiyorum.|Imtihondan oʻta olmadim, lekin taslim boʻlmayman.
+64|İş arkadaşlarım çok iyi.|Hamkasblarim juda yaxshi.
+64|Müdür seni çağırıyor.|Direktor seni chaqiryapti.
+64|Bu projeden sen sorumlusun.|Bu loyihaga sen masʼulsan.
+64|Bu işte deneyimim yok.|Bu ishda tajribam yoʻq.
+64|Onun çok yeteneği var.|Uning qobiliyati juda katta.
+64|Yarın iş mülakatım var.|Ertaga ishga suhbatim bor.
+64|Sözleşmeyi imzaladım.|Shartnomani imzoladim.
+64|Bir hafta izin aldım.|Bir haftalik taʼtil oldim.
+64|Dedem emekli bir öğretmen.|Bobom nafaqadagi oʻqituvchi.
+64|Bu akşam fazla mesai yapacağım.|Bugun kechqurun qoʻshimcha ishlayman.
+64|Ağabeyim terfi aldı.|Akam lavozimi oshdi.
+64|Şirket yeni çalışanları işe aldı.|Kompaniya yangi xodimlarni ishga oldi.
+64|Ekibimiz çok güçlü.|Jamoamiz juda kuchli.
+64|Kariyerim için çok çalışıyorum.|Karyeram uchun koʻp ishlayapman.
+65|Bankada hesap açmak istiyorum.|Bankda hisob ochmoqchiman.
+65|Bankamatikten para çektim.|Bankomatdan pul yechdim.
+65|Hesabıma para yatırdım.|Hisobimga pul qoʻydim.
+65|Telefonu taksitle aldım.|Telefonni boʻlib toʻlashga oldim.
+65|Aylık bütçemiz az.|Oylik byudjetimiz kam.
+65|Gelirimiz giderimizden fazla.|Daromadimiz xarajatimizdan koʻp.
+65|Şirket bu yıl zarar etti.|Kompaniya bu yil zarar koʻrdi.
+65|Bozuk paran var mı?|Mayda puling bormi?
+65|Cüzdanımı evde unuttum.|Hamyonimni uyda unutibman.
+65|Bu yüzük çok değerli.|Bu uzuk juda qimmatli.
+65|Bankanın faizi ne kadar?|Bankning foizi qancha?
+65|Ev almak iyi bir yatırım.|Uy sotib olish yaxshi sarmoya.
+65|Arabanın sigortası var mı?|Mashinaning sugʻurtasi bormi?
+65|Pahalılık herkesi etkiliyor.|Qimmatchilik hammaga taʼsir qilyapti.

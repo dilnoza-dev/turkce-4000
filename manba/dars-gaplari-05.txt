@@ -1,0 +1,179 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+41|Şu an çok meşgulüm.|Hozirgi paytda juda bandman.
+41|O zaman çok gençtim.|Oʻshanda juda yosh edim.
+41|Bu sabah erken kalktım.|Bugun ertalab erta turdim.
+41|Bu akşam ne yapıyoruz?|Bugun kechqurun nima qilamiz?
+41|Her gün yeni kelimeler öğreniyorum.|Har kuni yangi soʻzlar oʻrganaman.
+41|Genellikle saat yedide kalkarım.|Odatda soat yettida turaman.
+41|Sık sık annemi arıyorum.|Onamga tez-tez qoʻngʻiroq qilaman.
+41|Nadiren televizyon izlerim.|Kamdan-kam televizor koʻraman.
+41|Hiçbir zaman yalan söylemem.|Hech qachon yolgʻon gapirmayman.
+41|Bir gün Türkiye'ye gideceğim.|Bir kuni Turkiyaga boraman.
+41|Sonunda sınavı geçtim!|Nihoyat imtihondan oʻtdim!
+41|Yılın başında çok çalıştım.|Yil boshida koʻp ishladim.
+41|Hâlâ seni bekliyorum.|Hali ham seni kutyapman.
+41|Yakında görüşürüz.|Tez orada koʻrishamiz.
+41|Az önce eve geldim.|Hozirgina uyga keldim.
+41|Uzun zamandır seni görmedim.|Uzoq vaqtdan beri seni koʻrmadim.
+41|Bu zor bir dönem.|Bu qiyin davr.
+41|Ders süresi kırk dakika.|Dars davomiyligi qirq daqiqa.
+41|Bir an bekle.|Bir lahza kut.
+42|Ekmeğin yarısını yedim.|Nonning yarmini yedim.
+42|Bir çift ayakkabı aldım.|Bir juft poyabzal oldim.
+42|Bir parça pasta ister misin?|Bir boʻlak tort xohlaysanmi?
+42|Bu oda kaç metre?|Bu xona necha metr?
+42|Okul buradan iki kilometre.|Maktab bu yerdan ikki kilometr.
+42|İki litre süt aldım.|Ikki litr sut oldim.
+42|Yüz gram peynir lütfen.|Yuz gramm pishloq, iltimos.
+42|Fiyatlar her yıl artıyor.|Narxlar har yili oshyapti.
+42|Toplam ne kadar?|Jami qancha?
+42|Hepsi benim.|Hammasi meniki.
+42|Hiçbiri doğru değil.|Hech biri toʻgʻri emas.
+42|Birçok insan buraya geliyor.|Koʻplab odamlar bu yerga keladi.
+42|Paramız yeterli mi?|Pulimiz yetarlimi?
+42|Bir sandalye eksik.|Bitta stul yetishmayapti.
+42|İstanbul'da on beş milyon insan yaşıyor.|Istanbulda oʻn besh million odam yashaydi.
+42|Odayı ölçtük.|Xonani oʻlchadik.
+43|Türk kültürü çok zengin.|Turk madaniyati juda boy.
+43|Bu güzel bir gelenek.|Bu chiroyli anʼana.
+43|Ramazan'da oruç tutuyoruz.|Ramazonda roʻza tutamiz.
+43|Babam her gün namaz kılıyor.|Otam har kuni namoz oʻqiydi.
+43|Kurban Bayramı'nda ailemi ziyaret ederim.|Qurbon hayitida oilamni ziyorat qilaman.
+43|Cumartesi kuzenimin düğünü var.|Shanba kuni amakivachchamning toʻyi bor.
+43|Bu akşam misafirimiz var.|Bugun kechqurun mehmonimiz bor.
+43|Bizi düğüne davet ettiler.|Bizni toʻyga taklif qilishdi.
+43|Doğum gününü kutluyorum.|Tugʻilgan kuningni tabriklayman.
+43|Tebrik ederim, çok güzel!|Tabriklayman, juda zoʻr!
+43|Türk halkı misafirperverdir.|Turk xalqi mehmondoʻst.
+43|Özbekler ve Türkler kardeştir.|Oʻzbeklar va turklar birodar.
+43|Ezan okunuyor.|Azon aytilyapti.
+43|Annem için dua ediyorum.|Onam uchun duo qilyapman.
+43|Nişanda çok insan vardı.|Unashtiruvda odam koʻp edi.
+44|Ben Özbekistan'danım.|Men Oʻzbekistondanman.
+44|Türkiye çok güzel bir ülke.|Turkiya juda chiroyli mamlakat.
+44|Türkçe ve Özbekçe birbirine benziyor.|Turk va oʻzbek tillari bir-biriga oʻxshaydi.
+44|İngilizce biliyor musun?|Ingliz tilini bilasanmi?
+44|Rusça biraz konuşuyorum.|Ruschani biroz gapiraman.
+44|Arapça öğrenmek zor mu?|Arab tilini oʻrganish qiyinmi?
+44|Ankara Türkiye'nin başkenti.|Anqara Turkiyaning poytaxti.
+44|Taşkent Özbekistan'ın başkenti.|Toshkent Oʻzbekistonning poytaxti.
+44|Semerkant çok eski bir şehir.|Samarqand juda qadimiy shahar.
+44|Ağabeyim Almanya'da çalışıyor.|Akam Germaniyada ishlaydi.
+44|Rusya çok büyük bir ülke.|Rossiya juda katta mamlakat.
+44|Amerika'ya hiç gitmedim.|Amerikaga hech bormaganman.
+44|Sınırda uzun kuyruk vardı.|Chegarada uzun navbat bor edi.
+44|Bu metni Türkçeye çevir.|Bu matnni turk tiliga tarjima qil.
+44|Hangi yabancı dili biliyorsun?|Qaysi chet tilini bilasan?
+44|O Türk vatandaşı.|U Turkiya fuqarosi.
+44|Devlet okulunda okuyorum.|Davlat maktabida oʻqiyman.
+45|Masa yuvarlak mı?|Stol yumaloqmi?
+45|Bu kutu kare şeklinde.|Bu quti kvadrat shaklida.
+45|Kapı demirden.|Eshik temirdan.
+45|Altın yüzüğüm var.|Oltin uzugim bor.
+45|Gümüş çok pahalı değil.|Kumush unchalik qimmat emas.
+45|Pencerenin camı kırık.|Derazaning oynasi singan.
+45|Bir kağıt ve kalem ver.|Bir varaq qogʻoz va ruchka ber.
+45|Plastik şişe kullanma.|Plastik shisha ishlatma.
+45|Ahşap masa çok güzel.|Yogʻoch stol juda chiroyli.
+45|Özbekistan pamuk ve ipekle meşhur.|Oʻzbekiston paxta va ipak bilan mashhur.
+45|Bu yastık çok yumuşak.|Bu yostiq juda yumshoq.
+45|Ekmek çok sert.|Non juda qattiq.
+45|Bıçak çok keskin, dikkat et.|Pichoq juda oʻtkir, ehtiyot boʻl.
+45|Bu göl çok derin.|Bu koʻl juda chuqur.
+45|Çocuklar sığ yerde yüzüyor.|Bolalar sayoz joyda suzyapti.
+45|Ekmek taze mi?|Non yangimi?
+45|Düzgün yaz, lütfen.|Iltimos, toza yoz.
+46|Özür dilerim, geç kaldım.|Kechirasiz, kechikdim.
+46|Affedersiniz, saat kaç?|Kechirasiz, soat necha?
+46|Pardon, anlamadım.|Kechirasiz, tushunmadim.
+46|Teşekkür ederim. — Rica ederim.|Rahmat. — Arzimaydi.
+46|Yarın görüşürüz!|Ertaga koʻrishamiz!
+46|Hoşça kal, arkadaşım.|Xayr, doʻstim.
+46|Güle güle, yine bekleriz.|Xayr, yana kutamiz.
+46|İyi geceler, anne.|Xayrli tun, ona.
+46|İyi günler, kolay gelsin!|Xayrli kun, ishingizga omad!
+46|Buyurun, oturun.|Marhamat, oʻtiring.
+46|Peki, yarın gelirim.|Mayli, ertaga kelaman.
+46|Tabii, yardım ederim.|Albatta, yordam beraman.
+46|Maalesef gelemiyorum.|Afsuski, kela olmayman.
+46|İnşallah yarın hava güzel olur.|Inshoolloh, ertaga havo yaxshi boʻladi.
+46|Maşallah, çok büyümüşsün!|Mashaolloh, juda katta boʻlib qolibsan!
+46|Hadi, geç kalıyoruz!|Qani, kechikyapmiz!
+46|Aferin, çok güzel yazmışsın.|Barakalla, juda chiroyli yozibsan.
+46|Anladım, teşekkürler.|Tushundim, rahmat.
+46|Bilmiyorum, ona sor.|Bilmayman, undan soʻra.
+47|Bu şirketin yüz çalışanı var.|Bu kompaniyaning yuzta xodimi bor.
+47|Ağabeyim şu an işsiz.|Akam hozir ishsiz.
+47|İş bulmak kolay değil.|Ish topish oson emas.
+47|Başvurumu dün gönderdim.|Arizamni kecha yubordim.
+47|Toplantı saat onda başlıyor.|Yigʻilish soat oʻnda boshlanadi.
+47|Yeni bir proje üzerinde çalışıyoruz.|Yangi loyiha ustida ishlayapmiz.
+47|Bu senin görevin.|Bu sening vazifang.
+47|Yarın için bir planın var mı?|Ertaga uchun rejang bormi?
+47|Kredi kartı mı, nakit mi?|Kredit kartami yoki naqdmi?
+47|Arkadaşıma borcum var.|Doʻstimga qarzim bor.
+47|Elektrik faturası geldi.|Elektr kvitansiyasi keldi.
+47|Bu evin kirası çok yüksek.|Bu uyning ijarasi juda baland.
+47|Bir araba kiraladık.|Mashina ijaraga oldik.
+47|Çok para harcıyorsun.|Juda koʻp pul sarflayapsan.
+47|Her ay biraz para biriktiriyorum.|Har oy biroz pul jamgʻaraman.
+47|Türkiye'nin ekonomisi büyüyor.|Turkiya iqtisodi oʻsyapti.
+47|Çarşıda pazarlık yapabilirsin.|Bozorda savdolashsang boʻladi.
+47|Vergi ödemek herkesin görevi.|Soliq toʻlash har bir kishining burchi.
+47|İki ülke arasında ticaret artıyor.|Ikki mamlakat oʻrtasida savdo oʻsyapti.
+48|Okul öğrencilere kitap sağlıyor.|Maktab oʻquvchilarni kitob bilan taʼminlaydi.
+48|Dedem bu evi kendi kurdu.|Bobom bu uyni oʻzi qurgan.
+48|Otobüse zor yetiştim.|Avtobusga zoʻrgʻa ulgurdim.
+48|Çocuklar çok çabuk büyüyor.|Bolalar juda tez oʻsyapti.
+48|Çiçek susuzluktan öldü.|Gul suvsizlikdan qurib qoldi.
+48|Annem sinemaya gitmeme izin verdi.|Onam kinoga borishimga ruxsat berdi.
+48|Sana söz veriyorum, yarın gelirim.|Senga vaʼda beraman, ertaga kelaman.
+48|Ödevini kontrol ettim.|Vazifangni tekshirdim.
+48|Hazır mısın? Gidelim.|Tayyormisan? Ketdik.
+48|Acele et, otobüs geliyor!|Shoshil, avtobus kelyapti!
+48|Bugün işe geç kaldım.|Bugun ishga kechikdim.
+48|Ablam geçen yıl evlendi.|Opam oʻtgan yili turmushga chiqdi.
+48|Yeni bir eve taşındık.|Yangi uyga koʻchdik.
+48|Bu habere çok şaşırdım.|Bu xabardan juda hayron qoldim.
+48|Utanma, konuş!|Uyalma, gapir!
+48|Tarihle çok ilgileniyorum.|Tarix bilan juda qiziqaman.
+48|Seni annemle tanıştırayım.|Seni onam bilan tanishtiray.
+48|Bu takım iyi oyunculardan oluşuyor.|Bu jamoa yaxshi oʻyinchilardan tashkil topgan.
+49|Hayat çok güzel.|Hayot juda goʻzal.
+49|Bu konuda senin fikrin ne?|Bu masalada sening fikring qanday?
+49|Bir sorun var.|Bir muammo bor.
+49|Bu sorunun çözümü kolay.|Bu muammoning yechimi oson.
+49|Geç kalmanın sebebi ne?|Kechikishingning sababi nima?
+49|Sınavın sonucu çok iyi.|Imtihon natijasi juda yaxshi.
+49|Hayattaki amacın ne?|Hayotdagi maqsading nima?
+49|Yardımın için teşekkürler.|Yordaming uchun rahmat.
+49|Herkes hata yapar.|Hamma xato qiladi.
+49|Sana bol şans!|Senga omad!
+49|Bu büyük bir fırsat.|Bu katta imkoniyat.
+49|Haklısın, ben yanlış düşündüm.|Haqsan, men notoʻgʻri oʻyladim.
+49|Herkesin eğitim hakkı var.|Har kimning taʼlim olish huquqi bor.
+49|Okulun kuralları çok sıkı.|Maktabning qoidalari juda qatʼiy.
+49|Bana bir örnek ver.|Menga bitta misol keltir.
+49|Durum çok ciddi.|Vaziyat juda jiddiy.
+49|Bugünkü dersin konusu ne?|Bugungi darsning mavzusi nima?
+49|Yağmur trafiğe neden oldu.|Yomgʻir tirbandlikka sabab boʻldi.
+50|O, öğretmen olarak çalışıyor.|U oʻqituvchi sifatida ishlaydi.
+50|İki ev arasında bir park var.|Ikki uy orasida park bor.
+50|Bu kitap Türkiye hakkında.|Bu kitob Turkiya haqida.
+50|Çay yerine kahve içtim.|Choy oʻrniga qahva ichdim.
+50|Yağmura rağmen dışarı çıktık.|Yomgʻirga qaramay tashqariga chiqdik.
+50|Sabahtan beri çalışıyorum.|Ertalabdan beri ishlayapman.
+50|Yol boyunca konuştuk.|Yoʻl boʻyi gaplashdik.
+50|Yorgun olmasına karşın çalıştı.|Charchaganiga qaramasdan ishladi.
+50|Hastalığından dolayı gelemedi.|Kasalligi tufayli kela olmadi.
+50|Öğretmenim sayesinde Türkçe öğrendim.|Ustozim sharofati bilan turk tilini oʻrgandim.
+50|Birlikte yemek yiyelim.|Birga ovqatlanaylik.
+50|Arkadaşlarımla beraber gittim.|Doʻstlarim bilan birga bordim.
+50|Bu evde yalnız yaşıyorum.|Bu uyda yolgʻiz yashayman.
+50|Ayrıca bir sorum daha var.|Bundan tashqari, yana bitta savolim bor.
+50|Özellikle Türk yemeklerini seviyorum.|Ayniqsa turk taomlarini yaxshi koʻraman.
+50|Yani yarın gelmiyor musun?|Yaʼni ertaga kelmaysanmi?
+50|Mesela elma, armut ve üzüm alalım.|Masalan, olma, nok va uzum olaylik.
+50|Örneğin İstanbul çok kalabalık.|Masalan, Istanbul juda gavjum.
+50|Kesinlikle haklısın.|Albatta haqsan.
+50|Galiba yağmur yağacak.|Shekilli, yomgʻir yogʻadi.

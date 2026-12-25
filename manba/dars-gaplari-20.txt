@@ -1,0 +1,161 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+191|Kapıyı yumrukla vurdu.|Eshikni musht bilan urdi.
+191|Elini sallayarak veda etti.|Qoʻlini silkitib xayrlashdi.
+191|Bu haber hepimizi derinden sarstı.|Bu xabar barchamizni qattiq larzaga soldi.
+191|Patatesleri çatalla ez.|Kartoshkani sanchqi bilan ez.
+191|Portakalı sıkıp suyunu içtim.|Apelsinni siqib sharbatini ichdim.
+191|Gözlerini ovuşturarak uyandı.|Koʻzlarini ishqalab uygʻondi.
+191|Tavadaki yanıkları kazımak zor.|Tovadagi kuygan joylarni qirib olish qiyin.
+191|Köpek bahçede çukur kazıyor.|It bogʻda chuqur qazyapti.
+191|Hazineyi ağacın altına gömdüler.|Xazinani daraxt tagiga koʻmishdi.
+191|İpi iyice ger.|Ipni yaxshilab tarang tort.
+191|Teli bükerek bir halka yaptı.|Simni bukib halqa yasadi.
+191|Bebek emeklemeden önce sürünür.|Chaqaloq emaklashdan oldin sudraladi.
+191|Rüzgârdan ağaç devrildi.|Shamoldan daraxt agʻdarilib tushdi.
+191|Top merdivenlerden aşağı yuvarlandı.|Toʻp zinapoyadan pastga dumalab ketdi.
+191|Çocuklar havuza sıçradı.|Bolalar hovuzga sakrashdi.
+191|Duvara bir çivi çaktım.|Devorga mix qoqdim.
+192|Düşen yapraklar toprakta çürür.|Toʻkilgan barglar tuproqda chiriydi.
+192|Yağmurda kalan bisiklet paslandı.|Yomgʻirda qolgan velosiped zanglab qoldi.
+192|Su vermeyi unuttuğum için çiçekler soldu.|Suv berishni unutganim uchun gullar soʻlib qoldi.
+192|Çamaşırlar güneşte çabucak kurudu.|Kirlar quyoshda tezda quridi.
+192|Sıcakta su hızla buharlaşır.|Issiqda suv tez bugʻlanadi.
+192|Su kaynayınca makarnayı at.|Suv qaynaganda makaronni sol.
+192|Hastalıktan sonra yavaş yavaş toparlanıyor.|Kasallikdan keyin asta-sekin oʻzini tiklayapti.
+192|Göçmenler yeni toplumla bütünleşmeye çalışıyor.|Muhojirlar yangi jamiyatga singishga harakat qilyapti.
+192|Yeni öğrenciler sınıfla çabuk kaynaştı.|Yangi oʻquvchilar sinf bilan tez apoq-chapoq boʻlib ketdi.
+192|Parti iki gruba bölündü.|Partiya ikki guruhga boʻlindi.
+192|Vazo yere düşüp parçalandı.|Guldon yerga tushib parchalanib ketdi.
+192|Toplantıdan sonra herkes dağıldı.|Yigʻilishdan keyin hamma tarqalib ketdi.
+192|Annem son yıllarda çok yaşlandı.|Onam soʻnggi yillarda ancha qarib qoldi.
+192|Ailesi İzmir'e yerleşti.|Oilasi Izmirga joylashdi.
+192|Fırtınada bir mağaraya sığındık.|Boʻronda gʻorga panoh topdik.
+192|Kazada üç kişi hayatını kaybetti.|Avariyada uch kishi hayotdan koʻz yumdi.
+193|Kütüphaneden üç kitap ödünç aldım.|Kutubxonadan uchta kitob qarzga oldim.
+193|Arkadaşıma biraz para ödünç verdim.|Doʻstimga biroz pul qarzga berdim.
+193|Kediyi tatil boyunca komşuya emanet ettik.|Mushukni taʼtil davomida qoʻshniga omonat qoldirdik.
+193|Her sabah tavukları besliyorum.|Har tongda tovuqlarni boqaman.
+193|Kartallar küçük hayvanları avlar.|Burgutlar kichik hayvonlarni ovlaydi.
+193|Çiftçiler buğdayı hasat etti.|Dehqonlar bugʻdoyni oʻrib oldi.
+193|Bahar gelmeden ağaçları budamalıyız.|Bahor kelmasdan daraxtlarni butashimiz kerak.
+193|Dedem tarladaki otları biçti.|Bobom daladagi oʻtlarni oʻrdi.
+193|Ninem her sabah inekleri sağardı.|Buvim har tongda sigirlarni sogʻardi.
+193|Gülü kokladım, çok güzel kokuyor.|Atirgulni hidladim, juda yoqimli hidi bor.
+193|Çorbayı ısıtır mısın?|Shoʻrvani isitib berasanmi?
+193|Kek fırından çıkınca biraz soğut.|Keks pechdan chiqqach biroz sovut.
+193|Etleri dondurucuda dondurdum.|Goʻshtni muzlatgichda muzlatdim.
+193|Ekmeği ince ince dilimle.|Nonni yupqa qilib tilimla.
+193|Ninem bana bir kazak ördü.|Buvim menga sviter toʻqib berdi.
+193|Bebeğini emzirmek için odaya geçti.|Chaqalogʻini emizish uchun xonaga oʻtdi.
+194|Bu otobüs çok sık geçer.|Bu avtobus juda tez-tez oʻtadi.
+194|Bu nadir bir hastalık.|Bu kamyob kasallik.
+194|Bu bölgede ağaçlar seyrek.|Bu hududda daraxtlar siyrak.
+194|Konuyla ilgili kapsamlı bir rapor hazırladık.|Mavzu boʻyicha keng qamrovli hisobot tayyorladik.
+194|Bana ayrıntılı bir açıklama yapın.|Menga batafsil tushuntirish bering.
+194|Bilgisi biraz yüzeysel.|Uning bilimi biroz yuzaki.
+194|Sistematik bir şekilde çalışmalısın.|Tizimli tarzda ishlashing kerak.
+194|İfadeleri tutarsız, polis ona inanmadı.|Uning koʻrsatmalari izchil emas, politsiya unga ishonmadi.
+194|Alışılmadık bir tasarımı var.|Uning gʻayrioddiy dizayni bor.
+194|Haberin başlığı biraz abartılı.|Yangilikning sarlavhasi biroz oshirib yuborilgan.
+194|Hava, uçuş için elverişli değil.|Havo parvoz uchun qulay emas.
+194|Bu eski telefon artık yararsız.|Bu eski telefon endi foydasiz.
+194|Mutfak küçük ama çok işlevsel.|Oshxona kichik, lekin juda qulay jihozlangan.
+194|Konuşması çok etkileyiciydi.|Uning nutqi juda taʼsirchan edi.
+194|Araştırma çarpıcı sonuçlar ortaya koydu.|Tadqiqot hayratlanarli natijalarni oʻrtaga qoʻydi.
+194|Sarsıcı bir haber aldık.|Larzaga soluvchi xabar oldik.
+195|Bu maçta belirleyici olan savunmaydı.|Bu oʻyinda hal qiluvchi omil himoya boʻldi.
+195|Ülkenin istikrarlı bir ekonomiye ihtiyacı var.|Mamlakatga barqaror iqtisodiyot kerak.
+195|Dengesiz beslenme sağlığa zararlıdır.|Muvozanatsiz ovqatlanish sogʻliqqa zararli.
+195|Vergiler gelirle orantılı olmalı.|Soliqlar daromadga mutanosib boʻlishi kerak.
+195|Polis orantısız güç kullandı.|Politsiya nomutanosib kuch ishlatdi.
+195|Kesintisiz internet bağlantısı istiyoruz.|Uzluksiz internet aloqasini istaymiz.
+195|Bu haber sitesi güvenilmez.|Bu yangiliklar sayti ishonchsiz.
+195|Tereddütlü bir sesle cevap verdi.|Ikkilanuvchi ovoz bilan javob berdi.
+195|Toplantı gayriresmi bir ortamda geçti.|Yigʻilish norasmiy muhitda oʻtdi.
+195|Gelir dağılımı çok eşitsiz.|Daromad taqsimoti juda tengsiz.
+195|Bu lokanta kebabıyla meşhur.|Bu oshxona kaboblari bilan mashhur.
+195|Bütün katılımcılar sisteme kayıtlı.|Barcha ishtirokchilar tizimda roʻyxatdan oʻtgan.
+195|Bu işi yapacak yetkin birini arıyoruz.|Bu ishni bajaradigan malakali odam qidiryapmiz.
+195|Fabrikada vasıflı işçilere ihtiyaç var.|Zavodda malakali ishchilar kerak.
+195|Herkes için kapsayıcı bir eğitim sistemi istiyoruz.|Hamma uchun qamrovli taʼlim tizimini istaymiz.
+195|Pek çok çocuk eğitimden yoksun kalıyor.|Koʻp bolalar taʼlimdan mahrum qolyapti.
+196|Hasta derhal hastaneye kaldırıldı.|Bemor darhol kasalxonaga olib ketildi.
+196|Ansızın yağmur başladı.|Toʻsatdan yomgʻir boshlandi.
+196|Hava gitgide soğuyor.|Havo borgan sari sovuyapti.
+196|Kısmen haklısın.|Qisman haqsan.
+196|Bu fikre tümüyle katılıyorum.|Bu fikrga butunlay qoʻshilaman.
+196|Şehir büyük ölçüde yeniden inşa edildi.|Shahar katta darajada qayta qurildi.
+196|Yemek fazlasıyla tuzlu olmuş.|Ovqat haddan tashqari shoʻr boʻlibdi.
+196|Epey zamandır görüşmüyoruz.|Ancha vaqtdan beri koʻrishmayapmiz.
+196|Bilhassa yaşlılar dikkatli olmalı.|Ayniqsa keksalar ehtiyot boʻlishi kerak.
+196|Hafta sonları çoğunlukla evdeyim.|Dam olish kunlari koʻpincha uydaman.
+196|Şimdilik her şey yolunda.|Hozircha hammasi joyida.
+196|İleride doktor olmak istiyorum.|Kelajakda shifokor boʻlmoqchiman.
+196|Başlangıçta zor geldi, sonra alıştım.|Dastlab qiyin tuyuldi, keyin koʻnikdim.
+196|Nihayetinde herkes kendi yolunu seçer.|Oxir-oqibat har kim oʻz yoʻlini tanlaydi.
+196|Doğrusu, ben de bilmiyordum.|Toʻgʻrisi, men ham bilmasdim.
+196|Mesajını alınca anında cevap verdi.|Xabarini olgach shu zahoti javob berdi.
+197|Sorun azalmadı, tersine arttı.|Muammo kamaymadi, aksincha koʻpaydi.
+197|Yorgundu ama gene de bize yardım etti.|Charchagan edi, lekin baribir bizga yordam berdi.
+197|Şayet gelemezsen bana haber ver.|Agar kela olmasang, menga xabar ber.
+197|Mademki geldin, biraz otur.|Madomiki kelding, biroz oʻtir.
+197|Meğer o da bizim okuldanmış.|Maʼlum boʻlishicha, u ham bizning maktabdan ekan.
+197|Güya yardım edecekti, ama gelmedi.|Goʻyo yordam beradigan edi, lekin kelmadi.
+197|Bu kadar denli kötü olacağını düşünmemiştim.|Bunchalik yomon boʻlishini oʻylamagan edim.
+197|Pazar dışında her gün açığız.|Yakshanbadan tashqari har kuni ochiqmiz.
+197|Fiyata kahvaltı dahil.|Narxga nonushta kiradi.
+197|Kar nedeniyle okullar tatil edildi.|Qor sababli maktablar yopildi.
+197|Senin yüzünden geç kaldık.|Sen tufayli kechikdik.
+197|Toplantı sırasında telefonunuzu kapatın.|Yigʻilish vaqtida telefoningizni oʻchiring.
+197|Yolculuk süresince kitap okudum.|Safar davomida kitob oʻqidim.
+197|Kanun uyarınca herkes vergi ödemek zorunda.|Qonunga binoan har kim soliq toʻlashi shart.
+197|Sağlık açısından spor çok önemli.|Sogʻliq nuqtai nazaridan sport juda muhim.
+197|Kalite bakımından bu ürün daha iyi.|Sifat jihatidan bu mahsulot yaxshiroq.
+198|Köy halkı el ele verip okulu onardı.|Qishloq ahli hamjihat boʻlib maktabni taʼmirladi.
+198|Artık çok ileri gittin!|Endi haddan oshib ketding!
+198|Taksiye binerek zaman kazandık.|Taksiga oʻtirib vaqtni yutdik.
+198|Bu kadar zengin olması akıl almaz bir şey.|Uning bunchalik boy ekanligi aqlga sigʻmaydigan narsa.
+198|Ben yokken kardeşine göz kulak ol.|Men yoʻqligimda ukangga koʻz-quloq boʻl.
+198|Gerçek sonunda ortaya çıktı.|Haqiqat nihoyat oshkor boʻldi.
+198|Sabah erkenden yola çıktık.|Erta tongda yoʻlga chiqdik.
+198|Yaşlılıkta sağlık sorunları baş gösterir.|Keksalikda sogʻliq muammolari paydo boʻladi.
+198|Hükümet tepkiler üzerine geri adım attı.|Hukumat noroziliklardan soʻng orqaga chekindi.
+198|Çocuklar tatile gitmeye can atıyor.|Bolalar taʼtilga borishga intiqlik bilan intilyapti.
+198|Her zaman bir yolunu buluyor.|U doim bir yoʻlini topadi.
+198|Yağmurlar sele yol açtı.|Yomgʻirlar selga sabab boʻldi.
+198|Bu sorunla tek başına başa çıkamazsın.|Bu muammoni yolgʻiz oʻzing uddalay olmaysan.
+198|Polis kaçak mallara el koydu.|Politsiya kontrabanda mollarni musodara qildi.
+198|O sırada harika bir fikir aklına geldi.|Shu payt uning esiga ajoyib fikr keldi.
+198|Havaalanında beklerken vakit öldürmek için kitap okudum.|Aeroportda kutayotib vaqt oʻtkazish uchun kitob oʻqidim.
+199|Bir kere kafasına koydu mu, mutlaka yapar.|Bir marta koʻngliga tugib qoʻydimi, albatta qiladi.
+199|Kavga yüzünden partinin tadı kaçtı.|Janjal tufayli bazmning tatigan joyi qolmadi.
+199|Zengin olunca burnu havada oldu.|Boyib ketgach burni koʻtarilib qoldi.
+199|Sözlerinle annenin kalbini kırdın.|Soʻzlaring bilan onangning koʻnglini ogʻritding.
+199|Zor zamanımda herkes bana sırtını döndü.|Qiyin kunimda hamma mendan yuz oʻgirdi.
+199|Bu hastalığı hafife alma.|Bu kasallikka yengil qarama.
+199|Yalan söyleyince başı derde girdi.|Yolgʻon gapirgani uchun boshi balogʻa qoldi.
+199|Kırdığın arkadaşının gönlünü al.|Ranjitgan doʻstingning koʻnglini ol.
+199|Cevap dilinin ucunda oldu ama söyleyemedi.|Javob tilining uchida turdi, lekin ayta olmadi.
+199|Çocuk kaybolunca annesinin yüreği ağzına geldi.|Bola yoʻqolganda onasining yuragi ogʻziga tiqildi.
+199|Komşuların konuşmasına kulak misafiri oldum.|Qoʻshnilarning suhbatini tasodifan eshitib qoldim.
+199|Komşumuz bu gürültüden neredeyse aklını kaçıracak.|Qoʻshnimiz bu shovqindan sal boʻlmasa aqldan ozadi.
+199|Yeni okuluna çabuk ayak uydurdu.|Yangi maktabiga tez moslashdi.
+199|Yabancı bir şehirde sudan çıkmış balığa döndüm.|Begona shaharda suvdan chiqqan baliqday boʻlib qoldim.
+199|Sınavı kazandığını duyunca ağzı kulaklarına vardı.|Imtihondan oʻtganini eshitib ogʻzi qulogʻida boʻldi.
+199|Bu son hata bardağı taşıran son damla oldu.|Bu oxirgi xato sabr kosasini toʻldirgan soʻnggi tomchi boʻldi.
+200|Küçük bir sorunu pireyi deve yapar gibi büyütme.|Kichik muammoni pashshadan fil yasagandek kattalashtirma.
+200|Herkesin nabzına göre şerbet veriyor.|U hammaning koʻngliga qarab gapiradi.
+200|Tatile çıkacağı için içi içine sığmıyor.|Taʼtilga chiqishi sababli sabri chidamayapti.
+200|Onu acele ettirip iki ayağını bir pabuca sokma.|Uni shoshiltirib, ogʻir ahvolga solib qoʻyma.
+200|Yemeğe burun kıvırdı.|Ovqatga burun jiyirdi.
+200|Bu sorun hepimizin başını ağrıttı.|Bu muammo hammamizning boshimizni ogʻritdi.
+200|Babasının öğütleri kulağına küpe oldu.|Otasining nasihatlari unga saboq boʻldi.
+200|Sürprizi yanlışlıkla ağzından kaçırdı.|Syurprizni bexosdan ogʻzidan chiqarib yubordi.
+200|Ne istesem ipe un seriyor.|Nima soʻrasam, bahona topadi.
+200|Bu kampanyayla halkın gözünü boyamaya çalışıyorlar.|Bu kampaniya bilan xalqning koʻzini boʻyashga urinishyapti.
+200|Bu hatayı nasıl gözden kaçırdım?|Bu xatoni qanday eʼtibordan chetda qoldirdim?
+200|Bir bardak su içince kendine geldi.|Bir stakan suv ichgach oʻziga keldi.
+200|Bu kadar beklemekten sabrım taştı.|Shuncha kutishdan sabr kosam toʻldi.
+200|Her konuda kılı kırk yarıyor.|Har masalada qilni qirqqa yoradi.
+200|Babam haberi duyunca tepesi attı.|Otam xabarni eshitib jahli chiqdi.
+200|Akşam yemeğinde havadan sudan konuştuk.|Kechki ovqatda u yoq-bu yoqdan gaplashdik.

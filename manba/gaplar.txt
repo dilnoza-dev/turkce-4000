@@ -1,0 +1,40 @@
+Merhaba!|Salom!
+Nasılsınız?|Qalaysiz?
+Teşekkür ederim.|Rahmat.
+Benim adım Dilnoza.|Mening ismim Dilnoza.
+Ben Özbekistan'dan geldim.|Men Oʻzbekistondan keldim.
+Türkçeyi çok seviyorum.|Turk tilini juda yaxshi koʻraman.
+Biraz Türkçe konuşuyorum.|Biroz turkcha gapiraman.
+Anlamıyorum.|Tushunmayapman.
+Tekrar eder misiniz?|Takrorlab bera olasizmi?
+Daha yavaş konuşur musunuz?|Sekinroq gapira olasizmi?
+Bu kelimenin anlamı ne?|Bu soʻzning maʼnosi nima?
+Türkçede bu nasıl söylenir?|Turkchada bu qanday aytiladi?
+Tuvalet nerede?|Hojatxona qayerda?
+Su alabilir miyim?|Suv olsam boʻladimi?
+Yardım eder misiniz?|Yordam bera olasizmi?
+Size bir şey sorabilir miyim?|Sizdan bir narsa soʻrasam boʻladimi?
+Ne demek istiyorsun?|Nima demoqchisan?
+Çok güzel!|Juda zoʻr!
+Hiç sorun değil.|Hech muammo yoʻq.
+Bilmiyorum.|Bilmayman.
+Sanırım haklısın.|Menimcha, haqsan.
+Bence de.|Men ham shunday fikrdaman.
+Ne oldu?|Nima boʻldi?
+Önemli değil.|Muhim emas.
+Bir dakika, lütfen.|Bir daqiqa, iltimos.
+Yolumu kaybettim.|Yoʻlimni yoʻqotib qoʻydim.
+Hesabı alabilir miyim?|Hisobni olsam boʻladimi?
+Kredi kartı geçiyor mu?|Kredit karta oʻtadimi?
+Bugün hava nasıl?|Bugun havo qanday?
+Görüşmek üzere!|Koʻrishguncha!
+Sana yardım edeyim.|Senga yordam beray.
+Ne zaman buluşalım?|Qachon uchrashamiz?
+Telefon numaranı alabilir miyim?|Telefon raqamingni olsam boʻladimi?
+Seninle tanıştığıma çok sevindim.|Sen bilan tanishganimdan juda xursandman.
+Türk yemeklerini çok seviyorum.|Turk taomlarini juda yaxshi koʻraman.
+Bu benim ilk Türkiye seyahatim.|Bu mening Turkiyaga birinchi safarim.
+Her gün yeni bir şey öğreniyorum.|Har kuni yangi narsa oʻrganyapman.
+Hata yapmaktan korkma.|Xato qilishdan qoʻrqma.
+Yavaş yavaş öğreneceğim.|Asta-sekin oʻrganib olaman.
+Türkçe ile Özbekçe kardeş dillerdir.|Turk tili bilan oʻzbek tili qardosh tillardir.

@@ -1,0 +1,153 @@
+# Har qator: dars raqami|turkcha|oʻzbekcha
+76|Herkes eşit haklara sahip.|Hamma teng huquqlarga ega.
+76|Bu benzersiz bir fırsat.|Bu betakror imkoniyat.
+76|Sıradan bir gün geçirdim.|Oddiy bir kunni oʻtkazdim.
+76|Haber çok şaşırtıcıydı.|Xabar juda hayratlanarli edi.
+76|Bu kitap çok ilginç.|Bu kitob juda qiziqarli.
+76|Film çok sıkıcıydı, uyudum.|Film juda zerikarli edi, uxlab qoldim.
+76|Parti çok eğlenceliydi.|Bazm juda qiziqarli oʻtdi.
+76|Ne garip bir adam!|Qanday gʻalati odam!
+76|Tuhaf bir ses duydum.|Gʻalati ovoz eshitdim.
+76|Korkunç bir kaza oldu.|Dahshatli avariya boʻldi.
+76|Konser müthişti!|Konsert zoʻr boʻldi!
+76|Hava berbat.|Havo juda yomon.
+76|Gerekli belgeleri getirdin mi?|Kerakli hujjatlarni olib keldingmi?
+76|Bu çanta çok kullanışlı.|Bu sumka juda qulay.
+76|Bu soru çok karmaşık.|Bu savol juda murakkab.
+76|Cevabı basit ve net.|Javobi oddiy va aniq.
+77|Bu ayakkabının boyutu ne?|Bu poyabzalning oʻlchami qancha?
+77|Masanın uzunluğu iki metre.|Stolning uzunligi ikki metr.
+77|Binanın yüksekliği yüz metre.|Binoning balandligi yuz metr.
+77|Bavulun ağırlığı yirmi kilo.|Chamadonning ogʻirligi yigirma kilo.
+77|İki şehir arasındaki mesafe ne kadar?|Ikki shahar orasidagi masofa qancha?
+77|Arabanın hızı çok yüksek.|Mashinaning tezligi juda baland.
+77|Hangi yöne gidiyoruz?|Qaysi tomonga ketyapmiz?
+77|Rüzgar kuzeyden esiyor.|Shamol shimoldan esyapti.
+77|Güneş doğudan doğar, batıdan batar.|Quyosh sharqdan chiqib, gʻarbdan botadi.
+77|Antalya Türkiye'nin güneyinde.|Antaliya Turkiyaning janubida.
+77|Yolun kenarında bekle.|Yoʻl chekkasida kut.
+77|Dev bir ağaç gördük.|Ulkan daraxt koʻrdik.
+77|Minik bir kedi buldum.|Mitti mushukcha topdim.
+77|Kocaman bir pasta yaptık.|Kattakon tort qildik.
+77|Bu alanda çok deneyimli.|Bu sohada juda tajribali.
+78|Bu lokantada ev yemekleri var.|Bu oshxonada uy taomlari bor.
+78|Bir porsiyon pilav lütfen.|Bir porsiya palov, iltimos.
+78|Eti çiğ yeme.|Goʻshtni xom yema.
+78|Kızarmış tavuk severim.|Qovurilgan tovuqni yaxshi koʻraman.
+78|Haşlanmış yumurta sağlıklıdır.|Qaynatilgan tuxum foydali.
+78|Akşam ızgara balık yedik.|Kechqurun grilda pishirilgan baliq yedik.
+78|Çorba biraz tuzlu.|Shoʻrva biroz shoʻr.
+78|Limon çok ekşi.|Limon juda nordon.
+78|Yağlı yemekleri sevmem.|Yogʻli ovqatni yoqtirmayman.
+78|Çocuklar için atıştırmalık aldım.|Bolalar uchun gazak oldim.
+78|Kız kardeşim vejetaryen.|Singlim vegetarian.
+78|Türk mantısı küçük ve lezzetlidir.|Turk mantisi kichkina va mazali.
+78|Lahmacun ve ayran sipariş ettik.|Lahmajun va ayron buyurtma qildik.
+78|Baklava çok tatlı.|Pahlava juda shirin.
+78|Sabah simit ve çay aldım.|Ertalab simit va choy oldim.
+78|İstanbul'dan lokum getirdim.|Istanbuldan lokum olib keldim.
+79|Bu kumaş çok yumuşak.|Bu mato juda yumshoq.
+79|Kışın yün kazak giyerim.|Qishda jun sviter kiyaman.
+79|Gömleğin düğmesi düştü.|Koʻylakning tugmasi tushib ketdi.
+79|Fermuar bozuk.|Zamok buzilgan.
+79|Kemerini tak.|Kamaringni taq.
+79|Düğünde takım elbise ve kravat giydim.|Toʻyda kostyum va galstuk kiydim.
+79|Evde pijama ve terlik giyerim.|Uyda pijama va shippak kiyaman.
+79|Kışın bot giyiyoruz.|Qishda etik kiyamiz.
+79|Annem bana altın bir kolye aldı.|Onam menga oltin marjon olib berdi.
+79|Bu küpeler çok güzel.|Bu isirgalar juda chiroyli.
+79|Pantolon bana dar geldi.|Shim menga tor keldi.
+79|Bu gömlek bana bol.|Bu koʻylak menga keng.
+79|Deneme kabini nerede?|Kiyim almashtirish xonasi qayerda?
+79|Bugün çok şıksın!|Bugun juda chiroyli kiyinibsan!
+79|Boynuna bir eşarp bağladı.|Boʻyniga roʻmol bogʻladi.
+80|Her gün antrenman yapıyorum.|Har kuni mashgʻulot qilaman.
+80|Antrenörümüz çok sert.|Murabbiyimiz juda qattiqqoʻl.
+80|O çok iyi bir futbol oyuncusu.|U juda yaxshi futbolchi.
+80|Taraftarlar stadyumu doldurdu.|Muxlislar stadionni toʻldirdi.
+80|Oyuncular sahaya çıktı.|Oʻyinchilar maydonga chiqdi.
+80|İlk golü kim attı?|Birinchi golni kim urdi?
+80|Maç berabere bitti.|Oʻyin durang bilan tugadi.
+80|Takımımız iki sıfır yenildi.|Jamoamiz ikki-nol hisobida magʻlub boʻldi.
+80|Şampiyon olduk!|Chempion boʻldik!
+80|Altın madalya kazandı.|Oltin medal yutdi.
+80|Özbek güreşi çok meşhur.|Oʻzbek kurashi juda mashhur.
+80|Dedem satranç oynamayı sever.|Bobom shaxmat oʻynashni yaxshi koʻradi.
+80|Akşam spor salonuna gidiyorum.|Kechqurun sport zaliga boraman.
+80|Hafta sonu yürüyüşe çıkalım.|Dam olish kunlari sayrga chiqaylik.
+80|Kız kardeşim voleybol oynuyor.|Singlim voleybol oʻynaydi.
+81|Hükümet yeni bir karar aldı.|Hukumat yangi qaror qabul qildi.
+81|Cumhurbaşkanı halka konuştu.|Prezident xalqqa murojaat qildi.
+81|Eğitim bakanı okulu ziyaret etti.|Taʼlim vaziri maktabga tashrif buyurdi.
+81|Meclis yeni bir yasa kabul etti.|Majlis yangi qonun qabul qildi.
+81|Seçim pazar günü yapılacak.|Saylov yakshanba kuni boʻladi.
+81|Herkes oy vermeli.|Hamma ovoz berishi kerak.
+81|Kanunlar herkes için aynı.|Qonunlar hamma uchun bir xil.
+81|Mahkeme kararını verdi.|Sud oʻz qarorini chiqardi.
+81|Hakim çok adil biri.|Sudya juda adolatli inson.
+81|Hırsızlık bir suçtur.|Oʻgʻrilik jinoyatdir.
+81|Hızlı gittiği için ceza aldı.|Tez yurgani uchun jarima oldi.
+81|Ağabeyim askerde.|Akam armiyada.
+81|Vatanımızı çok seviyoruz.|Vatanimizni juda yaxshi koʻramiz.
+81|Bayrak rüzgarda dalgalanıyor.|Bayroq shamolda hilpirayapti.
+81|Özgürlük ve adalet çok önemli.|Erkinlik va adolat juda muhim.
+82|Bilim hayatımızı kolaylaştırıyor.|Fan hayotimizni osonlashtiryapti.
+82|O ünlü bir bilim insanı.|U mashhur olim.
+82|Bu konuda yeni bir araştırma yaptılar.|Bu mavzuda yangi tadqiqot oʻtkazishdi.
+82|Laboratuvarda deney yapıyoruz.|Laboratoriyada tajriba oʻtkazyapmiz.
+82|Bu keşif dünyayı değiştirdi.|Bu kashfiyot dunyoni oʻzgartirdi.
+82|Telefon büyük bir icattır.|Telefon katta ixtiro.
+82|Matematik en sevdiğim ders.|Matematika eng yaxshi koʻrgan fanim.
+82|Fizik ve kimya zor dersler.|Fizika va kimyo qiyin fanlar.
+82|Coğrafyada haritaları öğreniyoruz.|Geografiyada xaritalarni oʻrganyapmiz.
+82|Türk edebiyatını okumak istiyorum.|Turk adabiyotini oʻqimoqchiman.
+82|Profesör bir makale yazdı.|Professor maqola yozdi.
+82|Bu bilginin kaynağı ne?|Bu maʼlumotning manbasi nima?
+82|Uluğbek büyük bir bilim insanıydı.|Ulugʻbek buyuk olim edi.
+82|Bilimsel bir dergi okuyorum.|Ilmiy jurnal oʻqiyapman.
+83|Sanat hayatı güzelleştirir.|Sanʼat hayotni goʻzal qiladi.
+83|Bu eser çok ünlü.|Bu asar juda mashhur.
+83|Orhan Pamuk'un romanını okudum.|Orhan Pamukning romanini oʻqidim.
+83|Navoi büyük bir şairdir.|Navoiy buyuk shoirdir.
+83|Bu şiiri ezberledim.|Bu sheʼrni yodladim.
+83|Ninem bana masal anlatırdı.|Buvim menga ertak aytib berardi.
+83|Ressam bir manzara resmi yaptı.|Rassom manzara rasmini chizdi.
+83|Müzede eski heykeller var.|Muzeyda qadimiy haykallar bor.
+83|Yeni bir resim sergisi açıldı.|Yangi rasm koʻrgazmasi ochildi.
+83|Yönetmen yeni bir film çekiyor.|Rejissor yangi film suratga olyapti.
+83|Aktör sahneye çıktı.|Aktyor sahnaga chiqdi.
+83|Seyirciler çok alkışladı.|Tomoshabinlar qattiq qarsak chaldi.
+83|Hangi çalgıyı çalıyorsun?|Qaysi cholgʻu asbobini chalasan?
+83|Bu Türk dizisini izliyor musun?|Bu turk serialini koʻryapsanmi?
+83|Doğa hakkında bir belgesel izledik.|Tabiat haqida hujjatli film koʻrdik.
+83|Çocuklar şarkı söylüyor.|Bolalar qoʻshiq aytyapti.
+84|Babam her sabah gazete okur.|Otam har ertalab gazeta oʻqiydi.
+84|Annem moda dergisi aldı.|Onam moda jurnali oldi.
+84|Muhabir olay yerinde.|Muxbir voqea joyida.
+84|Gazeteci bakanla röportaj yaptı.|Jurnalist vazir bilan intervyu qildi.
+84|Maç canlı yayında.|Oʻyin jonli efirda.
+84|Bu kanalda iyi programlar var.|Bu kanalda yaxshi dasturlar bor.
+84|Televizyonda çok reklam var.|Televizorda reklama juda koʻp.
+84|Gazetenin manşeti ne?|Gazetaning bosh sarlavhasi nima?
+84|Okulda bir duyuru var.|Maktabda eʼlon bor.
+84|Gazeteye iş ilanı verdik.|Gazetaga ish eʼloni berdik.
+84|Bu iddia doğru değil.|Bu daʼvo toʻgʻri emas.
+84|Yorumunuz için teşekkürler.|Izohingiz uchun rahmat.
+84|Eleştiriye açık olmalıyız.|Tanqidga ochiq boʻlishimiz kerak.
+84|Bu kitabın çok okuyucusu var.|Bu kitobning oʻquvchilari koʻp.
+84|Yazar yeni kitabını yayınladı.|Yozuvchi yangi kitobini nashr qildi.
+85|Ne yazık ki gelemiyorum.|Afsuski, kela olmayman.
+85|Teşekkürler! — Bir şey değil.|Rahmat! — Arzimaydi.
+85|Yarın gelsem olur mu? — Olur.|Ertaga kelsam boʻladimi? — Mayli.
+85|Burada sigara içmek olmaz.|Bu yerda chekish mumkin emas.
+85|Tabii ki yardım ederim.|Albatta yordam beraman.
+85|Aynen öyle!|Xuddi shunday!
+85|Haklısın, ben yanıldım.|Haqsan, men adashdim.
+85|Ne güzel bir haber!|Qanday yaxshi xabar!
+85|Hapşu! — Çok yaşa! — Sen de gör!|Apchxi! — Salomat boʻl! — Sen ham!
+85|Başın sağ olsun, deden çok iyi bir insandı.|Bosh sogʻligʻi tilayman, bobong juda yaxshi inson edi.
+85|Oğlun gelmiş, gözün aydın!|Oʻgʻling kelibdi, koʻzing yorugʻ!
+85|Yeni eviniz hayırlı olsun!|Yangi uyingiz muborak boʻlsin!
+85|İyi yolculuklar, kendine iyi bak.|Oq yoʻl, oʻzingga ehtiyot boʻl.
+85|Merak etme, her şey yolunda.|Xavotir olma, hammasi joyida.
+85|Boş ver, önemli değil.|Qoʻy, muhim emas.

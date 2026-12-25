@@ -1,0 +1,294 @@
+# 37-dars: feʼllar 3
+düşünmek|oʻylamoq|v
+inanmak|ishonmoq|v
+sanmak|deb oʻylamoq|v
+sormak|soʻramoq|v
+cevap vermek|javob bermoq|v
+anlatmak|tushuntirmoq, aytib bermoq|v
+göstermek|koʻrsatmoq|v
+yardım etmek|yordam bermoq|v
+denemek|sinab koʻrmoq|v
+karar vermek|qaror qilmoq|v
+seçmek|tanlamoq|v
+değiştirmek|oʻzgartirmoq|v
+değişmek|oʻzgarmoq|v
+kullanmak|foydalanmoq|v
+tanımak|tanimoq|v
+benzemek|oʻxshamoq|v
+bırakmak|qoldirmoq; tashlamoq|v
+taşımak|tashimoq|v
+tutmak|ushlamoq|v
+çekmek|tortmoq|v
+# 38-dars: feʼllar 4
+düşmek|yiqilmoq, tushmoq|v
+atmak|otmoq, tashlamoq|v
+kesmek|kesmoq|v
+kırmak|sindirmoq|v
+kırılmak|sinmoq|v
+yapılmak|qilinmoq|v
+bulunmak|topilmoq; boʻlmoq|v
+geçmek|oʻtmoq|v
+ulaşmak|yetmoq, yetib bormoq|v
+varmak|yetib bormoq|v
+gülümsemek|jilmaymoq|v
+izlemek|tomosha qilmoq; kuzatmoq|v
+seyretmek|tomosha qilmoq|v
+yanmak|yonmoq|v
+kaçmak|qochmoq|v
+saklamak|saqlamoq; yashirmoq|v
+korumak|himoya qilmoq|v
+durmak|toʻxtamoq|v
+devam etmek|davom etmoq|v
+bitirmek|tugatmoq|v
+# 39-dars: uy-roʻzgʻor buyumlari
+eşya|buyum, narsa|n
+buzdolabı|muzlatkich|n
+fırın|pech, duxovka|n
+ütü|dazmol|n
+çamaşır makinesi|kir yuvish mashinasi|n
+süpürge|supurgi; changyutgich|n
+yastık|yostiq|n
+battaniye|adyol|n
+havlu|sochiq|n
+sabun|sabun|n
+diş fırçası|tish choʻtkasi|n
+tencere|qozon, kastryulka|n
+tava|tova|n
+çaydanlık|choynak|n
+kutu|quti|n
+şişe|shisha, butilka|n
+poşet|paket, xalta|n
+çöp|axlat|n
+priz|rozetka|n
+perde|parda|n
+# 40-dars: shahar xizmatlari
+postane|pochta|n
+mektup|xat|n
+paket|posilka, paket|n
+adres|manzil|n
+polis karakolu|politsiya boʻlimi|n
+belediye|hokimiyat (shahar)|n
+kütüphane|kutubxona|n
+alışveriş merkezi|savdo markazi|n
+fırıncı|novvoy|n
+kuaför|sartarosh|n
+berber|sartarosh (erkaklar)|n
+benzinlik|yoqilgʻi quyish shoxobchasi|n
+otopark|avtoturargoh|n
+trafik|tirbandlik, harakat|n
+trafik ışığı|svetofor|n
+yaya|piyoda|n
+kaldırım|trotuar|n
+merkez|markaz|n
+semt|tuman, mahalla|n
+kuyruk|navbat; dum|n
+# 41-dars: vaqt ifodalari
+şu an|hozirgi paytda|d
+o zaman|oʻshanda; unda|d
+bu sabah|bugun ertalab|d
+bu akşam|bugun kechqurun|d
+her gün|har kuni|d
+genellikle|odatda|d
+sık sık|tez-tez|d
+nadiren|kamdan-kam|d
+hiçbir zaman|hech qachon|d
+bir gün|bir kuni|d
+sonunda|oxiri, nihoyat|d
+başında|boshida|d
+hâlâ|hali ham|d
+şimdiden|hozirdanoq|d
+yakında|tez orada|d
+az önce|hozirgina|d
+uzun zaman|uzoq vaqt|d
+süre|muddat|n
+an|lahza, on|n
+dönem|davr|n
+# 42-dars: miqdor va oʻlchov
+yarısı|yarmi|n
+çift|juft|n
+parça|boʻlak|n
+miktar|miqdor|n
+metre|metr|n
+kilometre|kilometr|n
+litre|litr|n
+gram|gramm|n
+ölçü|oʻlchov|n
+ölçmek|oʻlchamoq|v
+artmak|oshmoq, koʻpaymoq|v
+azalmak|kamaymoq|v
+toplam|jami|n
+hepsi|hammasi|p
+hiçbiri|hech biri|p
+birçok|koʻplab|a
+yeterli|yetarli|a
+eksik|kam, yetishmaydigan|a
+fazladan|qoʻshimcha|a
+milyon|million|n
+# 43-dars: madaniyat va din
+kültür|madaniyat|n
+gelenek|anʼana|n
+din|din|n
+dua|duo|n
+namaz|namoz|n
+oruç|roʻza|n
+Ramazan|Ramazon|n
+Kurban Bayramı|Qurbon hayit|n
+düğün|toʻy|n
+nişan|unashtiruv|n
+misafir|mehmon|n
+davet|taklif|n
+davet etmek|taklif qilmoq|v
+kutlamak|tabriklamoq|v
+tebrik ederim|tabriklayman|x
+ezan|azon|n
+millet|millat|n
+halk|xalq|n
+Türk|turk|n
+Özbek|oʻzbek|n
+# 44-dars: davlatlar va tillar
+Türkiye|Turkiya|n
+Özbekistan|Oʻzbekiston|n
+Türkçe|turk tili|n
+Özbekçe|oʻzbek tili|n
+İngilizce|ingliz tili|n
+Rusça|rus tili|n
+Arapça|arab tili|n
+Almanya|Germaniya|n
+Rusya|Rossiya|n
+Amerika|Amerika|n
+İstanbul|Istanbul|n
+Ankara|Anqara|n
+Taşkent|Toshkent|n
+Semerkant|Samarqand|n
+başkent|poytaxt|n
+sınır|chegara|n
+devlet|davlat|n
+vatandaş|fuqaro|n
+yabancı dil|chet tili|n
+çevirmek|tarjima qilmoq; aylantirmoq|v
+# 45-dars: shakl, material, sifat 3
+şekil|shakl|n
+yuvarlak|yumaloq|a
+kare|kvadrat|n
+demir|temir|n
+altın|oltin|n
+gümüş|kumush|n
+cam|shisha (oyna)|n
+kağıt|qogʻoz|n
+plastik|plastik|n
+ahşap|yogʻoch|a
+pamuk|paxta|n
+ipek|ipak|n
+yumuşak|yumshoq|a
+sert|qattiq|a
+keskin|oʻtkir|a
+düzgün|tekis; toʻgʻri|a
+eğri|egri|a
+derin|chuqur|a
+sığ|sayoz|a
+taze|yangi, toza (mahsulot)|a
+# 46-dars: muloqot iboralari
+özür dilerim|kechirasiz|x
+affedersiniz|kechirasiz (murojaat)|x
+pardon|kechirasiz|x
+rica ederim|arzimaydi|x
+görüşürüz|koʻrishguncha|x
+hoşça kal|xayr (qoluvchiga)|x
+güle güle|xayr (ketuvchiga)|x
+iyi geceler|xayrli tun|x
+iyi günler|xayrli kun|x
+kolay gelsin|ishingizga omad|x
+buyurun|marhamat|x
+peki|xoʻp, mayli|x
+tabii|albatta|d
+maalesef|afsuski|d
+inşallah|inshoolloh|x
+maşallah|mashaolloh|x
+hadi|qani, ketdik|x
+aferin|barakalla|x
+anladım|tushundim|x
+bilmiyorum|bilmayman|x
+# 47-dars: ish va pul
+çalışan|xodim|n
+işsiz|ishsiz|a
+iş bulmak|ish topmoq|v
+başvuru|ariza|n
+toplantı|yigʻilish|n
+proje|loyiha|n
+görev|vazifa|n
+plan|reja|n
+vergi|soliq|n
+kredi kartı|kredit karta|n
+nakit|naqd|n
+borç|qarz|n
+fatura|hisob-faktura, kvitansiya|n
+kira|ijara|n
+kiralamak|ijaraga olmoq|v
+harcamak|sarflamoq|v
+biriktirmek|jamgʻarmoq|v
+ekonomi|iqtisod|n
+ticaret|savdo|n
+pazarlık|savdolashish|n
+# 48-dars: feʼllar 5
+sağlamak|taʼminlamoq|v
+oluşmak|shakllanmoq|v
+kurmak|qurmoq|v
+yetişmek|ulgurmoq; oʻsmoq|v
+büyümek|oʻsmoq, katta boʻlmoq|v
+ölmek|oʻlmoq|v
+öldürmek|oʻldirmoq|v
+izin vermek|ruxsat bermoq|v
+söz vermek|vaʼda bermoq|v
+kontrol etmek|tekshirmoq|v
+hazır|tayyor|a
+acele etmek|shoshilmoq|v
+geç kalmak|kechikmoq|v
+evlenmek|uylanmoq, turmushga chiqmoq|v
+taşınmak|koʻchmoq|v
+şaşırmak|hayron boʻlmoq|v
+utanmak|uyalmoq|v
+merak etmek|qiziqmoq|v
+ilgilenmek|qiziqmoq; gʻamxoʻrlik qilmoq|v
+tanıştırmak|tanishtirmoq|v
+# 49-dars: asosiy otlar
+hayat|hayot|n
+ölüm|oʻlim|n
+durum|holat, vaziyat|n
+fikir|fikr|n
+düşünce|oʻy, fikr|n
+konu|mavzu|n
+sorun|muammo|n
+çözüm|yechim|n
+neden olmak|sabab boʻlmoq|v
+sebep|sabab|n
+sonuç|natija|n
+amaç|maqsad|n
+yardım|yordam|n
+hata|xato|n
+şans|omad, imkoniyat|n
+fırsat|imkoniyat|n
+haklı|haq (toʻgʻri)|a
+hak|huquq; haq|n
+kural|qoida|n
+örnek|misol, namuna|n
+# 50-dars: yakunlovchi asosiy soʻzlar
+olarak|sifatida|r
+arasında|orasida|r
+hakkında|haqida|r
+yerine|oʻrniga|r
+rağmen|qaramay|r
+beri|-dan beri|r
+boyunca|davomida|r
+karşın|qaramasdan|r
+dolayı|tufayli|r
+sayesinde|sharofati bilan|r
+birlikte|birga|d
+beraber|birga|d
+yalnız|yolgʻiz; faqat|a
+ayrıca|bundan tashqari|d
+özellikle|ayniqsa|d
+yani|yaʼni|c
+mesela|masalan|d
+örneğin|masalan|d
+kesinlikle|aniq, albatta|d
+galiba|shekilli|d
