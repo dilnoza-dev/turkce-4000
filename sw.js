@@ -1,5 +1,5 @@
 // Avtomatik yaratilgan: node manba/ilova.js. Qoʻlda tahrir qilmang.
-const CORE = 'turkce4000-core-0b14699c2a';
+const CORE = 'turkce4000-core-59d534776f';
 const AUDIO = 'turkce4000-audio-2ed5e01e67';
 // Telefon xotirasini band qilmaslik uchun faqat oxirgi eshitilgan shuncha ovoz fayli saqlanadi (bir necha MB).
 const AUDIO_KEEP = 16;

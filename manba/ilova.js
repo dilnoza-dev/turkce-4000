@@ -8,6 +8,7 @@ const crypto = require('crypto');
 const dir = __dirname;
 const root = path.join(dir, '..');
 const read = f => fs.readFileSync(path.join(root, f));
+const { INSTALL_CSS, INSTALL_JS } = require('../server/ornatish.js'); // ruxsat sahifalari bilan bir xil oʻrnatish yordamchisi
 const sha = buf => crypto.createHash('sha1').update(buf).digest('hex');
 
 const page = fs.readFileSync(path.join(dir, 'sahifa.html'), 'utf8');
@@ -49,24 +50,16 @@ img { max-width: 100%; }
   background: #8B5CF6; color: #fff; font: 700 15px/1 system-ui, sans-serif; box-shadow: 0 6px 20px rgba(0,0,0,.45);
 }
 </style>
+<style>${INSTALL_CSS}</style>
 </head>
 <body>
 ${body}
-<button class="install-btn" id="installBtn" type="button" hidden>⬇ Ilovani oʻrnatish</button>
 <button class="install-btn" id="updateBtn" type="button" hidden>⟳ Yangi versiya tayyor · Yangilash</button>
 <script>
 (() => {
   // App version ${version}
-  let deferred = null;
-  const btn = document.getElementById('installBtn');
-  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; btn.hidden = false; });
-  btn.addEventListener('click', async () => {
-    if (!deferred) return;
-    deferred.prompt();
-    try { await deferred.userChoice; } catch (e) { /* ignore */ }
-    deferred = null; btn.hidden = true;
-  });
-  window.addEventListener('appinstalled', () => { btn.hidden = true; });
+  // Oʻrnatish taklifi (Android tugmasi, iPhone yoʻriqnomasi, Telegram ichki brauzeri): server/ornatish.js
+  if (!window.claude) (${INSTALL_JS})(false);
   // Yangilanishlar: ilova har ochilganda (fondan qaytganda ham) yangi versiyani tekshiradi.
   // Yangi versiya oʻrnatilsa: bosh sahifada boʻlsa darhol yangilanadi, aks holda «Yangilash» tugmasi chiqadi.
   if ('serviceWorker' in navigator) window.addEventListener('load', () => {

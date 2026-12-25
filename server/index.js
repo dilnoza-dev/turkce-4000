@@ -1,3 +1,4 @@
+import { INSTALL_CSS, INSTALL_JS } from './ornatish.js';
 // Türkçe 4000 — kirish nazorati va AI proksi (QORALAMA).
 // Oqim: odam saytni ochadi → ismini yozib ruxsat soʻraydi → egasi /admin da tasdiqlaydi
 // → shu qurilma (cookie) ilovani ochadi. Havolani boshqaga bersa ham, u yana ruxsat soʻrashi kerak.
@@ -6,7 +7,8 @@ const COOKIE = 'tk';
 const enc = new TextEncoder();
 
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
-const html = (b, s = 200) => new Response(page(b), { status: s, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
+const html = (b, s = 200, gate = true) => new Response(page(b, gate), { status: s, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
+const ahtml = (b, s = 200) => html(b, s, false); // admin sahifalarida oʻrnatish taklifi yoʻq
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const today = () => new Date().toISOString().slice(0, 10);
 
@@ -42,6 +44,8 @@ export default {
     const p = url.pathname;
 
     if (p.startsWith('/admin')) return admin(req, env, url);
+    // Oʻrnatish uchun kerakli fayllar ruxsatsiz ham beriladi (dars fayllari emas)
+    if (p === '/manifest.webmanifest' || p.startsWith('/icons/')) return env.ASSETS.fetch(req);
 
     const t = cookie(req, COOKIE);
     const dev = await getDev(env, t);
@@ -61,6 +65,9 @@ export default {
 
     if (!dev || dev.status !== 'ok') {
       if (p.startsWith('/api/')) return json({ error: 'ruxsat yoʻq' }, 403);
+      // Sahifa boʻlmagan soʻrovlar (soʻz fayllari va h.k.) — 401, ilova keshiga notoʻgʻri narsa tushmasin
+      const nav = req.headers.get('sec-fetch-mode') === 'navigate' || (req.headers.get('accept') || '').includes('text/html');
+      if (!nav) return json({ error: 'ruxsat yoʻq' }, 401);
       if (!dev) return html(askForm(t ? 'Bu qurilma roʻyxatda topilmadi. Qaytadan ruxsat soʻrang. (kod: T1)' : ''));
       if (dev.status === 'pending') return withCookie(html(waitPage(dev.name)), setCookie(COOKIE, t, 365));
       return html('<h1>Ruxsat berilmadi</h1><p>Ilova egasi bilan bogʻlaning.</p>', 403);
@@ -99,16 +106,16 @@ async function ai(req, env, t, dev) {
 }
 
 async function admin(req, env, url) {
-  if (!env.ADMIN_PASSWORD || String(env.ADMIN_PASSWORD).length < 8) return html('<h1>Boshqaruv yopiq</h1><p>Cloudflare sozlamalarida ADMIN_PASSWORD (kamida 8 belgi) maxfiy qiymatini kiriting.</p>', 503);
+  if (!env.ADMIN_PASSWORD || String(env.ADMIN_PASSWORD).length < 8) return ahtml('<h1>Boshqaruv yopiq</h1><p>Cloudflare sozlamalarida ADMIN_PASSWORD (kamida 8 belgi) maxfiy qiymatini kiriting.</p>', 503);
   const ok = await same(cookie(req, 'adm'), await adminToken(env));
   if (req.method === 'POST' && url.pathname === '/admin/kirish') {
     const f = await req.formData();
-    if (!(await same(f.get('pw'), env.ADMIN_PASSWORD))) return html(loginForm('Parol notoʻgʻri.'), 403);
+    if (!(await same(f.get('pw'), env.ADMIN_PASSWORD))) return ahtml(loginForm('Parol notoʻgʻri.'), 403);
     return new Response(null, { status: 303, headers: { location: '/admin', 'set-cookie': setCookie('adm', await adminToken(env), 30) } });
   }
-  if (!ok) return html(loginForm());
+  if (!ok) return ahtml(loginForm());
   if (req.method === 'POST' && url.pathname === '/admin/holat') {
-    const o = req.headers.get('origin'); if (o && o !== url.origin) return html('<h1>Ruxsat yoʻq</h1>', 403);
+    const o = req.headers.get('origin'); if (o && o !== url.origin) return ahtml('<h1>Ruxsat yoʻq</h1>', 403);
     const f = await req.formData();
     const t = String(f.get('t') || ''), s = String(f.get('s') || '');
     const d = await getDev(env, t);
@@ -132,7 +139,7 @@ async function admin(req, env, url) {
   rows.sort((a, b) => a.o - b.o || b.at - a.at);
   const usage = +(await env.ACCESS.get(`use:${today()}`) || 0);
   const m = url.searchParams.get('m');
-  return html(`<h1>Ruxsatlar</h1>${m ? `<p class="ok">${esc(m)}</p>` : ''}<p>Bugun jami AI tekshiruvlari: <b>${usage}</b></p><table><tr><th>Kim</th><th>Holat</th><th>Bugun</th><th></th></tr>${rows.map(r => r.h).join('') || '<tr><td colspan=4>Hali soʻrov yoʻq</td></tr>'}</table>`);
+  return ahtml(`<h1>Ruxsatlar</h1>${m ? `<p class="ok">${esc(m)}</p>` : ''}<p>Bugun jami AI tekshiruvlari: <b>${usage}</b></p><table><tr><th>Kim</th><th>Holat</th><th>Bugun</th><th></th></tr>${rows.map(r => r.h).join('') || '<tr><td colspan=4>Hali soʻrov yoʻq</td></tr>'}</table>`);
 }
 async function adminToken(env) { // paroldan hosil qilingan, parolni oʻzgartirsangiz eski kirishlar bekor boʻladi
   const h = await crypto.subtle.digest('SHA-256', enc.encode('adm:' + (env.ADMIN_PASSWORD || '')));
@@ -156,5 +163,6 @@ document.getElementById('b').onclick=chk;
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)chk()});
 tm=setTimeout(chk,d)})()</script>`;
 const loginForm = (err = '') => `<h1>Boshqaruv</h1>${err ? `<p class="e">${err}</p>` : ''}<form method="post" action="/admin/kirish"><input type="password" name="pw" placeholder="Parol" required><button>Kirish</button></form>`;
-const page = b => `<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Türkçe 4000</title>
-<style>body{font:16px system-ui,sans-serif;background:#FBF6EF;color:#1C1F24;max-width:640px;margin:0 auto;padding:24px}h1{color:#6D1A2A}input,button{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid #EADCCD;margin:4px 0;width:100%;box-sizing:border-box}button{background:#7E1F30;color:#fff;border:0}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #EADCCD;text-align:left;vertical-align:top}td.b form{display:inline}td.b button{width:auto;padding:6px 10px;margin:2px}.e{color:#BE123C}.ok{background:#E7F3EA;color:#1F6B3A;padding:10px 12px;border-radius:10px}.mut{color:#6B6F76}.st{white-space:nowrap;font-weight:600}.st.y{color:#1F6B3A}.st.w{color:#A16207}.st.n{color:#BE123C}button.g{background:#fff;color:#7E1F30;border:1px solid #EADCCD}</style></head><body>${b}</body></html>`;
+const page = (b, gate = true) => `<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Türkçe 4000</title>
+${gate ? `<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#6D1A2A"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Türkçe"><style>${INSTALL_CSS}</style>` : ''}
+<style>body{font:16px system-ui,sans-serif;background:#FBF6EF;color:#1C1F24;max-width:640px;margin:0 auto;padding:24px}h1{color:#6D1A2A}input,button{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid #EADCCD;margin:4px 0;width:100%;box-sizing:border-box}button{background:#7E1F30;color:#fff;border:0}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #EADCCD;text-align:left;vertical-align:top}td.b form{display:inline}td.b button{width:auto;padding:6px 10px;margin:2px}.e{color:#BE123C}.ok{background:#E7F3EA;color:#1F6B3A;padding:10px 12px;border-radius:10px}.mut{color:#6B6F76}.st{white-space:nowrap;font-weight:600}.st.y{color:#1F6B3A}.st.w{color:#A16207}.st.n{color:#BE123C}button.g{background:#fff;color:#7E1F30;border:1px solid #EADCCD}</style></head><body>${b}${gate ? `<div id="insBox"></div><script>${INSTALL_JS}(true)</script>` : ''}</body></html>`;
