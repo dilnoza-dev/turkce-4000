@@ -1,6 +1,8 @@
 // Türkçe 4000 — Cloudflare Worker: ruxsat tizimi + ilova fayllari + AI tahlili
 {
   "name": "turkce-4000",
+  "workers_dev": true,
+  "preview_urls": false,
   "main": "server/index.js",
   "compatibility_date": "2026-12-01",
   // Ilova fayllari shu papkadan beriladi, lekin har bir soʻrov avval Worker orqali oʻtadi.
