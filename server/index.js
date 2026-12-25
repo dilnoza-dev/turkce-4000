@@ -15,7 +15,11 @@ function cookie(req, name) {
   return m ? decodeURIComponent(m[1]) : null;
 }
 function setCookie(name, val, days) {
-  return `${name}=${encodeURIComponent(val)}; Path=/; Max-Age=${days * 86400}; HttpOnly; Secure; SameSite=Strict`;
+  return `${name}=${encodeURIComponent(val)}; Path=/; Max-Age=${days * 86400}; HttpOnly; Secure; SameSite=Lax`;
+}
+// Lax: boshqa saytdagi havoladan (Telegram, chat) ochilganda ham cookie yuboriladi; begona saytdan POST yuborilmaydi.
+function withCookie(res, c) {
+  const r = new Response(res.body, res); r.headers.append('set-cookie', c); return r;
 }
 function token() {
   const b = crypto.getRandomValues(new Uint8Array(24));
@@ -53,19 +57,21 @@ export default {
     }
 
     // Kutish sahifasi shu yerdan holatni soʻraydi (sahifa oʻzi yangilanadi)
-    if (p === '/holat') return json({ status: dev ? dev.status : 'none' });
+    if (p === '/holat') return dev ? withCookie(json({ status: dev.status }), setCookie(COOKIE, t, 365)) : json({ status: 'none' });
 
     if (!dev || dev.status !== 'ok') {
       if (p.startsWith('/api/')) return json({ error: 'ruxsat yoʻq' }, 403);
       if (!dev) return html(askForm());
-      if (dev.status === 'pending') return html(waitPage(dev.name));
+      if (dev.status === 'pending') return withCookie(html(waitPage(dev.name)), setCookie(COOKIE, t, 365));
       return html('<h1>Ruxsat berilmadi</h1><p>Ilova egasi bilan bogʻlaning.</p>', 403);
     }
 
     if (p === '/api/ping') return json({ ok: true, ai: !!env.GEMINI_KEY });
     if (p === '/api/ai' && req.method === 'POST') return ai(req, env, t, dev);
 
-    return env.ASSETS.fetch(req); // ruxsati bor qurilma — ilova fayllari
+    const res = await env.ASSETS.fetch(req); // ruxsati bor qurilma — ilova fayllari
+    // Sahifa ochilganda cookie yangilanadi (eski Strict cookie Lax ga oʻtadi, muddati uzayadi)
+    return (res.headers.get('content-type') || '').includes('text/html') ? withCookie(res, setCookie(COOKIE, t, 365)) : res;
   }
 };
 
@@ -102,6 +108,7 @@ async function admin(req, env, url) {
   }
   if (!ok) return html(loginForm());
   if (req.method === 'POST' && url.pathname === '/admin/holat') {
+    const o = req.headers.get('origin'); if (o && o !== url.origin) return html('<h1>Ruxsat yoʻq</h1>', 403);
     const f = await req.formData();
     const t = String(f.get('t') || ''), s = String(f.get('s') || '');
     const d = await getDev(env, t);
