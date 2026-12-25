@@ -65,7 +65,7 @@
 100|Bana kalırsa bu iyi bir fikir.|Menimcha, bu yaxshi fikr.
 100|Aslına bakarsan haklısın.|Aslini olganda, sen haqsan.
 100|Kısacası, gelmiyorum.|Qisqasi, kelmayman.
-100|Her halde trafik var.|Shekilli, tirbandlik bor.
+100|Herhâlde trafik var.|Shekilli, tirbandlik bor.
 100|Ne olursa olsun pes etme.|Nima boʻlsa ham taslim boʻlma.
 100|En azından bir kez dene.|Hech boʻlmaganda bir marta urinib koʻr.
 100|Her ihtimale karşı şemsiye al.|Har ehtimolga qarshi soyabon ol.

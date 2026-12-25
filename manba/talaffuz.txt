@@ -57,38 +57,38 @@ yüz|/jyz/
 bin|/bin/
 kaç|/katʃ/
 sayı|/saˈjɯ/
-numara|/numaˈɾa/
+numara|/nuˈmaɾa/
 nerede|/ˈneɾede/
 nereye|/ˈneɾeje/
 nereden|/ˈneɾeden/
-ne zaman|/ne zaˈman/
-neden|/neˈden/
-niçin|/niˈtʃin/
-hangi|/hanˈgi/
+ne zaman|/ˈne zaman/
+neden|/ˈneden/
+niçin|/ˈnitʃin/
+hangi|/ˈhangi/
 burada|/ˈbuɾada/
 orada|/ˈoɾada/
 şurada|/ˈʃuɾada/
 şimdi|/ˈʃimdi/
 sonra|/ˈsonɾa/
 önce|/ˈœndʒe/
-bugün|/buˈgyn/
+bugün|/ˈbugyn/
 yarın|/ˈjaɾɯn/
 dün|/dyn/
 hep|/hep/
 bazen|/ˈbazen/
-asla|/asˈla/
+asla|/ˈasla/
 belki|/ˈbelki/
 aile|/aiˈle/
 anne|/ˈanne/
-baba|/ˈbaba/
+baba|/baˈba/
 kardeş|/kaɾˈdeʃ/
 abla|/ˈabla/
-ağabey|/aaˈbej/
+ağabey|/aːˈbi/
 oğul|/oˈul/
 kız|/kɯz/
 çocuk|/tʃoˈdʒuk/
 bebek|/beˈbek/
-dede|/ˈdede/
+dede|/deˈde/
 nine|/ˈnine/
 eş|/eʃ/
 koca|/koˈdʒa/
@@ -143,11 +143,11 @@ oda|/oˈda/
 kapı|/kaˈpɯ/
 pencere|/pendʒeˈɾe/
 mutfak|/mutˈfak/
-banyo|/banˈjo/
+banyo|/ˈbanjo/
 tuvalet|/tuvaˈlet/
 yatak|/jaˈtak/
 masa|/ˈmasa/
-sandalye|/sandalˈje/
+sandalye|/sanˈdalje/
 koltuk|/kolˈtuk/
 dolap|/doˈlap/
 duvar|/duˈvaɾ/
@@ -162,7 +162,7 @@ yemek|/jeˈmek/
 ekmek|/ekˈmek/
 su|/su/
 çay|/tʃaj/
-kahve|/ˈkahve/
+kahve|/kahˈve/
 süt|/syt/
 et|/et/
 tavuk|/taˈvuk/
@@ -181,7 +181,7 @@ kahvaltı|/kahvalˈtɯ/
 elma|/elˈma/
 armut|/aɾˈmut/
 üzüm|/yˈzym/
-portakal|/poɾˈtakal/
+portakal|/poɾtaˈkal/
 muz|/muz/
 karpuz|/kaɾˈpuz/
 kavun|/kaˈvun/
@@ -190,7 +190,7 @@ patates|/paˈtates/
 soğan|/soˈan/
 havuç|/haˈvutʃ/
 salatalık|/salataˈlɯk/
-salata|/salaˈta/
+salata|/saˈlata/
 meyve suyu|/mejˈve suˈju/
 öğle yemeği|/œːˈle jemeˈi/
 akşam yemeği|/akˈʃam jemeˈi/
@@ -234,7 +234,7 @@ hava|/haˈva/
 güneş|/gyˈneʃ/
 yağmur|/jaːˈmuɾ/
 kar|/kaɾ/
-rüzgar|/ɾyzˈgaɾ/
+rüzgâr|/ɾyzˈgjaɾ/
 bulut|/buˈlut/
 sıcaklık|/sɯdʒakˈlɯk/
 derece|/deɾeˈdʒe/
@@ -317,9 +317,9 @@ banka|/ˈbanka/
 otel|/oˈtel/
 restoran|/ɾestoˈɾan/
 cami|/dʒaˈmi/
-müze|/myˈze/
+müze|/ˈmyze/
 araba|/aɾaˈba/
-otobüs|/ˈotobys/
+otobüs|/otoˈbys/
 tren|/tɾen/
 uçak|/uˈtʃak/
 taksi|/ˈtaksi/
@@ -354,7 +354,7 @@ yan|/jan/
 alt|/alt/
 ara|/aˈɾa/
 orta|/oɾˈta/
-karşı|/ˈkaɾʃɯ/
+karşı|/kaɾˈʃɯ/
 yakın|/jaˈkɯn/
 uzak|/uˈzak/
 köşe|/kœˈʃe/
@@ -387,31 +387,31 @@ ceket|/dʒeˈket/
 mont|/mont/
 ayakkabı|/ajakkaˈbɯ/
 çorap|/tʃoˈɾap/
-şapka|/ʃapˈka/
+şapka|/ˈʃapka/
 eldiven|/eldiˈven/
 kazak|/kaˈzak/
 tişört|/tiˈʃœɾt/
-çanta|/tʃanˈta/
+çanta|/ˈtʃanta/
 cep|/dʒep/
 giymek|/gijˈmek/
 çıkarmak|/tʃɯkaɾˈmak/
 beden|/beˈden/
-moda|/moˈda/
+moda|/ˈmoda/
 yakışmak|/jakɯʃˈmak/
 para|/paˈɾa/
 fiyat|/fiˈjat/
 ucuz|/uˈdʒuz/
 pahalı|/pahaˈlɯ/
-dükkan|/dykˈkan/
+dükkân|/dykˈkjan/
 market|/maɾˈket/
 çarşı|/tʃaɾˈʃɯ/
 satmak|/satˈmak/
 satın almak|/saˈtɯn alˈmak/
 ödemek|/œdeˈmek/
-lira|/liˈɾa/
+lira|/ˈliɾa/
 kuruş|/kuˈɾuʃ/
 indirim|/indiˈɾim/
-kasa|/kaˈsa/
+kasa|/ˈkasa/
 fiş|/fiʃ/
 müşteri|/myʃteˈɾi/
 satıcı|/satɯˈdʒɯ/
@@ -491,7 +491,7 @@ tembel|/temˈbel/
 çalışkan|/tʃalɯʃˈkan/
 nazik|/naˈzik/
 sakin|/saˈkin/
-mutlaka|/mutlaˈka/
+mutlaka|/ˈmutlaka/
 önemli|/œnemˈli/
 farklı|/faɾkˈlɯ/
 aynı|/ajˈnɯ/
@@ -578,15 +578,15 @@ kaybetmek|/kajbetˈmek/
 aramak|/aɾaˈmak/
 unutmak|/unutˈmak/
 hatırlamak|/hatɯɾlaˈmak/
-telefon|/teˈlefon/
+telefon|/teleˈfon/
 bilgisayar|/bilgisaˈjaɾ/
 internet|/ˈinteɾnet/
 mesaj|/meˈsaʒ/
-e-posta|/e posˈta/
+e-posta|/e ˈposta/
 haber|/haˈbeɾ/
 televizyon|/televizˈjon/
 radyo|/ˈɾadjo/
-fotoğraf|/fotoːˈɾaf/
+fotoğraf|/fotoˈɾaf/
 video|/ˈvideo/
 şifre|/ʃifˈɾe/
 uygulama|/ujgulaˈma/
@@ -609,7 +609,7 @@ sadece|/ˈsadedʒe/
 artık|/ˈaɾtɯk/
 hiç|/hitʃ/
 bile|/ˈbile/
-kadar|/ˈkadaɾ/
+kadar|/kaˈdaɾ/
 göre|/ˈgœɾe/
 gerek|/geˈɾek/
 lazım|/laˈzɯm/
@@ -619,8 +619,8 @@ yine|/ˈjine/
 tekrar|/tekˈɾaɾ/
 zaten|/ˈzaten/
 çünkü|/ˈtʃynky/
-eğer|/eˈeɾ/
-veya|/veˈja/
+eğer|/ˈeeɾ/
+veya|/ˈveja/
 ya da|/ja da/
 fakat|/ˈfakat/
 ancak|/ˈandʒak/
@@ -631,7 +631,7 @@ böyle|/ˈbœjle/
 bütün|/byˈtyn/
 tüm|/tym/
 bazı|/baˈzɯ/
-birkaç|/biɾˈkatʃ/
+birkaç|/ˈbiɾkatʃ/
 çoğu|/tʃoˈu/
 fazla|/fazˈla/
 tam|/tam/
@@ -668,13 +668,13 @@ fincan|/finˈdʒan/
 çatal|/tʃaˈtal/
 kaşık|/kaˈʃɯk/
 bıçak|/bɯˈtʃak/
-peçete|/petʃeˈte/
+peçete|/peˈtʃete/
 lezzetli|/lezzetˈli/
 afiyet olsun|/afiˈjet olˈsun/
 içecek|/itʃeˈdʒek/
 börek|/bœˈɾek/
 dondurma|/donduɾˈma/
-pasta|/pasˈta/
+pasta|/ˈpasta/
 kebap|/keˈbap/
 ayran|/ajˈɾan/
 bahşiş|/bahˈʃiʃ/
@@ -699,12 +699,12 @@ eğlence|/eːlenˈdʒe/
 eğlenmek|/eːlenˈmek/
 yarışma|/jaɾɯʃˈma/
 pasaport|/pasaˈpoɾt/
-vize|/viˈze/
+vize|/ˈvize/
 bavul|/baˈvul/
 rezervasyon|/ɾezeɾvasˈjon/
 tur|/tuɾ/
 resepsiyon|/ɾesepsiˈjon/
-harita|/haɾiˈta/
+harita|/haˈɾita/
 turist|/tuˈɾist/
 rehber|/ɾehˈbeɾ/
 deniz kenarı|/deˈniz kenaˈɾɯ/
@@ -803,14 +803,14 @@ o zaman|/o zaˈman/
 bu sabah|/bu saˈbah/
 bu akşam|/bu akˈʃam/
 her gün|/heɾ gyn/
-genellikle|/genellikˈle/
+genellikle|/genelˈlikle/
 sık sık|/sɯk sɯk/
-nadiren|/nadiˈɾen/
+nadiren|/ˈnadiɾen/
 hiçbir zaman|/ˈhitʃbiɾ zaˈman/
 bir gün|/biɾ gyn/
 sonunda|/sonunˈda/
 başında|/baʃɯnˈda/
-hâlâ|/haːˈlaː/
+hâlâ|/ˈhaːlaː/
 şimdiden|/ʃimdiˈden/
 yakında|/jakɯnˈda/
 az önce|/az ˈœndʒe/
@@ -852,19 +852,19 @@ misafir|/misaˈfiɾ/
 davet|/daˈvet/
 davet etmek|/daˈvet etˈmek/
 kutlamak|/kutlaˈmak/
-tebrik ederim|/tebˈɾik edeˈɾim/
+tebrik ederim|/tebˈɾik eˈdeɾim/
 ezan|/eˈzan/
 millet|/milˈlet/
 halk|/halk/
 Türk|/tyɾk/
 Özbek|/œzˈbek/
 Türkiye|/ˈtyɾkije/
-Özbekistan|/œzbeˈkistan/
-Türkçe|/tyɾkˈtʃe/
-Özbekçe|/œzbekˈtʃe/
-İngilizce|/ingilizˈdʒe/
-Rusça|/ɾusˈtʃa/
-Arapça|/aɾapˈtʃa/
+Özbekistan|/œzˈbekistan/
+Türkçe|/ˈtyɾktʃe/
+Özbekçe|/œzˈbektʃe/
+İngilizce|/ingiˈlizdʒe/
+Rusça|/ˈɾustʃa/
+Arapça|/aˈɾaptʃa/
 Almanya|/alˈmanja/
 Rusya|/ˈɾusja/
 Amerika|/aˈmeɾika/
@@ -885,7 +885,7 @@ demir|/deˈmiɾ/
 altın|/alˈtɯn/
 gümüş|/gyˈmyʃ/
 cam|/dʒam/
-kağıt|/kaˈɯt/
+kâğıt|/kjaˈɯt/
 plastik|/plasˈtik/
 ahşap|/ahˈʃap/
 pamuk|/paˈmuk/
@@ -898,12 +898,12 @@ eğri|/eːˈɾi/
 derin|/deˈɾin/
 sığ|/sɯː/
 taze|/taˈze/
-özür dilerim|/œˈzyɾ dileˈɾim/
-affedersiniz|/afˈfedeɾsiniz/
+özür dilerim|/œˈzyɾ diˈleɾim/
+affedersiniz|/affeˈdeɾsiniz/
 pardon|/paɾˈdon/
-rica ederim|/ɾiˈdʒa edeˈɾim/
-görüşürüz|/gœɾyʃyˈɾyz/
-hoşça kal|/hoʃˈtʃa kal/
+rica ederim|/ɾiˈdʒa eˈdeɾim/
+görüşürüz|/gœɾyˈʃyɾyz/
+hoşça kal|/ˈhoʃtʃa kal/
 güle güle|/gyˈle gyˈle/
 iyi geceler|/iˈji gedʒeˈleɾ/
 iyi günler|/iˈji gynˈleɾ/
@@ -911,13 +911,13 @@ kolay gelsin|/koˈlaj gelˈsin/
 buyurun|/ˈbujuɾun/
 peki|/ˈpeki/
 tabii|/ˈtabii/
-maalesef|/maˈalesef/
+maalesef|/maaˈlesef/
 inşallah|/inˈʃallah/
-maşallah|/maˈʃallah/
+maşallah|/ˈmaʃallah/
 hadi|/ˈhadi/
 aferin|/ˈafeɾin/
 anladım|/anlaˈdɯm/
-bilmiyorum|/bilmijoˈɾum/
+bilmiyorum|/ˈbilmijoɾum/
 çalışan|/tʃalɯˈʃan/
 işsiz|/iʃˈsiz/
 iş bulmak|/iʃ bulˈmak/
@@ -930,7 +930,7 @@ vergi|/veɾˈgi/
 kredi kartı|/kɾeˈdi kaɾˈtɯ/
 nakit|/naˈkit/
 borç|/boɾtʃ/
-fatura|/fatuˈɾa/
+fatura|/faˈtuɾa/
 kira|/kiˈɾa/
 kiralamak|/kiɾalaˈmak/
 harcamak|/haɾdʒaˈmak/
@@ -966,7 +966,7 @@ düşünce|/dyʃynˈdʒe/
 konu|/koˈnu/
 sorun|/soˈɾun/
 çözüm|/tʃœˈzym/
-neden olmak|/neˈden olˈmak/
+neden olmak|/ˈneden olˈmak/
 sebep|/seˈbep/
 sonuç|/soˈnutʃ/
 amaç|/aˈmatʃ/
@@ -988,26 +988,26 @@ boyunca|/bojunˈdʒa/
 karşın|/kaɾˈʃɯn/
 dolayı|/ˈdolajɯ/
 sayesinde|/sajesinˈde/
-birlikte|/ˈbiɾlikte/
-beraber|/beˈɾabeɾ/
+birlikte|/biɾˈlikte/
+beraber|/beɾaˈbeɾ/
 yalnız|/ˈjalnɯz/
-ayrıca|/ajɾɯˈdʒa/
-özellikle|/œˈzellikle/
+ayrıca|/ˈajɾɯdʒa/
+özellikle|/œzelˈlikle/
 yani|/ˈjani/
-mesela|/meˈsela/
-örneğin|/œɾneˈin/
-kesinlikle|/ˈkesinlikle/
+mesela|/ˈmesela/
+örneğin|/œɾˈnein/
+kesinlikle|/kesinˈlikle/
 galiba|/gaˈliba/
 kabul etmek|/kaˈbul etˈmek/
 sahip|/saˈhip/
 kimse|/kimˈse/
 takip etmek|/taˈkip etˈmek/
 dikkat|/dikˈkat/
-bence|/benˈdʒe/
+bence|/ˈbendʒe/
 pek|/pek/
-yoksa|/jokˈsa/
-niye|/niˈje/
-oldukça|/oldukˈtʃa/
+yoksa|/ˈjoksa/
+niye|/ˈnije/
+oldukça|/olˈduktʃa/
 ait|/aˈit/
 bağlı|/baːˈlɯ/
 destek|/desˈtek/
@@ -1018,12 +1018,12 @@ ayrı|/ajˈɾɯ/
 sürekli|/syɾekˈli/
 hareket|/haɾeˈket/
 sıra|/sɯˈɾa/
-harika|/haɾiˈka/
+harika|/haˈɾika/
 mükemmel|/mykemˈmel/
 ciddi|/dʒidˈdi/
 temel|/teˈmel/
-acaba|/adʒaˈba/
-sanırım|/sanɯˈɾɯm/
+acaba|/ˈadʒaba/
+sanırım|/saˈnɯɾɯm/
 zorunda|/zoɾunˈda/
 değer|/deˈeɾ/
 mümkün|/mymˈkyn/
@@ -1036,10 +1036,10 @@ hizmet|/hizˈmet/
 ünlü|/ynˈly/
 başarılı|/baʃaɾɯˈlɯ/
 belli|/belˈli/
-sanki|/sanˈki/
-herhangi|/heɾhanˈgi/
+sanki|/ˈsanki/
+herhangi|/ˈheɾhangi/
 yaklaşık|/jaklaˈʃɯk/
-tamamen|/tamaˈmen/
+tamamen|/taˈmamen/
 grup|/gɾup/
 genel|/geˈnel/
 ana|/aˈna/
@@ -1061,7 +1061,7 @@ siyasi|/sijaˈsi/
 anlam|/anˈlam/
 anlamına gelmek|/anlamɯˈna gelˈmek/
 fark etmek|/faɾk etˈmek/
-farketmez|/faɾketˈmez/
+fark etmez|/faɾk etˈmez/
 öğrenim|/œːɾeˈnim/
 hayal|/haˈjal/
 hayal etmek|/haˈjal etˈmek/
@@ -1137,7 +1137,7 @@ elektrik|/elektˈɾik/
 doğalgaz|/doalˈgaz/
 tamir etmek|/taˈmiɾ etˈmek/
 taşınma|/taʃɯnˈma/
-mobilya|/mobilˈja/
+mobilya|/moˈbilja/
 tarif|/taˈɾif/
 malzeme|/malzeˈme/
 haşlamak|/haʃlaˈmak/
@@ -1183,7 +1183,7 @@ tatil köyü|/taˈtil kœˈjy/
 kamp|/kamp/
 çadır|/tʃaˈdɯɾ/
 sırt çantası|/sɯɾt tʃantaˈsɯ/
-rota|/ɾoˈta/
+rota|/ˈɾota/
 varış|/vaˈɾɯʃ/
 kalkış|/kalˈkɯʃ/
 gecikme|/gedʒikˈme/
@@ -1201,7 +1201,7 @@ macera|/madʒeˈɾa/
 hastalanmak|/hastalanˈmak/
 tedavi|/tedaˈvi/
 ameliyat|/ameliˈjat/
-reçete|/ɾetʃeˈte/
+reçete|/ɾeˈtʃete/
 iğne|/iːˈne/
 kırık|/kɯˈɾɯk/
 yanık|/jaˈnɯk/
@@ -1212,7 +1212,7 @@ baş dönmesi|/baʃ dœnmeˈsi/
 alerji|/aleɾˈʒi/
 tansiyon|/tansiˈjon/
 şeker hastası|/ʃeˈkeɾ hastaˈsɯ/
-sigara|/sigaˈɾa/
+sigara|/siˈgaɾa/
 zararlı|/zaɾaɾˈlɯ/
 faydalı|/fajdaˈlɯ/
 diyet|/diˈjet/
@@ -1319,7 +1319,7 @@ dedikodu|/dedikoˈdu/
 yalan|/jaˈlan/
 itiraf etmek|/itiˈɾaf etˈmek/
 iklim|/ikˈlim/
-fırtına|/fɯɾtɯˈna/
+fırtına|/fɯɾˈtɯna/
 sel|/sel/
 deprem|/depˈɾem/
 sis|/sis/
@@ -1436,7 +1436,7 @@ ağ|/aː/
 site|/siˈte/
 kullanıcı|/kullanɯˈdʒɯ/
 giriş yapmak|/giˈɾiʃ japˈmak/
-yapay zeka|/jaˈpaj zeˈka/
+yapay zekâ|/jaˈpaj zeˈkja/
 robot|/ɾoˈbot/
 yaklaşmak|/jaklaʃˈmak/
 anlaşılmak|/anlaʃɯlˈmak/
@@ -1478,26 +1478,26 @@ kurtarmak|/kuɾtaɾˈmak/
 saldırmak|/saldɯɾˈmak/
 savunmak|/savunˈmak/
 ödüllendirmek|/œdyllendiɾˈmek/
-hatta|/hatˈta/
-böylece|/bœjleˈdʒe/
+hatta|/ˈhatta/
+böylece|/ˈbœjledʒe/
 bu yüzden|/bu jyzˈden/
 o yüzden|/o jyzˈden/
 yine de|/ˈjine de/
-oysa|/ojˈsa/
-halbuki|/halbuˈki/
+oysa|/ˈojsa/
+hâlbuki|/ˈhaːlbuki/
 ise|/iˈse/
 hem de|/hem de/
 dahi|/daˈhi/
 üstelik|/ysteˈlik/
-neyse|/nejˈse/
+neyse|/ˈnejse/
 sonuçta|/sonutʃˈta/
-aniden|/aniˈden/
-birden|/biɾˈden/
-gittikçe|/gittikˈtʃe/
+aniden|/ˈaniden/
+birden|/ˈbiɾden/
+gittikçe|/gitˈtiktʃe/
 giderek|/gideˈɾek/
-nihayet|/nihaˈjet/
-öncelikle|/œndʒelikˈle/
-kısaca|/kɯsaˈdʒa/
+nihayet|/niˈhajet/
+öncelikle|/œndʒeˈlikle/
+kısaca|/ˈkɯsadʒa/
 eşit|/eˈʃit/
 benzersiz|/benzeɾˈsiz/
 sıradan|/sɯɾaˈdan/
@@ -1538,7 +1538,7 @@ dev|/dev/
 minik|/miˈnik/
 kocaman|/kodʒaˈman/
 devasa|/devaˈsa/
-lokanta|/lokanˈta/
+lokanta|/loˈkanta/
 tatlıcı|/tatlɯˈdʒɯ/
 porsiyon|/poɾsiˈjon/
 çiğ|/tʃiː/
@@ -1566,7 +1566,7 @@ fermuar|/feɾmuˈaɾ/
 kemer|/keˈmeɾ/
 kravat|/kɾaˈvat/
 takım elbise|/taˈkɯm elbiˈse/
-pijama|/piʒaˈma/
+pijama|/piˈʒama/
 terlik|/teɾˈlik/
 bot|/bot/
 yüzük|/jyˈzyk/
@@ -1589,7 +1589,7 @@ skor|/skoɾ/
 berabere|/beɾabeˈɾe/
 yenilmek|/jenilˈmek/
 şampiyon|/ʃampiˈjon/
-madalya|/madalˈja/
+madalya|/maˈdalja/
 koşu|/koˈʃu/
 güreş|/gyˈɾeʃ/
 satranç|/satˈɾantʃ/
@@ -1607,7 +1607,7 @@ oy|/oj/
 yasa|/jaˈsa/
 kanun|/kaˈnun/
 mahkeme|/mahkeˈme/
-hakim|/haˈkim/
+hâkim|/haˈkim/
 suç|/sutʃ/
 ceza|/dʒeˈza/
 asker|/asˈkeɾ/
@@ -1643,7 +1643,7 @@ eser|/eˈseɾ/
 roman|/ɾoˈman/
 şiir|/ʃiˈiɾ/
 şair|/ʃaˈiɾ/
-hikaye|/hikaˈje/
+hikâye|/hikjaˈje/
 masal|/maˈsal/
 ressam|/ɾesˈsam/
 heykel|/hejˈkel/
@@ -1658,7 +1658,7 @@ seyirci|/sejiɾˈdʒi/
 şarkı söylemek|/ʃaɾˈkɯ sœjleˈmek/
 dizi|/diˈzi/
 belgesel|/belgeˈsel/
-gazete|/gazeˈte/
+gazete|/gaˈzete/
 dergi|/deɾˈgi/
 muhabir|/muhaˈbiɾ/
 gazeteci|/gazeteˈdʒi/
@@ -1683,9 +1683,9 @@ bir şey değil|/biɾ ʃej deˈil/
 olur|/oˈluɾ/
 olmaz|/olˈmaz/
 tabii ki|/ˈtabii ki/
-aynen|/ajˈnen/
-haklısın|/haklɯˈsɯn/
-emin misin|/eˈmin miˈsin/
+aynen|/ˈajnen/
+haklısın|/hakˈlɯsɯn/
+emin misin|/eˈmin misin/
 ne güzel|/ne gyˈzel/
 çok yaşa|/tʃok jaˈʃa/
 sen de gör|/sen de gœɾ/
@@ -1694,7 +1694,7 @@ gözün aydın|/gœˈzyn ajˈdɯn/
 hayırlı olsun|/hajɯɾˈlɯ olˈsun/
 iyi yolculuklar|/iˈji joldʒulukˈlaɾ/
 kendine iyi bak|/kendiˈne iˈji bak/
-merak etme|/meˈɾak etˈme/
+merak etme|/meˈɾak ˈetme/
 boş ver|/boʃ veɾ/
 eyvallah|/ejvalˈlah/
 vay|/vaj/
@@ -1717,7 +1717,7 @@ günümüzde|/gynymyzˈde/
 ertesi gün|/eɾteˈsi gyn/
 öbür gün|/œˈbyɾ gyn/
 evvelki gün|/evvelˈki gyn/
-saatlerce|/saatleɾˈdʒe/
+saatlerce|/saatˈleɾdʒe/
 mağaza|/maaˈza/
 vitrin|/vitˈɾin/
 reyon|/ɾeˈjon/
@@ -1726,10 +1726,10 @@ garanti|/gaɾanˈti/
 iade|/iaˈde/
 değiştirme|/deiʃtiɾˈme/
 sepet|/seˈpet/
-kampanya|/kampanˈja/
+kampanya|/kamˈpanja/
 alıcı|/alɯˈdʒɯ/
 ürün|/yˈɾyn/
-marka|/maɾˈka/
+marka|/ˈmaɾka/
 kalite|/kaliˈte/
 kaliteli|/kaliteˈli/
 stok|/stok/
@@ -1906,7 +1906,7 @@ plastik atık|/plasˈtik aˈtɯk/
 enerji tasarrufu|/eneɾˈʒi tasaɾɾuˈfu/
 tasarruf etmek|/tasaɾˈɾuf etˈmek/
 güneş enerjisi|/gyˈneʃ eneɾʒiˈsi/
-rüzgar enerjisi|/ɾyzˈgaɾ eneɾʒiˈsi/
+rüzgâr enerjisi|/ɾyzˈgjaɾ eneɾʒiˈsi/
 iklim değişikliği|/ikˈlim deiʃikliˈi/
 küresel ısınma|/kyɾeˈsel ɯsɯnˈma/
 sera gazı|/seˈɾa gaˈzɯ/
@@ -1924,8 +1924,8 @@ Ramazan Bayramı|/ɾamaˈzan bajɾaˈmɯ/
 bayramlaşmak|/bajɾamlaʃˈmak/
 hediyeleşmek|/hedijeleʃˈmek/
 mum|/mum/
-pasta kesmek|/pasˈta kesˈmek/
-parti|/paɾˈti/
+pasta kesmek|/ˈpasta kesˈmek/
+parti|/ˈpaɾti/
 piknik|/pikˈnik/
 mangal|/manˈgal/
 dinlence|/dinlenˈdʒe/
@@ -1959,20 +1959,20 @@ dostluk|/dostˈluk/
 dost|/dost/
 düşman|/dyʃˈman/
 kıta|/kɯˈta/
-Asya|/asˈja/
-Avrupa|/avɾuˈpa/
-Afrika|/afɾiˈka/
-Orta Asya|/oɾˈta asˈja/
-Kazakistan|/kazakisˈtan/
+Asya|/ˈasja/
+Avrupa|/avˈɾupa/
+Afrika|/ˈafɾika/
+Orta Asya|/oɾˈta ˈasja/
+Kazakistan|/kaˈzakistan/
 Kırgızistan|/kɯɾgɯzisˈtan/
-Azerbaycan|/azeɾbajˈdʒan/
+Azerbaycan|/aˈzeɾbajdʒan/
 Çin|/tʃin/
-Japonya|/ʒaponˈja/
-Kore|/koˈɾe/
-Hindistan|/hindisˈtan/
-İngiltere|/ingilteˈɾe/
-Fransa|/fɾanˈsa/
-İtalya|/italˈja/
+Japonya|/ʒaˈponja/
+Kore|/ˈkoɾe/
+Hindistan|/ˈhindistan/
+İngiltere|/ingilˈteɾe/
+Fransa|/ˈfɾansa/
+İtalya|/iˈtalja/
 Arap|/aˈɾap/
 dünya dilleri|/dynˈja dilleˈɾi/
 lehçe|/lehˈtʃe/
@@ -1983,17 +1983,17 @@ bir yandan|/biɾ janˈdan/
 aslına bakarsan|/aslɯˈna bakaɾˈsan/
 bana kalırsa|/baˈna kalɯɾˈsa/
 kısacası|/kɯsadʒaˈsɯ/
-her halde|/heɾ halˈde/
+herhâlde|/ˈheɾhalde/
 ne olursa olsun|/ne oluɾˈsa olˈsun/
 en azından|/en azɯnˈdan/
-her ihtimale karşı|/heɾ ihtimaˈle ˈkaɾʃɯ/
+her ihtimale karşı|/heɾ ihtimaˈle kaɾˈʃɯ/
 ilk önce|/ilk ˈœndʒe/
 son olarak|/son olaˈɾak/
 bunun yanında|/buˈnun janɯnˈda/
 buna rağmen|/buˈna ɾaːˈmen/
 sonuç olarak|/soˈnutʃ olaˈɾak/
 genel olarak|/geˈnel olaˈɾak/
-özellikle de|/œˈzellikle de/
+özellikle de|/œzelˈlikle de/
 diğer bir deyişle|/diˈeɾ biɾ dejiʃˈle/
 açıkçası|/atʃɯktʃaˈsɯ/
 bu nedenle|/bu nedenˈle/
@@ -2055,7 +2055,7 @@ olumlu|/olumˈlu/
 olumsuz|/olumˈsuz/
 yaygın|/jajˈgɯn/
 olağanüstü|/olaanysˈty/
-imkansız|/imkanˈsɯz/
+imkânsız|/imkjanˈsɯz/
 orijinal|/oɾiʒiˈnal/
 sahte|/sahˈte/
 klasik|/klaˈsik/
@@ -2078,25 +2078,25 @@ otomatik|/otomaˈtik/
 standart|/stanˈdaɾt/
 alternatif|/alteɾnaˈtif/
 engelli|/engelˈli/
-muhtemelen|/muhtemeˈlen/
-cidden|/dʒidˈden/
-resmen|/ɾesˈmen/
-daima|/daiˈma/
+muhtemelen|/muhˈtemelen/
+cidden|/ˈdʒidden/
+resmen|/ˈɾesmen/
+daima|/ˈdaima/
 sırf|/sɯɾf/
 yeterince|/jeteɾinˈdʒe/
-tıpkı|/tɯpˈkɯ/
+tıpkı|/ˈtɯpkɯ/
 aksine|/aksiˈne/
-zira|/ziˈɾa/
-madem|/maˈdem/
-keşke|/keʃˈke/
-umarım|/umaˈɾɯm/
+zira|/ˈziɾa/
+madem|/ˈmadem/
+keşke|/ˈkeʃke/
+umarım|/uˈmaɾɯm/
 şükür|/ʃyˈkyɾ/
 hariç|/haˈɾitʃ/
 dek|/dek/
 civarında|/dʒivaɾɯnˈda/
 itibaren|/itibaˈɾen/
 üzerinden|/yzeɾinˈden/
-aracılığıyla|/aɾadʒɯlɯɯjˈla/
+aracılığıyla|/aɾadʒɯlɯˈɯjla/
 durmadan|/duɾmaˈdan/
 siyaset|/sijaˈset/
 iktidar|/iktiˈdaɾ/
@@ -2117,7 +2117,7 @@ protesto|/pɾotesˈto/
 isyan|/isˈjan/
 örgüt|/œɾˈgyt/
 dernek|/deɾˈnek/
-işbirliği|/iʃbiɾliˈi/
+iş birliği|/iʃ biɾliˈi/
 hukuk|/huˈkuk/
 dava|/daˈva/
 yargı|/jaɾˈgɯ/
@@ -2134,10 +2134,10 @@ cezaevi|/dʒezaeˈvi/
 suçlu|/sutʃˈlu/
 suçsuz|/sutʃˈsuz/
 kanıt|/kaˈnɯt/
-şikayet|/ʃikaˈjet/
-şikayet etmek|/ʃikaˈjet etˈmek/
+şikâyet|/ʃikjaˈjet/
+şikâyet etmek|/ʃikjaˈjet etˈmek/
 yasal|/jaˈsal/
-yasadışı|/jasadɯˈʃɯ/
+yasa dışı|/jaˈsa dɯˈʃɯ/
 piyasa|/pijaˈsa/
 artış|/aɾˈtɯʃ/
 enflasyon|/enflasˈjon/
@@ -2151,7 +2151,7 @@ mal|/mal/
 sektör|/sekˈtœɾ/
 yatırımcı|/jatɯɾɯmˈdʒɯ/
 hisse|/hisˈse/
-kâr|/kaːɾ/
+kâr|/kjaɾ/
 iflas|/ifˈlas/
 rekabet|/ɾekaˈbet/
 pay|/paj/
@@ -2193,7 +2193,7 @@ gaz|/gaz/
 molekül|/moleˈkyl/
 atom|/aˈtom/
 nükleer|/nykleˈeɾ/
-kamera|/kameˈɾa/
+kamera|/kaˈmeɾa/
 tasarım|/tasaˈɾɯm/
 mühendislik|/myhendisˈlik/
 yazılımcı|/jazɯlɯmˈdʒɯ/
@@ -2265,7 +2265,7 @@ Kuran|/kuˈɾan/
 mescit|/mesˈdʒit/
 imam|/iˈmam/
 hac|/hadʒ/
-zekat|/zeˈkat/
+zekât|/zeˈkjat/
 sadaka|/sadaˈka/
 günah|/gyˈnah/
 sevap|/seˈvap/
@@ -2379,10 +2379,10 @@ son kullanma tarihi|/son kullanˈma taɾiˈhi/
 katkı maddesi|/katˈkɯ maddeˈsi/
 helal|/heˈlal/
 ne demek|/ne deˈmek/
-ne demek istiyorsun|/ne deˈmek istijoɾˈsun/
+ne demek istiyorsun|/ne deˈmek isˈtijoɾsun/
 bak işte|/bak iʃˈte/
-şaka yapıyorum|/ʃaˈka japɯjoˈɾum/
-ciddi misin|/dʒidˈdi miˈsin/
+şaka yapıyorum|/ʃaˈka jaˈpɯjoɾum/
+ciddi misin|/dʒidˈdi misin/
 ne fark eder|/ne faɾk eˈdeɾ/
 olsun|/olˈsun/
 ne yapalım|/ne japaˈlɯm/
@@ -2538,24 +2538,24 @@ somut|/soˈmut/
 soyut|/soˈjut/
 göreceli|/gœɾedʒeˈli/
 kesin|/keˈsin/
-dolayısıyla|/dolajɯsɯjˈla/
+dolayısıyla|/dolajɯˈsɯjla/
 bu sebeple|/bu sebepˈle/
 bu bakımdan|/bu bakɯmˈdan/
 öyleyse|/œjlejˈse/
-o halde|/o halˈde/
-aksi halde|/akˈsi halˈde/
-bununla birlikte|/bununˈla ˈbiɾlikte/
+o hâlde|/o halˈde/
+aksi hâlde|/akˈsi halˈde/
+bununla birlikte|/buˈnunla biɾˈlikte/
 buna karşın|/buˈna kaɾˈʃɯn/
 ne var ki|/ne vaɾ ki/
-gerçi|/geɾˈtʃi/
-her ne kadar|/heɾ ne ˈkadaɾ/
+gerçi|/ˈgeɾtʃi/
+her ne kadar|/heɾ ne kaˈdaɾ/
 iken|/iˈken/
 diye|/diˈje/
 üstüne üstlük|/ystyˈne ystˈlyk/
 ayrıyeten|/ajɾɯjeˈten/
 bunun dışında|/buˈnun dɯʃɯnˈda/
 nitekim|/niteˈkim/
-esasen|/esaˈsen/
+esasen|/eˈsasen/
 kaldı ki|/kalˈdɯ ki/
 yeter ki|/jeˈteɾ ki/
 ekoloji|/ekoloˈʒi/
@@ -2583,16 +2583,16 @@ iş dünyası|/iʃ dynjaˈsɯ/
 ortak|/oɾˈtak/
 ortaklık|/oɾtakˈlɯk/
 yatırım yapmak|/jatɯˈɾɯm japˈmak/
-kâr etmek|/kaːɾ etˈmek/
+kâr etmek|/kjaɾ etˈmek/
 zarar etmek|/zaˈɾaɾ etˈmek/
 müşteri memnuniyeti|/myʃteˈɾi memnunijeˈti/
 tedarikçi|/tedaɾikˈtʃi/
-fatura kesmek|/fatuˈɾa kesˈmek/
+fatura kesmek|/faˈtuɾa kesˈmek/
 sözleşme imzalamak|/sœzleʃˈme imzalaˈmak/
 pazarlık etmek|/pazaɾˈlɯk etˈmek/
 teklif vermek|/tekˈlif veɾˈmek/
 ihale|/ihaˈle/
-marka değeri|/maɾˈka deeˈɾi/
+marka değeri|/ˈmaɾka deeˈɾi/
 reklam vermek|/ɾekˈlam veɾˈmek/
 hedef kitle|/heˈdef kitˈle/
 büyüme|/byjyˈme/
@@ -2603,10 +2603,10 @@ besteci|/besteˈdʒi/
 şarkı sözü|/ʃaɾˈkɯ sœˈzy/
 melodi|/meloˈdi/
 ritim|/ɾiˈtim/
-nota|/noˈta/
+nota|/ˈnota/
 koro|/koˈɾo/
 orkestra|/oɾkestˈɾa/
-piyano|/pijaˈno/
+piyano|/piˈjano/
 gitar|/giˈtaɾ/
 keman|/keˈman/
 davul|/daˈvul/
@@ -2629,10 +2629,10 @@ gün aşırı|/gyn aʃɯˈɾɯ/
 haftada bir|/haftaˈda biɾ/
 ayda bir|/ajˈda biɾ/
 yılda bir|/jɯlˈda biɾ/
-günlerce|/gynleɾˈdʒe/
-haftalarca|/haftalaɾˈdʒa/
-aylarca|/ajlaɾˈdʒa/
-yıllarca|/jɯllaɾˈdʒa/
+günlerce|/gynˈleɾdʒe/
+haftalarca|/haftaˈlaɾdʒa/
+aylarca|/ajˈlaɾdʒa/
+yıllarca|/jɯlˈlaɾdʒa/
 önceleri|/œndʒeleˈɾi/
 son zamanlarda|/son zamanlaɾˈda/
 bundan sonra|/bunˈdan ˈsonɾa/
@@ -2653,7 +2653,7 @@ tek sayı|/tek saˈjɯ/
 ortalama|/oɾtalaˈma/
 hesap makinesi|/heˈsap makineˈsi/
 grafik|/gɾaˈfik/
-tablo|/tabˈlo/
+tablo|/ˈtablo/
 istatistik|/istatisˈtik/
 milyar|/milˈjaɾ/
 dördüncü|/dœɾdynˈdʒy/
@@ -2718,7 +2718,7 @@ mayalanmak|/majalanˈmak/
 pişmek|/piʃˈmek/
 tadına bakmak|/tadɯˈna bakˈmak/
 taşmak|/taʃˈmak/
-zeka|/zeˈka/
+zekâ|/zeˈkja/
 zeki|/zeˈki/
 mantık|/manˈtɯk/
 fikir yürütmek|/fiˈkiɾ jyɾytˈmek/
@@ -2748,7 +2748,7 @@ gönüllü|/gœnylˈly/
 bağış|/baˈɯʃ/
 yardım kampanyası|/jaɾˈdɯm kampanjaˈsɯ/
 sosyal yardım|/sosˈjal jaɾˈdɯm/
-hayır kurumu|/ˈhajɯɾ kuɾuˈmu/
+hayır kurumu|/haˈjɯɾ kuɾuˈmu/
 toplumsal|/toplumˈsal/
 kültürel|/kyltyˈɾel/
 gelenekçi|/gelenekˈtʃi/
@@ -2767,7 +2767,7 @@ sivrisinek|/sivɾisiˈnek/
 karınca|/kaɾɯnˈdʒa/
 örümcek|/œɾymˈdʒek/
 yengeç|/jenˈgetʃ/
-köpekbalığı|/kœpekbalɯˈɯ/
+köpek balığı|/kœˈpek balɯˈɯ/
 yunus|/juˈnus/
 penguen|/penguˈen/
 fil|/fil/
@@ -2801,7 +2801,7 @@ akarsu|/akaɾˈsu/
 alçakgönüllü|/altʃakgœnylˈly/
 kibirli|/kibiɾˈli/
 bencil|/benˈdʒil/
-fedakar|/fedaˈkaɾ/
+fedakâr|/fedaˈkjaɾ/
 güvenilir|/gyveniˈliɾ/
 sorumluluk sahibi|/soɾumluˈluk sahiˈbi/
 hırslı|/hɯɾsˈlɯ/
@@ -2982,10 +2982,10 @@ araştırmaya göre|/aɾaʃtɯɾmaˈja ˈgœɾe/
 uzmanlara göre|/uzmanlaˈɾa ˈgœɾe/
 bir başka deyişle|/biɾ baʃˈka dejiʃˈle/
 örnek olarak|/œɾˈnek olaˈɾak/
-kısaca söylemek gerekirse|/kɯsaˈdʒa sœjleˈmek geɾekiɾˈse/
+kısaca söylemek gerekirse|/ˈkɯsadʒa sœjleˈmek geɾekiɾˈse/
 belirtmek gerekir ki|/beliɾtˈmek geɾeˈkiɾ ki/
 ikinci olarak|/ikinˈdʒi olaˈɾak/
-sonuç itibariyle|/soˈnutʃ itibaɾijˈle/
+sonuç itibarıyla|/soˈnutʃ itibaˈɾɯjla/
 genel anlamda|/geˈnel anlamˈda/
 bu açıdan|/bu atʃɯˈdan/
 bu bağlamda|/bu baːlamˈda/
@@ -3085,11 +3085,11 @@ general|/geneˈɾal/
 komutan|/komuˈtan/
 subay|/suˈbaj/
 er|/eɾ/
-bomba|/bomˈba/
+bomba|/ˈbomba/
 füze|/fyˈze/
 tank|/tank/
 tüfek|/tyˈfek/
-tabanca|/tabanˈdʒa/
+tabanca|/taˈbandʒa/
 mermi|/meɾˈmi/
 müttefik|/mytteˈfik/
 ateşkes|/ateʃˈkes/
@@ -3109,7 +3109,7 @@ casus|/dʒaˈsus/
 ihbar|/ihˈbaɾ/
 savcı|/savˈdʒɯ/
 jüri|/ʒyˈɾi/
-mahkum|/mahˈkum/
+mahkûm|/mahˈkjum/
 icra|/idʒˈɾa/
 tazminat|/tazmiˈnat/
 ihlal|/ihˈlal/
@@ -3162,7 +3162,7 @@ göz kapağı|/gœz kapaˈɯ/
 kirpik|/kiɾˈpik/
 şakak|/ʃaˈkak/
 ense|/enˈse/
-dişeti|/diʃeˈti/
+diş eti|/diʃ eˈti/
 kalça|/kalˈtʃa/
 baldır|/balˈdɯɾ/
 ayak bileği|/aˈjak bileˈi/
@@ -3231,7 +3231,7 @@ alay|/aˈlaj/
 kin|/kin/
 ısrar|/ɯsˈɾaɾ/
 ihmal|/ihˈmal/
-inkar|/inˈkaɾ/
+inkâr|/inˈkjaɾ/
 itiraz|/itiˈɾaz/
 uyarı|/ujaˈɾɯ/
 onay|/oˈnaj/
@@ -3278,7 +3278,7 @@ pınar|/pɯˈnaɾ/
 çakıl|/tʃaˈkɯl/
 boğaz|/boˈaz/
 baraj|/baˈɾaʒ/
-köpek balığı|/kœˈpek balɯˈɯ/
+hindi|/hinˈdi/
 ahtapot|/ahtaˈpot/
 denizanası|/denizanaˈsɯ/
 timsah|/timˈsah/
@@ -3334,8 +3334,8 @@ hamsi|/hamˈsi/
 levrek|/levˈɾek/
 midye|/midˈje/
 karides|/kaɾiˈdes/
-fasulye|/fasulˈje/
-makarna|/makaɾˈna/
+fasulye|/faˈsulje/
+makarna|/maˈkaɾna/
 yoğurt|/joˈuɾt/
 yiyecek|/jijeˈdʒek/
 avize|/aviˈze/
@@ -3367,7 +3367,7 @@ matkap|/matˈkap/
 vida|/viˈda/
 fırça|/fɯɾˈtʃa/
 kablo|/kabˈlo/
-plaka|/plaˈka/
+plaka|/ˈplaka/
 ruhsat|/ɾuhˈsat/
 vites|/viˈtes/
 kaput|/kaˈput/
@@ -3457,7 +3457,7 @@ onurlu|/onuɾˈlu/
 bağımlı|/baɯmˈlɯ/
 radikal|/ɾadiˈkal/
 liberal|/libeˈɾal/
-muhafazakâr|/muhafazaˈkaːɾ/
+muhafazakâr|/muhafazaˈkjaɾ/
 duygusal|/dujguˈsal/
 meraklı|/meɾakˈlɯ/
 istekli|/istekˈli/
@@ -3544,7 +3544,7 @@ tapu|/taˈpu/
 ipotek|/ipoˈtek/
 senet|/seˈnet/
 kefil|/keˈfil/
-vekalet|/vekaˈlet/
+vekâlet|/vekjaˈlet/
 noter|/noˈteɾ/
 mühür|/myˈhyɾ/
 tüzük|/tyˈzyk/
@@ -3688,7 +3688,7 @@ meydana getirmek|/mejdaˈna getiɾˈmek/
 temin etmek|/teˈmin etˈmek/
 rekabet etmek|/ɾekaˈbet etˈmek/
 onay vermek|/oˈnaj veɾˈmek/
-karşı koymak|/ˈkaɾʃɯ kojˈmak/
+karşı koymak|/kaɾˈʃɯ kojˈmak/
 ortaya koymak|/oɾtaˈja kojˈmak/
 ayırt etmek|/aˈjɯɾt etˈmek/
 açığa çıkarmak|/atʃɯˈa tʃɯkaɾˈmak/
@@ -3898,39 +3898,39 @@ vasıflı|/vasɯfˈlɯ/
 emsalsiz|/emsalˈsiz/
 ayrıcalıklı|/ajɾɯdʒalɯkˈlɯ/
 yoksun|/jokˈsun/
-derhal|/deɾˈhal/
-ansızın|/ansɯˈzɯn/
-gitgide|/gitgiˈde/
-kısmen|/kɯsˈmen/
-tümüyle|/tymyjˈle/
-bütünüyle|/bytynyjˈle/
+derhal|/ˈdeɾhal/
+ansızın|/ˈansɯzɯn/
+gitgide|/ˈgitgide/
+kısmen|/ˈkɯsmen/
+tümüyle|/tyˈmyjle/
+bütünüyle|/bytyˈnyjle/
 büyük ölçüde|/byˈjyk œltʃyˈde/
-fazlasıyla|/fazlasɯjˈla/
+fazlasıyla|/fazlaˈsɯjla/
 epey|/eˈpej/
-bilhassa|/bilhasˈsa/
-çoğunlukla|/tʃounlukˈla/
-şimdilik|/ʃimdiˈlik/
+bilhassa|/ˈbilhassa/
+çoğunlukla|/tʃounˈlukla/
+şimdilik|/ˈʃimdilik/
 ileride|/ileɾiˈde/
 başlangıçta|/baʃlangɯtʃˈta/
 nihayetinde|/nihajetinˈde/
 gerçekte|/geɾtʃekˈte/
 doğrusu|/doːɾuˈsu/
-özetle|/œzetˈle/
-evvelce|/evvelˈdʒe/
+özetle|/œˈzetle/
+evvelce|/evˈveldʒe/
 anında|/anɯnˈda/
 tersine|/teɾsiˈne/
-bilakis|/bilaˈkis/
+bilakis|/ˈbilakis/
 gene de|/geˈne de/
-şayet|/ʃaˈjet/
-mademki|/mademˈki/
-meğer|/meˈeɾ/
-meğerse|/meeɾˈse/
-güya|/gyˈja/
+şayet|/ˈʃajet/
+mademki|/ˈmademki/
+meğer|/ˈmeeɾ/
+meğerse|/ˈmeeɾse/
+güya|/ˈgyja/
 denli|/denˈli/
 dışında|/dɯʃɯnˈda/
 haricinde|/haɾidʒinˈde/
 dahil|/daˈhil/
-nedeniyle|/nedenijˈle/
+nedeniyle|/nedeˈnijle/
 yüzünden|/jyzynˈden/
 sırasında|/sɯɾasɯnˈda/
 esnasında|/esnasɯnˈda/

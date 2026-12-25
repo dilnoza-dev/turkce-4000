@@ -658,7 +658,7 @@ const SOUNDS = [
   { s: 'ö', ex: ['göz', 'öğrenci', 'söz'], d: 'Lablarni «o» deganday yumaloqlang, lekin tilni «e» holatida tuting. Oʻzbekchada bu tovush yoʻq: göz (koʻz) va goz farqlanadi.' },
   { s: 'ü', ex: ['üç', 'gün', 'süt'], d: 'Lablarni «u» deganday choʻzing, tilni «i» holatida tuting. Oʻzbekcha «u» bilan adashtirmang.' },
   { s: 'ı', ex: ['kız', 'ılık', 'altı'], d: 'Nuqtasiz ı — qisqa, ogʻiz orqasida aytiladigan «i». Oʻzbekcha «qiz» soʻzidagi i ga yaqin. kız (qiz) va kiz farqlanadi.' },
-  { s: 'i', ex: ['iyi', 'bir', 'ev'], d: 'Nuqtali i — aniq, oldingi «i». Katta harfi İ (nuqtali).' },
+  { s: 'i', ex: ['iyi', 'bir', 'dil'], d: 'Nuqtali i — aniq, oldingi «i». Katta harfi İ (nuqtali).' },
   { s: 'ğ', ex: ['dağ', 'öğretmen', 'yağmur'], d: 'Yumshoq g aytilmaydi! U oldingi unlini choʻzadi: dağ → «daa», öğretmen → «ööretmen».' },
   { s: 'c · ç', ex: ['cami', 'çay', 'öğrenci'], d: 'c — oʻzbekcha «j» (cami = jome), ç — «ch» (çay = choy).' },
   { s: 'ş', ex: ['şehir', 'beş', 'kış'], d: 'ş — oʻzbekcha «sh».' },
@@ -676,7 +676,7 @@ function renderSounds() {
       h('div', { class: 'ex' }, h('span', { class: 'ipa-s', text: x.s }), h('span', { class: 'small', style: 'flex:1;min-width:0', text: x.d })),
       h('div', { class: 'chips' }, x.ex.map(w => h('button', { class: 'chip blue', type: 'button', lang: 'tr', title: 'Eshitish', onclick: () => speak(w) }, w, ipaOf(w) ? h('span', { class: 'ipa', text: ipaOf(w) }) : null)))
     )),
-    h('li', null, h('b', { text: 'Belgilar' }), h('span', { class: 'small', text: 'ˈ — urgʻu: undan keyingi boʻgʻin kuchliroq aytiladi, masalan water /ˈwɔːtɚ/. ː — unli choʻzib aytiladi. ʃ = sh, tʃ = ch, dʒ = j (jon), ʒ = j (jurnal), j = y.' }))
+    h('li', null, h('b', { text: 'Belgilar' }), h('span', { class: 'small', text: 'ˈ — urgʻu: undan keyingi boʻgʻin kuchliroq aytiladi, masalan şimdi /ˈʃimdi/. ː — unli choʻzib aytiladi. ʃ = sh, tʃ = ch, dʒ = j (jon), ʒ = j (jurnal), j = y.' }))
   ));
 }
 function renderGuides() { renderRules('gRules'); renderRules('tRules'); renderSounds(); }
@@ -1811,7 +1811,7 @@ function renderTarjima() {
         'Decide if the student answer has the same meaning in correct, natural Uzbek (Latin script). Ignore capital letters, punctuation and the apostrophe style (oʻ or o\', gʻ or g\'); other correct wordings and word orders are fine. If it is wrong, explain which Turkish words or grammar the student misunderstood. ' +
         'Reply with ONLY this JSON: {"correct": true or false, "score": 0-100, "corrected": "a correct Uzbek translation close to the student answer", "mistakes": [{"wrong": "wrong part", "right": "correct part", "why": "short explanation in Uzbek Latin script"}], "tip": "one short tip in Uzbek Latin script"}. ' +
         'Explanations must be in simple Uzbek (Latin script), at most 2 sentences each. If the answer is correct, "mistakes" must be [].'
-      : 'You are a friendly Turkish teacher for an Uzbek speaker. ' + LEARNER() + ' The student translated an Uzbek sentence into English.\n' +
+      : 'You are a friendly Turkish teacher for an Uzbek speaker. ' + LEARNER() + ' The student translated an Uzbek sentence into Turkish.\n' +
         'Uzbek sentence: "' + s.uz + '"\nReference translation: "' + s.en + '"\nStudent answer: "' + st.text.slice(0, 300) + '"\n' +
         'Decide if the student answer is a correct and natural Turkish translation (other correct wordings are fine; ignore capital letters and final punctuation). ' +
         'Reply with ONLY this JSON: {"correct": true or false, "score": 0-100, "corrected": "the student sentence corrected with minimal changes", "mistakes": [{"wrong": "wrong part", "right": "correct part", "why": "short explanation in Uzbek Latin script"}], "tip": "one short grammar tip in Uzbek Latin script"}. ' +
@@ -2664,7 +2664,7 @@ function grammarHints(text) {
     [/[a-zçğıöşü]{3,}(mi|mı|mu|mü)(sin|sın|sun|sün|siniz|sınız|sunuz|sünüz|yim|yım|yum|yüm) /, 'mi savol yuklamasi alohida yoziladi: öğrenci misin?'],
     [/ ben var /, '«Menda bor» — «Benim … var» deyiladi: Benim kitabım var.'],
     [/ (bir|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on) [^ ]+(lar|ler) /, 'Sondan keyin koʻplik qoʻshilmaydi: iki kitap (iki kitaplar emas).'],
-    [/ (değil) (mısın|misin) /, 'değil + mi: değil misin? (emasmisan?) — toʻgʻri, faqat mi alohida.']
+    [/ (değil) (mısın) /, 'değil + mi: değil misin? (emasmisan?) — toʻgʻri, faqat mi alohida.']
   ];
   for (const [re, msg] of rules) if (re.test(t)) out.push(msg);
   return out;

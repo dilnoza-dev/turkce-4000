@@ -53,7 +53,7 @@
 174|Öğrenciler bugün biraz isteksiz.|Talabalar bugun biroz xohishsiz.
 174|Hevesli gençlerle çalışmak güzel.|Ishtiyoqli yoshlar bilan ishlash yoqimli.
 174|Azimli bir öğrenci her zorluğu aşar.|Qatʼiyatli talaba har qanday qiyinchilikni yengadi.
-174|İşine karşı çok tutkulu.|U ishiga juda ehtirosli.
+174|İşi konusunda çok tutkulu.|U ishiga juda ehtiros bilan yondashadi.
 174|Ilımlı bir tavırla konuştu.|Moʻtadil ohangda gapirdi.
 174|Öğretmenimiz ödevler konusunda çok titiz.|Ustozimiz uy vazifalari borasida juda sinchkov.
 174|Hediyeyi özenli bir şekilde paketledi.|Sovgʻani puxta qilib oʻradi.
@@ -104,7 +104,7 @@
 177|Bu atasözü halkın bilgeliğini yansıtır.|Bu maqol xalq donishmandligini aks ettiradi.
 177|Bu tıbbi terimi anlamadım.|Bu tibbiy atamani tushunmadim.
 177|Bu sözcüğün kökeni Arapça.|Bu soʻzning kelib chiqishi arabcha.
-177|"Kitap" kelimesi iki heceden oluşur.|"Kitap" soʻzi ikki boʻgʻindan iborat.
+177|"Kitap" kelimesi iki heceden oluşur.|«Kitap» soʻzi ikki boʻgʻindan iborat.
 177|Türkçede sekiz ünlü ve yirmi bir ünsüz vardır.|Turk tilida sakkizta unli va yigirma bitta undosh bor.
 177|Türkçe, ekler sayesinde yeni kelimeler üretir.|Turk tili qoʻshimchalar yordamida yangi soʻzlar yasaydi.
 177|Cümlenin öznesi kim?|Gapning egasi kim?
@@ -117,7 +117,7 @@
 178|Evi ipotek ile aldık.|Uyni ipotekaga oldik.
 178|Borç için bir senet imzaladı.|Qarz uchun tilxat imzoladi.
 178|Krediye babam kefil oldu.|Kreditga otam kafil boʻldi.
-178|Avukatıma vekalet verdim.|Advokatimga ishonchnoma berdim.
+178|Avukatıma vekâlet verdim.|Advokatimga ishonchnoma berdim.
 178|Sözleşmeyi notere onaylattık.|Shartnomani notariusga tasdiqlatdik.
 178|Belgeye resmi mühür basıldı.|Hujjatga rasmiy muhr bosildi.
 178|Derneğin tüzüğünü okudun mu?|Jamiyatning nizomini oʻqidingmi?

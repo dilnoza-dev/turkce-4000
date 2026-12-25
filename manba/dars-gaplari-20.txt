@@ -2,7 +2,7 @@
 191|Kapıyı yumrukla vurdu.|Eshikni musht bilan urdi.
 191|Elini sallayarak veda etti.|Qoʻlini silkitib xayrlashdi.
 191|Bu haber hepimizi derinden sarstı.|Bu xabar barchamizni qattiq larzaga soldi.
-191|Patatesleri çatalla ez.|Kartoshkani sanchqi bilan ez.
+191|Patatesleri çatalla ez.|Kartoshkani vilka bilan ez.
 191|Portakalı sıkıp suyunu içtim.|Apelsinni siqib sharbatini ichdim.
 191|Gözlerini ovuşturarak uyandı.|Koʻzlarini ishqalab uygʻondi.
 191|Tavadaki yanıkları kazımak zor.|Tovadagi kuygan joylarni qirib olish qiyin.
@@ -101,7 +101,7 @@
 197|Mademki geldin, biraz otur.|Madomiki kelding, biroz oʻtir.
 197|Meğer o da bizim okuldanmış.|Maʼlum boʻlishicha, u ham bizning maktabdan ekan.
 197|Güya yardım edecekti, ama gelmedi.|Goʻyo yordam beradigan edi, lekin kelmadi.
-197|Bu kadar denli kötü olacağını düşünmemiştim.|Bunchalik yomon boʻlishini oʻylamagan edim.
+197|Bu denli kötü olacağını düşünmemiştim.|Bunchalik yomon boʻlishini oʻylamagan edim.
 197|Pazar dışında her gün açığız.|Yakshanbadan tashqari har kuni ochiqmiz.
 197|Fiyata kahvaltı dahil.|Narxga nonushta kiradi.
 197|Kar nedeniyle okullar tatil edildi.|Qor sababli maktablar yopildi.
@@ -114,7 +114,7 @@
 198|Köy halkı el ele verip okulu onardı.|Qishloq ahli hamjihat boʻlib maktabni taʼmirladi.
 198|Artık çok ileri gittin!|Endi haddan oshib ketding!
 198|Taksiye binerek zaman kazandık.|Taksiga oʻtirib vaqtni yutdik.
-198|Bu kadar zengin olması akıl almaz bir şey.|Uning bunchalik boy ekanligi aqlga sigʻmaydigan narsa.
+198|Önemli konularda babamdan akıl alırım.|Muhim masalalarda otamdan maslahat olaman.
 198|Ben yokken kardeşine göz kulak ol.|Men yoʻqligimda ukangga koʻz-quloq boʻl.
 198|Gerçek sonunda ortaya çıktı.|Haqiqat nihoyat oshkor boʻldi.
 198|Sabah erkenden yola çıktık.|Erta tongda yoʻlga chiqdik.
@@ -124,18 +124,18 @@
 198|Her zaman bir yolunu buluyor.|U doim bir yoʻlini topadi.
 198|Yağmurlar sele yol açtı.|Yomgʻirlar selga sabab boʻldi.
 198|Bu sorunla tek başına başa çıkamazsın.|Bu muammoni yolgʻiz oʻzing uddalay olmaysan.
-198|Polis kaçak mallara el koydu.|Politsiya kontrabanda mollarni musodara qildi.
+198|Polis kaçak mallara el koydu.|Politsiya kontrabanda tovarlarni musodara qildi.
 198|O sırada harika bir fikir aklına geldi.|Shu payt uning esiga ajoyib fikr keldi.
 198|Havaalanında beklerken vakit öldürmek için kitap okudum.|Aeroportda kutayotib vaqt oʻtkazish uchun kitob oʻqidim.
 199|Bir kere kafasına koydu mu, mutlaka yapar.|Bir marta koʻngliga tugib qoʻydimi, albatta qiladi.
-199|Kavga yüzünden partinin tadı kaçtı.|Janjal tufayli bazmning tatigan joyi qolmadi.
+199|Kavga yüzünden partinin tadı kaçtı.|Janjal tufayli bazmning zavqi qochdi.
 199|Zengin olunca burnu havada oldu.|Boyib ketgach burni koʻtarilib qoldi.
 199|Sözlerinle annenin kalbini kırdın.|Soʻzlaring bilan onangning koʻnglini ogʻritding.
 199|Zor zamanımda herkes bana sırtını döndü.|Qiyin kunimda hamma mendan yuz oʻgirdi.
 199|Bu hastalığı hafife alma.|Bu kasallikka yengil qarama.
 199|Yalan söyleyince başı derde girdi.|Yolgʻon gapirgani uchun boshi balogʻa qoldi.
 199|Kırdığın arkadaşının gönlünü al.|Ranjitgan doʻstingning koʻnglini ol.
-199|Cevap dilinin ucunda oldu ama söyleyemedi.|Javob tilining uchida turdi, lekin ayta olmadi.
+199|Cevap dilinin ucunda olduğu hâlde söyleyemedi.|Javob tilining uchida turgan boʻlsa ham, ayta olmadi.
 199|Çocuk kaybolunca annesinin yüreği ağzına geldi.|Bola yoʻqolganda onasining yuragi ogʻziga tiqildi.
 199|Komşuların konuşmasına kulak misafiri oldum.|Qoʻshnilarning suhbatini tasodifan eshitib qoldim.
 199|Komşumuz bu gürültüden neredeyse aklını kaçıracak.|Qoʻshnimiz bu shovqindan sal boʻlmasa aqldan ozadi.
@@ -157,5 +157,5 @@
 200|Bir bardak su içince kendine geldi.|Bir stakan suv ichgach oʻziga keldi.
 200|Bu kadar beklemekten sabrım taştı.|Shuncha kutishdan sabr kosam toʻldi.
 200|Her konuda kılı kırk yarıyor.|Har masalada qilni qirqqa yoradi.
-200|Babam haberi duyunca tepesi attı.|Otam xabarni eshitib jahli chiqdi.
+200|Haberi duyunca babamın tepesi attı.|Xabarni eshitib otamning jahli chiqdi.
 200|Akşam yemeğinde havadan sudan konuştuk.|Kechki ovqatda u yoq-bu yoqdan gaplashdik.

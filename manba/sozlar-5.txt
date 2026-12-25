@@ -35,7 +35,7 @@ güçlü|kuchli|a
 savaş|urush|n
 barış|tinchlik|n
 hizmet|xizmat|n
-ünlü|mashhur|a
+ünlü|mashhur; unli (tovush)|a
 başarılı|muvaffaqiyatli|a
 belli|maʼlum, aniq|a
 sanki|goʻyo|c
@@ -65,7 +65,7 @@ siyasi|siyosiy|a
 anlam|maʼno|n
 anlamına gelmek|anglatmoq|v
 fark etmek|payqamoq|v
-farketmez|farqi yoʻq|x
+fark etmez|farqi yoʻq|x
 öğrenim|oʻqish, taʼlim|n
 hayal|xayol, orzu|n
 hayal etmek|tasavvur qilmoq|v
@@ -77,7 +77,7 @@ emin|ishonchli, amin|a
 şüphe|shubha|n
 kuşku|shubha|n
 inanç|eʼtiqod, ishonch|n
-fikir vermek|fikr bildirmoq|v
+fikir vermek|fikr (gʻoya) bermoq|v
 katılmak|qatnashmoq; qoʻshilmoq|v
 karşılaştırmak|solishtirmoq|v
 açıklamak|tushuntirmoq; eʼlon qilmoq|v
@@ -102,7 +102,7 @@ kıskanç|rashkchi, hasadgoʻy|a
 inatçı|qaysar|a
 sevimli|yoqimli, sevimli|a
 komik|kulgili|a
-sakar|beparvo, qoʻli qaltiroq|a
+sakar|epchil emas, qoʻlidan narsa tushib ketadigan|a
 # 56-dars: tashqi koʻrinish
 boy|boʻy|n
 uzun boylu|baland boʻyli|a
@@ -198,7 +198,7 @@ varış|yetib kelish|n
 kalkış|joʻnash, uchish|n
 gecikme|kechikish|n
 iptal|bekor qilish|n
-aktarma|oʻtirib oʻtish (reys)|n
+aktarma|boshqa transportga oʻtish|n
 pencere kenarı|deraza yoni|n
 koridor|yoʻlak|n
 emniyet kemeri|xavfsizlik kamari|n
@@ -232,7 +232,7 @@ kilo almak|semirmoq|v
 # 62-dars: tana 2
 omuz|yelka|n
 dirsek|tirsak|n
-bilek|bilak|n
+bilek|bilak boʻgʻimi (kaft bilan qoʻl tutashgan joy)|n
 diz|tizza|n
 topuk|tovon|n
 göğüs|koʻkrak|n

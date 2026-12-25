@@ -17,13 +17,13 @@
 31|Hemen gel!|Darhol kel!
 31|Yine geç kaldın.|Yana kechikding.
 31|Lütfen tekrar söyle.|Iltimos, yana ayt.
-31|Ben zaten biliyorum.|Men allaqachon bilaman.
+31|Ben zaten biliyorum.|Men shundoq ham bilaman.
 32|Gelmedim çünkü hastaydım.|Kelmadim, chunki kasal edim.
 32|Eğer vaktin varsa bize gel.|Agar vaqting boʻlsa, bizga kel.
 32|Çay veya kahve?|Choymi yoki qahva?
 32|Yarın ya da öbür gün gelirim.|Ertaga yoki indinga kelaman.
 32|Gitmek istiyorum, fakat param yok.|Ketmoqchiman, lekin pulim yoʻq.
-32|Biliyorum ki sen haklısın.|Bilaman-ki, sen haqsan.
+32|Biliyorum ki sen haklısın.|Bilamanki, sen haqsan.
 32|Böyle konuşma!|Bunday gapirma!
 32|Öyle mi? Bilmiyordum.|Shundaymi? Bilmagan ekanman.
 32|Şöyle yap: önce oku, sonra yaz.|Mana bunday qil: avval oʻqi, keyin yoz.
@@ -60,7 +60,7 @@
 34|Bir fincan kahve istiyorum.|Bir finjon qahva xohlayman.
 34|Çatal ve bıçak yok.|Vilka va pichoq yoʻq.
 34|Bir kaşık daha getirir misiniz?|Yana bitta qoshiq olib kelasizmi?
-34|Tabak çok sıcak.|Likopcha juda issiq.
+34|Tabak çok sıcak.|Tarelka juda issiq.
 34|Yemek çok lezzetli!|Ovqat juda mazali!
 34|Afiyet olsun!|Yoqimli ishtaha!
 34|Ne içecek istersiniz?|Qanday ichimlik xohlaysiz?
@@ -119,7 +119,7 @@
 37|Kız annesine çok benziyor.|Qiz onasiga juda oʻxshaydi.
 37|Çantamı burada bıraktım.|Sumkamni shu yerda qoldirdim.
 37|Elimi tut.|Qoʻlimni ushla.
-37|Bana bu hikayeyi anlat.|Menga bu hikoyani aytib ber.
+37|Bana bu hikâyeyi anlat.|Menga bu hikoyani aytib ber.
 37|Bu kutuyu taşıyabilir misin?|Bu qutini koʻtara olasanmi?
 38|Çocuk düştü ama ağlamadı.|Bola yiqildi, lekin yigʻlamadi.
 38|Çöpü at, lütfen.|Iltimos, axlatni tashla.

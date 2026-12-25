@@ -38,7 +38,7 @@ ağ|tarmoq|n
 site|sayt|n
 kullanıcı|foydalanuvchi|n
 giriş yapmak|kirmoq (tizimga)|v
-yapay zeka|sunʼiy intellekt|n
+yapay zekâ|sunʼiy intellekt|n
 robot|robot|n
 # 73-dars: feʼllar 6
 yaklaşmak|yaqinlashmoq|v
@@ -89,7 +89,7 @@ bu yüzden|shuning uchun|d
 o yüzden|shu sababli|d
 yine de|baribir|d
 oysa|holbuki|c
-halbuki|holbuki|c
+hâlbuki|holbuki|c
 ise|esa|c
 hem de|hamda|c
 dahi|hatto|d
@@ -165,7 +165,7 @@ mantı|manti|n
 lahmacun|lahmajun|n
 baklava|pahlava|n
 lokum|lokum (shirinlik)|n
-simit|simit (bubliklar)|n
+simit|simit (kunjutli halqa non)|n
 # 79-dars: kiyim va moda 2
 kumaş|mato|n
 yün|jun|n

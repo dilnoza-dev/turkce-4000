@@ -22,17 +22,17 @@ titremek|titramoq|v
 # 92-dars: feʼllar 9
 söz etmek|tilga olmoq|v
 bahsetmek|gapirmoq (haqida)|v
-belirtmek|taʼkidlamoq|v
+belirtmek|aytib oʻtmoq, koʻrsatmoq|v
 vurgulamak|urgʻu bermoq|v
 tanımlamak|taʼriflamoq|v
-özetlemek|xulosalamoq|v
+özetlemek|qisqacha bayon qilmoq|v
 tercüme etmek|tarjima qilmoq|v
 telaffuz etmek|talaffuz qilmoq|v
 hecelemek|hijjalamoq|v
 not almak|yozib olmoq (eslatma)|v
 işaret etmek|ishora qilmoq|v
 sorun çıkarmak|muammo chiqarmoq|v
-sorgulamak|soʻroq qilmoq|v
+sorgulamak|soʻroq qilmoq; shubha ostiga olmoq|v
 itiraz etmek|eʼtiroz bildirmoq|v
 ikna etmek|ishontirmoq|v
 uyarmak|ogohlantirmoq|v
@@ -112,7 +112,7 @@ plastik atık|plastik chiqindi|n
 enerji tasarrufu|energiya tejash|n
 tasarruf etmek|tejamoq|v
 güneş enerjisi|quyosh energiyasi|n
-rüzgar enerjisi|shamol energiyasi|n
+rüzgâr enerjisi|shamol energiyasi|n
 iklim değişikliği|iqlim oʻzgarishi|n
 küresel ısınma|global isish|n
 sera gazı|issiqxona gazi|n
@@ -193,7 +193,7 @@ bir yandan|bir tomondan|d
 aslına bakarsan|aslini olganda|d
 bana kalırsa|menimcha|d
 kısacası|qisqasi|d
-her halde|ehtimol, shekilli|d
+herhâlde|ehtimol, shekilli|d
 ne olursa olsun|nima boʻlsa ham|d
 en azından|hech boʻlmaganda|d
 her ihtimale karşı|har ehtimolga qarshi|d

@@ -47,7 +47,7 @@ tapu|mulk hujjati|n
 ipotek|ipoteka|n
 senet|veksel, tilxat|n
 kefil|kafil|n
-vekalet|ishonchnoma|n
+vekâlet|ishonchnoma|n
 noter|notarius|n
 mühür|muhr|n
 tüzük|nizom|n
@@ -146,7 +146,7 @@ algı|idrok, tasavvur|n
 tavır|munosabat, xatti-harakat|n
 rakam|raqam|n
 # 183-dars: madaniyat va meros
-medeniyet|madaniyat, sivilizatsiya|n
+medeniyet|sivilizatsiya, tamaddun|n
 uygarlık|sivilizatsiya|n
 töre|urf-odat|n
 görenek|odat|n
@@ -204,7 +204,7 @@ ayırt etmek|farqlamoq|v
 açığa çıkarmak|fosh qilmoq|v
 ihmal etmek|eʼtiborsiz qoldirmoq|v
 yetki vermek|vakolat bermoq|v
-göz ardı etmek|eʼtiborga olmaslik|v
+göz ardı etmek|eʼtiborga olmaslik, nazardan chetda qoldirmoq|v
 ispat etmek|isbot qilmoq|v
 rehberlik etmek|yoʻl-yoʻriq koʻrsatmoq|v
 devam ettirmek|davom ettirmoq|v
@@ -290,7 +290,7 @@ bunalmak|siqilmoq|v
 sıkılmak|zerikmoq|v
 coşmak|joʻshmoq|v
 kızarmak|qizarmoq|v
-hıçkırmak|hiqillab yigʻlamoq|v
+hıçkırmak|hiqichoq tutmoq; hiqillab yigʻlamoq|v
 kekelemek|duduqlanmoq|v
 # 190-dars: B2 feʼllar 6 (fikr)
 kavramak|tushunib yetmoq|v
@@ -312,7 +312,7 @@ odaklanmak|diqqatni jamlamoq|v
 yoğunlaşmak|jamlanmoq; quyuqlashmoq|v
 dalmak|shoʻngʻimoq; berilib ketmoq|v
 öğütlemek|nasihat qilmoq|v
-mırıldanmak|gʻoʻngʻillamoq|v
+mırıldanmak|gʻoʻldiramoq, minghillamoq|v
 # 191-dars: B2 feʼllar 7 (harakat)
 vurmak|urmoq|v
 savurmak|sovurmoq, uloqtirmoq|v
@@ -333,7 +333,7 @@ sıçramak|sakramoq|v
 yorulmak|charchamoq|v
 çakmak|qoqmoq (mix)|v
 takmak|taqmoq|v
-sökmek|sokmoq, ajratib olmoq|v
+sökmek|soʻkmoq, ajratib olmoq (qismlarga)|v
 # 192-dars: B2 feʼllar 8 (jarayon)
 çürümek|chirimoq|v
 paslanmak|zanglamoq|v
@@ -445,7 +445,7 @@ bilakis|aksincha|c
 gene de|baribir|d
 şayet|agar|c
 mademki|madomiki|c
-meğer|koʻrinishidan, ma'lum boʻlishicha|d
+meğer|maʼlum boʻlishicha, … ekan|d
 meğerse|ma'lum boʻlishicha|d
 güya|go'yo|d
 denli|darajada|r
@@ -464,7 +464,7 @@ bakımından|jihatidan|r
 el ele vermek|hamjihat boʻlmoq|x
 ileri gitmek|haddan oshmoq|x
 zaman kazanmak|vaqt yutmoq|x
-akıl almak|aqlga sigʻmoq|x
+akıl almak|maslahat olmoq|x
 göz kulak olmak|koʻz-quloq boʻlmoq|x
 ortaya çıkmak|paydo boʻlmoq, oshkor boʻlmoq|x
 yola çıkmak|yoʻlga chiqmoq|x
@@ -483,7 +483,7 @@ elden çıkarmak|sotib yubormoq, qoʻldan chiqarmoq|x
 ön plana çıkmak|birinchi oʻringa chiqmoq|x
 # 199-dars: iboralar 4
 kafasına koymak|koʻngliga tugib qoʻymoq|x
-tadı kaçmak|tatigan joyi qolmaslik|x
+tadı kaçmak|zavqi (taʼmi) qochmoq|x
 burnu havada olmak|burni koʻtarilgan boʻlmoq|x
 kalbini kırmak|koʻnglini ogʻritmoq|x
 sırtını dönmek|yuz oʻgirmoq|x

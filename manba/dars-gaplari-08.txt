@@ -22,7 +22,7 @@
 77|İki şehir arasındaki mesafe ne kadar?|Ikki shahar orasidagi masofa qancha?
 77|Arabanın hızı çok yüksek.|Mashinaning tezligi juda baland.
 77|Hangi yöne gidiyoruz?|Qaysi tomonga ketyapmiz?
-77|Rüzgar kuzeyden esiyor.|Shamol shimoldan esyapti.
+77|Rüzgâr kuzeyden esiyor.|Shamol shimoldan esyapti.
 77|Güneş doğudan doğar, batıdan batar.|Quyosh sharqdan chiqib, gʻarbdan botadi.
 77|Antalya Türkiye'nin güneyinde.|Antaliya Turkiyaning janubida.
 77|Yolun kenarında bekle.|Yoʻl chekkasida kut.
@@ -84,12 +84,12 @@
 81|Herkes oy vermeli.|Hamma ovoz berishi kerak.
 81|Kanunlar herkes için aynı.|Qonunlar hamma uchun bir xil.
 81|Mahkeme kararını verdi.|Sud oʻz qarorini chiqardi.
-81|Hakim çok adil biri.|Sudya juda adolatli inson.
+81|Hâkim çok adil biri.|Sudya juda adolatli inson.
 81|Hırsızlık bir suçtur.|Oʻgʻrilik jinoyatdir.
 81|Hızlı gittiği için ceza aldı.|Tez yurgani uchun jarima oldi.
 81|Ağabeyim askerde.|Akam armiyada.
 81|Vatanımızı çok seviyoruz.|Vatanimizni juda yaxshi koʻramiz.
-81|Bayrak rüzgarda dalgalanıyor.|Bayroq shamolda hilpirayapti.
+81|Bayrak rüzgârda dalgalanıyor.|Bayroq shamolda hilpirayapti.
 81|Özgürlük ve adalet çok önemli.|Erkinlik va adolat juda muhim.
 82|Bilim hayatımızı kolaylaştırıyor.|Fan hayotimizni osonlashtiryapti.
 82|O ünlü bir bilim insanı.|U mashhur olim.
@@ -103,12 +103,12 @@
 82|Türk edebiyatını okumak istiyorum.|Turk adabiyotini oʻqimoqchiman.
 82|Profesör bir makale yazdı.|Professor maqola yozdi.
 82|Bu bilginin kaynağı ne?|Bu maʼlumotning manbasi nima?
-82|Uluğbek büyük bir bilim insanıydı.|Ulugʻbek buyuk olim edi.
+82|Uluğ Bey büyük bir bilim insanıydı.|Ulugʻbek buyuk olim edi.
 82|Bilimsel bir dergi okuyorum.|Ilmiy jurnal oʻqiyapman.
 83|Sanat hayatı güzelleştirir.|Sanʼat hayotni goʻzal qiladi.
 83|Bu eser çok ünlü.|Bu asar juda mashhur.
 83|Orhan Pamuk'un romanını okudum.|Orhan Pamukning romanini oʻqidim.
-83|Navoi büyük bir şairdir.|Navoiy buyuk shoirdir.
+83|Nevai büyük bir şairdir.|Navoiy buyuk shoirdir.
 83|Bu şiiri ezberledim.|Bu sheʼrni yodladim.
 83|Ninem bana masal anlatırdı.|Buvim menga ertak aytib berardi.
 83|Ressam bir manzara resmi yaptı.|Rassom manzara rasmini chizdi.
@@ -145,7 +145,7 @@
 85|Haklısın, ben yanıldım.|Haqsan, men adashdim.
 85|Ne güzel bir haber!|Qanday yaxshi xabar!
 85|Hapşu! — Çok yaşa! — Sen de gör!|Apchxi! — Salomat boʻl! — Sen ham!
-85|Başın sağ olsun, deden çok iyi bir insandı.|Bosh sogʻligʻi tilayman, bobong juda yaxshi inson edi.
+85|Başın sağ olsun, deden çok iyi bir insandı.|Taʼziyamni qabul qil, bobong juda yaxshi inson edi.
 85|Oğlun gelmiş, gözün aydın!|Oʻgʻling kelibdi, koʻzing yorugʻ!
 85|Yeni eviniz hayırlı olsun!|Yangi uyingiz muborak boʻlsin!
 85|İyi yolculuklar, kendine iyi bak.|Oq yoʻl, oʻzingga ehtiyot boʻl.

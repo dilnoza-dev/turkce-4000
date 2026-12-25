@@ -27,7 +27,7 @@ engel|toʻsiq|n
 tehdit|tahdid|n
 şiddet|zoʻravonlik|n
 cesaret|jasorat|n
-onur|shon-sharaf|n
+onur|sharaf, or-nomus|n
 zafer|gʻalaba|n
 yenilgi|magʻlubiyat|n
 emek|mehnat|n
@@ -58,7 +58,7 @@ olumlu|ijobiy|a
 olumsuz|salbiy|a
 yaygın|keng tarqalgan|a
 olağanüstü|favqulodda|a
-imkansız|imkonsiz|a
+imkânsız|imkonsiz|a
 orijinal|asl, original|a
 sahte|soxta|a
 # 104-dars: sifatlar 7
@@ -123,7 +123,7 @@ protesto|norozilik|n
 isyan|qoʻzgʻolon|n
 örgüt|tashkilot|n
 dernek|jamiyat, uyushma|n
-işbirliği|hamkorlik|n
+iş birliği|hamkorlik|n
 # 107-dars: huquq
 hukuk|huquq|n
 dava|sud ishi, daʼvo|n
@@ -141,10 +141,10 @@ cezaevi|qamoqxona|n
 suçlu|aybdor, jinoyatchi|a
 suçsuz|aybsiz|a
 kanıt|dalil|n
-şikayet|shikoyat|n
-şikayet etmek|shikoyat qilmoq|v
+şikâyet|shikoyat|n
+şikâyet etmek|shikoyat qilmoq|v
 yasal|qonuniy|a
-yasadışı|noqonuniy|a
+yasa dışı|noqonuniy|a
 # 108-dars: iqtisod 2
 piyasa|bozor (iqtisod)|n
 artış|oʻsish, koʻpayish|n
@@ -168,7 +168,7 @@ mali|moliyaviy|a
 bedava|tekin|a
 # 109-dars: tibbiyot
 tıp|tibbiyot|n
-hekim|shifokor, hakim|n
+hekim|shifokor, tabib|n
 uzman|mutaxassis|n
 cerrah|jarroh|n
 hastalık izni|kasallik taʼtili|n
@@ -279,7 +279,7 @@ Kuran|Qurʼon|n
 mescit|masjid (kichik)|n
 imam|imom|n
 hac|haj|n
-zekat|zakot|n
+zekât|zakot|n
 sadaka|sadaqa|n
 günah|gunoh|n
 sevap|savob|n
@@ -288,7 +288,7 @@ cehennem|doʻzax|n
 melek|farishta|n
 şeytan|shayton|n
 ibadet|ibodat|n
-hoca|ustoz; hoji, mulla|n
+hoca|ustoz; domla, imom|n
 manevi|maʼnaviy|a
 maddi|moddiy|a
 hoşgörü|bagʻrikenglik|n

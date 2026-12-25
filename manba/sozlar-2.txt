@@ -36,7 +36,7 @@ hava|havo; ob-havo|n
 güneş|quyosh|n
 yağmur|yomgʻir|n
 kar|qor|n
-rüzgar|shamol|n
+rüzgâr|shamol|n
 bulut|bulut|n
 sıcaklık|harorat|n
 derece|daraja|n
@@ -194,7 +194,7 @@ gömlek|koʻylak (erkaklar)|n
 pantolon|shim|n
 etek|yubka|n
 ceket|kurtka, pidjak|n
-mont|palto, kurtka|n
+mont|kurtka|n
 ayakkabı|poyabzal, tufli|n
 çorap|paypoq|n
 şapka|shlyapa, qalpoq|n

@@ -5,7 +5,7 @@
 11|Bir günde yirmi dört saat var.|Bir kunda yigirma toʻrt soat bor.
 11|Haftada iki gün spor yapıyorum.|Haftada ikki kun sport bilan shugʻullanaman.
 11|Sabah erken kalkıyorum.|Ertalab erta turaman.
-11|Akşam ne yapıyorsun?|Kechqurun nima qilyapsan?
+11|Akşam ne yapıyorsun?|Kechqurun nima qilasan?
 11|Gece geç uyuyorum.|Kechasi kech uxlayman.
 11|Hafta sonu ailemle oluyorum.|Dam olish kunlari oilam bilan boʻlaman.
 11|Geçen yıl Türkiye'ye gittim.|Oʻtgan yili Turkiyaga bordim.
@@ -18,15 +18,15 @@
 12|Cuma günü camiye gidiyoruz.|Juma kuni masjidga boramiz.
 12|Cumartesi ve pazar tatil.|Shanba va yakshanba dam olish kuni.
 12|Çarşamba akşamı görüşelim.|Chorshanba kechqurun koʻrishaylik.
-12|En sevdiğin mevsim hangisi?|Eng yoqtirgan faslingiz qaysi?
+12|En sevdiğin mevsim hangisi?|Eng yoqtirgan fasling qaysi?
 12|İlkbaharda her yer yeşil.|Bahorda hamma joy yashil.
 12|Yazın hava çok sıcak.|Yozda havo juda issiq.
 12|Sonbaharda yağmur yağıyor.|Kuzda yomgʻir yogʻadi.
 12|Kışın kar yağıyor.|Qishda qor yogʻadi.
-12|Bugün güneş var ama rüzgar da var.|Bugun quyosh bor, lekin shamol ham bor.
+12|Bugün güneş var ama rüzgâr da var.|Bugun quyosh bor, lekin shamol ham bor.
 12|Gökyüzünde bulut yok.|Osmonda bulut yoʻq.
 12|Hava sıcaklığı otuz derece.|Havo harorati oʻttiz daraja.
-13|Ocak ayında çok soğuk.|Yanvarda juda sovuq.
+13|Ocak ayında hava çok soğuk.|Yanvarda havo juda sovuq.
 13|Benim doğum günüm mart ayında.|Mening tugʻilgan kunim mart oyida.
 13|Okul eylülde başlıyor.|Maktab sentabrda boshlanadi.
 13|Haziran, temmuz ve ağustos yaz ayları.|Iyun, iyul va avgust yoz oylari.
@@ -38,7 +38,7 @@
 13|Şubat en kısa ay.|Fevral eng qisqa oy.
 13|Tatilin ilk günü denize gittik.|Taʼtilning birinchi kuni dengizga bordik.
 13|Yılın son günü aralığın otuz biri.|Yilning oxirgi kuni dekabrning oʻttiz biri.
-13|Yeniden başlayalım.|Qaytadan boshlaymiz.
+13|Yeniden başlayalım.|Qaytadan boshlaylik.
 14|Ne yapıyorsun?|Nima qilyapsan?
 14|Ben öğretmen olmak istiyorum.|Men oʻqituvchi boʻlmoqchiman.
 14|Yarın bize gel.|Ertaga bizga kel.
@@ -135,7 +135,7 @@
 20|Ayakkabılarını çıkar, lütfen.|Iltimos, poyabzalingni yech.
 20|Kışın kalın mont giyiyoruz.|Qishda qalin kurtka kiyamiz.
 20|Şapka ve eldiven al.|Shlyapa va qoʻlqop ol.
-20|Kazağın çok yakışmış.|Sviteringiz juda yarashibdi.
+20|Kazağın çok yakışmış.|Svitering juda yarashibdi.
 20|Hangi beden giyiyorsunuz?|Qaysi oʻlchamni kiyasiz?
 20|Çantam çok ağır.|Sumkam juda ogʻir.
 20|Telefonum cebimde.|Telefonim choʻntagimda.

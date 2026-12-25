@@ -116,12 +116,12 @@ casus|josus|n
 ihbar|xabar berish (politsiyaga)|n
 savcı|prokuror|n
 jüri|hakamlar hayʼati|n
-mahkum|mahkum|n
+mahkûm|mahkum|n
 icra|ijro|n
 tazminat|tovon puli|n
 ihlal|buzish|n
 zulüm|zulm|n
-rehin|garov (odam yoki narsa)|n
+rehin|garov|n
 esir|asir|n
 hüküm|hukm|n
 yemin|qasam|n
@@ -149,7 +149,7 @@ birlik|birlik, ittifoq|n
 # 158-dars: kasalliklar va davolash
 astım|astma|n
 migren|migren|n
-ülser|yara (oshqozon)|n
+ülser|oshqozon yarasi|n
 kolesterol|xolesterin|n
 obezite|semizlik|n
 ishal|ich ketishi|n
@@ -172,7 +172,7 @@ göz kapağı|qovoq (koʻz)|n
 kirpik|kiprik|n
 şakak|chakka|n
 ense|ensa|n
-dişeti|milk|n
+diş eti|milk|n
 kalça|son, bel-son|n
 baldır|boldir|n
 ayak bileği|toʻpiq|n
@@ -244,7 +244,7 @@ alay|masxara|n
 kin|adovat, kek|n
 ısrar|qatʼiy turib olish|n
 ihmal|eʼtiborsizlik|n
-inkar|inkor|n
+inkâr|inkor|n
 itiraz|eʼtiroz|n
 uyarı|ogohlantirish|n
 onay|tasdiq|n
@@ -291,10 +291,10 @@ koy|qoʻltiq (kichik)|n
 gölet|hovuz (kichik koʻl)|n
 pınar|buloq|n
 çakıl|shagʻal|n
-boğaz|boʻgʻoz|n
+boğaz|boʻgʻoz; tomoq|n
 baraj|toʻgʻon|n
 # 165-dars: hayvonlar
-köpek balığı|akula|n
+hindi|kurka|n
 ahtapot|sakkizoyoq|n
 denizanası|meduza|n
 timsah|timsoh|n

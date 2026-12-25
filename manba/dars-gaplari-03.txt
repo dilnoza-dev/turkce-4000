@@ -3,7 +3,7 @@
 21|Fiyatı çok yüksek.|Narxi juda baland.
 21|Bu ayakkabı çok ucuz.|Bu poyabzal juda arzon.
 21|Saat çok pahalı.|Soat juda qimmat.
-21|Yakında bir dükkan var mı?|Yaqin atrofda doʻkon bormi?
+21|Yakında bir dükkân var mı?|Yaqin atrofda doʻkon bormi?
 21|Marketten ekmek ve süt aldım.|Marketdan non va sut oldim.
 21|Kartla ödeyebilir miyim?|Karta bilan toʻlasam boʻladimi?
 21|Paran var mı?|Puling bormi?
@@ -109,7 +109,7 @@
 28|Film bitince ağladım.|Film tugaganda yigʻladim.
 28|Annemi çok özledim.|Onamni juda sogʻindim.
 28|Bu filmi çok beğendim.|Bu film menga juda yoqdi.
-28|Babam bana kızdı.|Otam menga jahli chiqdi.
+28|Babam bana kızdı.|Otamning mendan jahli chiqdi.
 28|Bu habere çok sevindim.|Bu xabardan juda sevindim.
 28|Üzülme, her şey iyi olacak.|Xafa boʻlma, hammasi yaxshi boʻladi.
 28|Umudumu kaybetmiyorum.|Umidimni yoʻqotmayman.

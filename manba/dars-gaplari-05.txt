@@ -72,7 +72,7 @@
 45|Altın yüzüğüm var.|Oltin uzugim bor.
 45|Gümüş çok pahalı değil.|Kumush unchalik qimmat emas.
 45|Pencerenin camı kırık.|Derazaning oynasi singan.
-45|Bir kağıt ve kalem ver.|Bir varaq qogʻoz va ruchka ber.
+45|Bir kâğıt ve kalem ver.|Bir varaq qogʻoz va ruchka ber.
 45|Plastik şişe kullanma.|Plastik shisha ishlatma.
 45|Ahşap masa çok güzel.|Yogʻoch stol juda chiroyli.
 45|Özbekistan pamuk ve ipekle meşhur.|Oʻzbekiston paxta va ipak bilan mashhur.
@@ -122,7 +122,7 @@
 47|Vergi ödemek herkesin görevi.|Soliq toʻlash har bir kishining burchi.
 47|İki ülke arasında ticaret artıyor.|Ikki mamlakat oʻrtasida savdo oʻsyapti.
 48|Okul öğrencilere kitap sağlıyor.|Maktab oʻquvchilarni kitob bilan taʼminlaydi.
-48|Dedem bu evi kendi kurdu.|Bobom bu uyni oʻzi qurgan.
+48|Dedem bu şirketi kendi kurdu.|Bobom bu kompaniyani oʻzi qurgan.
 48|Otobüse zor yetiştim.|Avtobusga zoʻrgʻa ulgurdim.
 48|Çocuklar çok çabuk büyüyor.|Bolalar juda tez oʻsyapti.
 48|Çiçek susuzluktan öldü.|Gul suvsizlikdan qurib qoldi.

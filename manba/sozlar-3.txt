@@ -3,7 +3,7 @@ para|pul|n
 fiyat|narx|n
 ucuz|arzon|a
 pahalı|qimmat|a
-dükkan|doʻkon|n
+dükkân|doʻkon|n
 market|market, doʻkon|n
 çarşı|bozor (rasta)|n
 satmak|sotmoq|v
@@ -228,7 +228,7 @@ biraz|biroz|d
 hemen|darhol|d
 yine|yana|d
 tekrar|takror, yana|d
-zaten|baribir, allaqachon|d
+zaten|shundoq ham, oʻzi|d
 # 32-dars: eng koʻp ishlatiladigan soʻzlar 2
 çünkü|chunki|c
 eğer|agar|c
@@ -276,9 +276,9 @@ kafe|kafe|n
 menü|menyu|n
 hesap|hisob|n
 sipariş|buyurtma|n
-tabak|likopcha|n
+tabak|tarelka|n
 bardak|stakan|n
-fincan|piyola, finjon|n
+fincan|finjon, kichik chashka|n
 çatal|vilka|n
 kaşık|qoshiq|n
 bıçak|pichoq|n
@@ -310,7 +310,7 @@ konser|konsert|n
 hobi|xobbi|n
 resim|rasm|n
 boş zaman|boʻsh vaqt|n
-eğlence|koʻngilochar, dam olish|n
+eğlence|koʻngilxushlik|n
 eğlenmek|maza qilmoq|v
 yarışma|musobaqa|n
 # 36-dars: sayohat va mehmonxona

@@ -9,7 +9,7 @@
 131|Kızım piyano çalıyor.|Qizim pianino chaladi.
 131|Gitar çalmayı öğreniyorum.|Gitara chalishni oʻrganyapman.
 131|Keman çok zor bir çalgı.|Skripka juda qiyin cholgʻu.
-131|Davul sesi uzaktan geliyordu.|Baraban ovozi uzoqdan kelardi.
+131|Davul sesi uzaktan geliyordu.|Nogʻora ovozi uzoqdan kelardi.
 131|Düğünde saz çalındı.|Toʻyda saz chalindi.
 131|Bu filmin senaryosu çok iyi.|Bu filmning ssenariysi juda yaxshi.
 131|Ödül töreni yarın yapılacak.|Mukofotlash marosimi ertaga oʻtkaziladi.
@@ -94,7 +94,7 @@
 136|Pilav pişti mi?|Palov pishdimi?
 136|Süt taştı!|Sut toshib ketdi!
 136|Yemeğin tadına baktın mı?|Ovqatni tatib koʻrdingmi?
-137|Onun zekası çok yüksek.|Uning zakovati juda yuqori.
+137|Onun zekâsı çok yüksek.|Uning zakovati juda yuqori.
 137|Çok zeki bir çocuk.|Juda zukko bola.
 137|Bu mantığa göre hepimiz haklıyız.|Bu mantiqqa koʻra hammamiz haqmiz.
 137|Bu verilerden bir sonuç çıkardık.|Bu maʼlumotlardan xulosa chiqardik.
@@ -132,7 +132,7 @@
 139|Gece sivrisinekler uyutmadı.|Kechasi chivinlar uxlatmadi.
 139|Karıncalar çok çalışkan.|Chumolilar juda mehnatkash.
 139|Örümcekten korkarım.|Oʻrgimchakdan qoʻrqaman.
-139|Denizde köpekbalığı gördük!|Dengizda akula koʻrdik!
+139|Denizde köpek balığı gördük!|Dengizda akula koʻrdik!
 139|Yunuslar çok zeki hayvanlar.|Delfinlar juda aqlli hayvonlar.
 139|Penguenler soğuk yerlerde yaşar.|Pingvinlar sovuq joylarda yashaydi.
 139|Fil en büyük kara hayvanıdır.|Fil eng katta quruqlik hayvoni.

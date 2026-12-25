@@ -89,7 +89,7 @@
 156|Bir vatandaşın ihbarı üzerine polis geldi.|Bir fuqaroning xabari bilan politsiya keldi.
 156|Savcı sanık için ağır ceza istedi.|Prokuror ayblanuvchi uchun ogʻir jazo soʻradi.
 156|Jüri kararını açıkladı.|Hakamlar hayʼati qarorini eʼlon qildi.
-156|Mahkumlar bahçede yürüyüş yapıyor.|Mahkumlar hovlida sayr qilyapti.
+156|Mahkûmlar bahçede yürüyüş yapıyor.|Mahkumlar hovlida sayr qilyapti.
 156|Kazada zarar gören aileye tazminat ödendi.|Avariyada zarar koʻrgan oilaga tovon puli toʻlandi.
 156|Bu, insan haklarının açık bir ihlalidir.|Bu inson huquqlarining ochiq buzilishidir.
 156|Halk yıllarca zulüm gördü.|Xalq yillar davomida zulm koʻrdi.
@@ -114,13 +114,13 @@
 158|Astımı olduğu için koşamıyor.|Astmasi borligi uchun yugura olmaydi.
 158|Migren ağrısı yüzünden işe gidemedim.|Migren ogʻrigʻi tufayli ishga borolmadim.
 158|Stres midede ülsere yol açabilir.|Stress oshqozonda yaraga olib kelishi mumkin.
-158|Kolesterolün yüksek, yağlı yemekleri azalt.|Xolesteriningiz yuqori, yogʻli taomlarni kamaytiring.
+158|Kolesterolün yüksek, yağlı yemekleri azalt.|Xolestering yuqori, yogʻli taomlarni kamaytir.
 158|Obezite çocuklarda da artıyor.|Semizlik bolalarda ham koʻpaymoqda.
 158|Bozuk sudan dolayı ishal oldu.|Buzilgan suv tufayli ichi ketdi.
 158|Lifli besinler kabızlığı önler.|Kletchatkali ovqatlar ich qotishining oldini oladi.
 158|Sıcakta bayılma tehlikesi var.|Issiqda hushdan ketish xavfi bor.
 158|Öksürük için bir şurup yazdı.|Yoʻtal uchun sirop yozib berdi.
-158|Yaraya bu merhemi sür.|Yaraga bu malhamni surting.
+158|Yaraya bu merhemi sür.|Yaraga bu malhamni surt.
 158|Hemşire şırıngayı hazırladı.|Hamshira shpritsni tayyorladi.
 158|Kolu kırıldığı için alçıya alındı.|Qoʻli singani uchun gipslandi.
 158|Hasta ameliyathaneye alındı.|Bemor operatsiya xonasiga olindi.
@@ -131,7 +131,7 @@
 159|Bebeğin kirpikleri çok uzun.|Chaqaloqning kipriklari juda uzun.
 159|Şakaklarıma ağrı giriyor.|Chakkalarim ogʻriyapti.
 159|Ensem tutuldu, başımı çeviremiyorum.|Ensam qotib qoldi, boshimni burolmayapman.
-159|Dişleri fırçalarken dişeti kanayabilir.|Tish yuvayotganda milk qonashi mumkin.
+159|Dişleri fırçalarken diş eti kanayabilir.|Tish yuvayotganda milk qonashi mumkin.
 159|Kalçamda bir ağrı var.|Sonimda ogʻriq bor.
 159|Koşarken ayak bileğimi burktum.|Yugurayotganda toʻpigʻimni qayirib oldim.
 159|Bir avuç fındık yedim.|Bir hovuch findiq yedim.

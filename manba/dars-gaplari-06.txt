@@ -43,7 +43,7 @@
 53|Bu kitabın ana fikri ne?|Bu kitobning asosiy gʻoyasi nima?
 53|İkinci katta oturuyoruz.|Ikkinchi qavatda yashaymiz.
 53|Pazarda çeşitli meyveler var.|Bozorda turli mevalar bor.
-53|Bu durum çok normal.|Bu holat juda oddiy.
+53|Bu durum çok normal.|Bu juda oddiy holat.
 53|Türkçe Türkiye'nin resmi dilidir.|Turk tili Turkiyaning rasmiy tili.
 53|Günlük hayatta Türkçe konuşuyorum.|Kundalik hayotda turkcha gaplashaman.
 53|Maçı canlı izledik.|Oʻyinni jonli tomosha qildik.
@@ -56,7 +56,7 @@
 54|Bu cümlenin anlamını anlamadım.|Bu gapning maʼnosini tushunmadim.
 54|Kırmızı ışık "dur" anlamına gelir.|Qizil chiroq «toʻxta» degani.
 54|Saçını kestirdiğini fark ettim.|Sochingni oldirganingni payqadim.
-54|Bana farketmez, sen seç.|Menga farqi yoʻq, sen tanla.
+54|Bana fark etmez, sen seç.|Menga farqi yoʻq, sen tanla.
 54|Çocukken pilot olmayı hayal ederdim.|Bolaligimda uchuvchi boʻlishni orzu qilardim.
 54|Dün gece garip bir rüya gördüm.|Kecha kechasi gʻalati tush koʻrdim.
 54|Tatilimizi planlıyoruz.|Taʼtilimizni rejalashtiryapmiz.
@@ -81,7 +81,7 @@
 55|Küçük oğlum biraz utangaç.|Kichik oʻgʻlim biroz uyatchan.
 55|Keçi gibi inatçısın!|Echkidek qaysarsan!
 55|Ne kadar sevimli bir bebek!|Qanday yoqimli chaqaloq!
-55|Çok komik bir hikaye anlattı.|Juda kulgili hikoya aytib berdi.
+55|Çok komik bir hikâye anlattı.|Juda kulgili hikoya aytib berdi.
 56|Boyun kaç?|Boʻying necha?
 56|Ağabeyim uzun boylu ve zayıf.|Akam baland boʻyli va ozgʻin.
 56|Babamın sakalı ve bıyığı var.|Otamning soqoli va moʻylovi bor.
@@ -119,7 +119,7 @@
 58|Soğanı ince doğra.|Piyozni mayda toʻgʻra.
 58|Elmayı soyar mısın?|Olmani archib berasanmi?
 58|Biraz tuz ve biber ekle.|Biroz tuz va qalampir qoʻsh.
-58|Çorbanın tadına bak.|Shoʻrvaning tamini tatib koʻr.
+58|Çorbanın tadına bak.|Shoʻrvaning taʼmini tatib koʻr.
 58|Hamur çok yumuşak oldu.|Xamir juda yumshoq boʻldi.
 58|Sarımsak ve limon ekledim.|Sarimsoq va limon qoʻshdim.
 58|Kahvaltıda bal ve reçel yeriz.|Nonushtada asal va murabbo yeymiz.
@@ -164,7 +164,7 @@
 61|Elim yandı, yanık çok acıyor.|Qoʻlim kuydi, kuygan joy juda achishyapti.
 61|Burnum kanıyor.|Burnim qonayapti.
 61|Bulantım var, kusacağım.|Koʻnglim aynayapti, qusaman.
-61|Polene alerjim var.|Changga allergiyam bor.
+61|Polene alerjim var.|Gul changiga allergiyam bor.
 61|Dedemin tansiyonu yüksek.|Bobomning qon bosimi baland.
 61|Sigara sağlığa zararlı.|Sigaret sogʻliqqa zararli.
 61|Sebze yemek çok faydalı.|Sabzavot yeyish juda foydali.
@@ -174,7 +174,7 @@
 62|Dizim düştükten sonra şişti.|Yiqilganimdan keyin tizzam shishdi.
 62|Göğsümde bir ağrı var.|Koʻkragimda ogʻriq bor.
 62|Belim çok ağrıyor.|Belim juda ogʻriyapti.
-62|Midem bulanıyor.|Oshqozonim bezovta.
+62|Midem bulanıyor.|Koʻnglim aynayapti.
 62|Sigara akciğerlere zarar verir.|Sigaret oʻpkaga zarar yetkazadi.
 62|Beyin vücudun en önemli organı.|Miya tananing eng muhim aʼzosi.
 62|Süt kemikleri güçlendirir.|Sut suyaklarni mustahkamlaydi.
@@ -185,7 +185,7 @@
 62|Derin bir nefes al.|Chuqur nafas ol.
 62|Bebeğin yanakları kırmızı.|Chaqaloqning yonoqlari qizil.
 63|Kardeşim lisede okuyor.|Ukam litseyda oʻqiydi.
-63|Kızım ilkokula başladı.|Qizim boshlangʻich maktabga bordi.
+63|Kızım ilkokula başladı.|Qizim boshlangʻich maktabga chiqdi.
 63|Hangi fakültede okuyorsun?|Qaysi fakultetda oʻqiysan?
 63|Ben tarih bölümündeyim.|Men tarix yoʻnalishidaman.
 63|Öğrenci yurdunda kalıyorum.|Talabalar yotoqxonasida turaman.

@@ -100,7 +100,7 @@
 147|Öğrenciyken yarı zamanlı çalıştım.|Talabaligimda yarim stavkada ishladim.
 147|Evden uzaktan çalışıyorum.|Uydan masofadan ishlayman.
 147|İşverenim çok anlayışlı.|Ish beruvchim juda tushunadigan inson.
-147|Sendika işçileri temsil eder.|Kasaba uyushmasi ishchilarni himoya qiladi.
+147|Sendika işçileri temsil eder.|Kasaba uyushmasi ishchilar nomidan ish koʻradi.
 147|İşçiler greve gitti.|Ishchilar ish tashlashga chiqdi.
 147|Asgari ücret arttı.|Eng kam ish haqi oshdi.
 147|Yıl sonunda prim aldık.|Yil oxirida mukofot puli oldik.
@@ -130,7 +130,7 @@
 149|Neden bu kadar şaşkınsın?|Nega bunchalik hayronsan?
 149|Çocuk korkmuş görünüyordu.|Bola qoʻrqib ketganga oʻxshardi.
 149|Bu habere çok öfkelendim.|Bu xabardan juda gʻazablandim.
-149|Gözlerinde bir hüzün var.|Koʻzlarida bir mungʻ bor.
+149|Gözlerinde bir hüzün var.|Koʻzlarida bir mung bor.
 149|Hüzünlü bir şarkı dinledim.|Mahzun qoʻshiq tingladim.
 149|Ev neşe doldu.|Uy shodlikka toʻldi.
 149|Taraftarların coşkusu muhteşemdi.|Muxlislarning jushi ajoyib edi.
@@ -148,7 +148,7 @@
 150|Kısaca söylemek gerekirse, proje başarılı.|Qisqacha aytganda, loyiha muvaffaqiyatli.
 150|Belirtmek gerekir ki bu konu çok önemli.|Taʼkidlash kerakki, bu mavzu juda muhim.
 150|İkinci olarak bütçeyi konuşalım.|Ikkinchidan, byudjetni muhokama qilaylik.
-150|Sonuç itibariyle herkes memnun.|Natija eʼtibori bilan hamma mamnun.
+150|Sonuç itibarıyla herkes memnun.|Natija eʼtibori bilan hamma mamnun.
 150|Genel anlamda olumlu bir yıl geçti.|Umumiy maʼnoda ijobiy yil oʻtdi.
 150|Bu açıdan bakınca haklısın.|Bu jihatdan qaralsa, haqsan.
 150|Bu bağlamda eğitim çok önemli.|Shu munosabat bilan taʼlim juda muhim.

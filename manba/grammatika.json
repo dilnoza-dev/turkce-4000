@@ -611,7 +611,7 @@
  },
  {
   "t": "Keng zamon: -ır / -ar — «-aman, -adi»",
-  "d": "Odat, doimiy ish va umumiy haqiqat keng zamon bilan aytiladi: Her gün çay içerim (Har kuni choy ichaman). Bir boʻgʻinli feʼllarning koʻpi -ar/-er oladi (yazar, gider), koʻp boʻgʻinlilar -ır/-ir (çalışır, gelir — istisno). Inkori: -maz/-mez (içmez — ichmaydi).",
+  "d": "Odat, doimiy ish va umumiy haqiqat keng zamon bilan aytiladi: Her gün çay içerim (Har kuni choy ichaman). Bir boʻgʻinli feʼllarning koʻpi -ar/-er oladi (yazar, gider), koʻp boʻgʻinlilar -ır/-ir (çalışır, konuşur). Istisno: bir boʻgʻinli boʻlsa ham gelir, alır, verir, olur, bilir, kalır, görür, bulur, durur, ölür, varır, vurur, sanır. Inkori: -maz/-mez (içmez — ichmaydi).",
   "f": "feʼl + (ı)r / ar / er + shaxs · inkor: -mam, -mazsın, -maz",
   "ex": [
    [
@@ -673,7 +673,7 @@
  {
   "t": "Tushum kelishigi: -ı / -i — «-ni»",
   "d": "Aniq narsa toʻldiruvchi boʻlsa, -(y)ı/-(y)i/-(y)u/-(y)ü qoʻshiladi, xuddi oʻzbekchadagi -ni kabi: Kitabı okudum (Kitobni oʻqidim). Noaniq boʻlsa qoʻshilmaydi: Kitap okudum (Kitob oʻqidim).",
-  "f": "ot + (y)ı/i/u/ü · undoshdan keyin k → ğ, p → b, t → d, ç → c",
+  "f": "ot + (y)ı/i/u/ü · soʻz oxirida koʻpincha k → ğ, p → b, t → d, ç → c",
   "ex": [
    [
     "Kapıyı kapat.",
@@ -964,14 +964,14 @@
     "ben → zorundayım."
    ],
    [
-    "Ödevini yap___ lazım.",
+    "Senin dinlen___ lazım.",
     [
-     "-man",
-     "-mam",
-     "-ması"
+     "-men",
+     "-mem",
+     "-mesi"
     ],
     0,
-    "sen → yapman lazım."
+    "senin → dinlenmen lazım."
    ]
   ]
  },
@@ -1282,7 +1282,7 @@
  },
  {
   "t": "Orttirma nisbat: -dır / -t — «-dir, -t»",
-  "d": "Ishni boshqaga qildirish: yaptırmak (qildirmoq), güldürmek (kuldirmoq), okutmak (oʻqitmoq). Unli yoki r/l dan keyin koʻpincha -t: bekletmek (kuttirmoq).",
+  "d": "Ishni boshqaga qildirish: yaptırmak (qildirmoq), güldürmek (kuldirmoq), okutmak (oʻqitmoq). Koʻp boʻgʻinli feʼl unli yoki r/l bilan tugasa, -t qoʻshiladi: bekletmek (kuttirmoq).",
   "f": "feʼl + dır/dir/dur/dür (tır…) yoki + t",
   "ex": [
    [
@@ -1300,7 +1300,7 @@
   ],
   "q": [
    [
-    "Arabamı tamir ___.",
+    "Arabamı ustaya tamir ___.",
     [
      "ettirdim",
      "ettim",
@@ -1361,7 +1361,7 @@
   ],
   "q": [
    [
-    "Biz okulda tanı___.",
+    "Biz Ali'yle okulda tanı___.",
     [
      "-ştık",
      "-ndık",
@@ -1831,7 +1831,7 @@
  },
  {
   "t": "-dıkça — «-gan sari, -gan sayin»",
-  "d": "Bir ish kuchaygan sari ikkinchisi ham oʻzgaradi: Okudukça öğrenirsin (Oʻqigan sari oʻrganasan). Ko‘pincha ikki tomonda ham shu shakl bo‘ladi: Konuştukça açıldı (Gapirgan sari ochildi).",
+  "d": "Bir ish kuchaygan sari ikkinchisi ham oʻzgaradi: Okudukça öğrenirsin (Oʻqigan sari oʻrganasan). Yana misol: Konuştukça açıldı (Gapirgan sari ochildi).",
   "f": "feʼl + dıkça / dikçe / dukça / dükçe (t, k, p… dan keyin: tıkça)",
   "ex": [
    [
@@ -1849,7 +1849,7 @@
   ],
   "q": [
    [
-    "Çalış___ başarırsın.",
+    "Çalış___ başarırsın. (ishlagan sari)",
     [
      "-tıkça",
      "-ınca",
@@ -1859,7 +1859,7 @@
     "«ishlagan sari»: çalıştıkça."
    ],
    [
-    "Bu şarkıyı dinle___ ağlıyorum.",
+    "Bu şarkıyı dinle___ ağlıyorum. (tinglagan sari)",
     [
      "-dikçe",
      "-yince",
@@ -2013,12 +2013,12 @@
   ]
  },
  {
-  "t": "-dığı halde / -masına rağmen — «-ganiga qaramay»",
-  "d": "Kutilmagan natija: Çok çalıştığı halde başaramadı (Koʻp harakat qilganiga qaramay uddalay olmadi). rağmen bilan: Yağmura rağmen maç oynandı. Feʼldan keyin: -masına/-mesine rağmen.",
-  "f": "feʼl + dığı/dığım … halde · feʼl + ma + egalik + a rağmen · ot + a rağmen",
+  "t": "-dığı hâlde / -masına rağmen — «-ganiga qaramay»",
+  "d": "Kutilmagan natija: Çok çalıştığı hâlde başaramadı (Koʻp harakat qilganiga qaramay uddalay olmadi). rağmen bilan: Yağmura rağmen maç oynandı. Feʼldan keyin: -masına/-mesine rağmen.",
+  "f": "feʼl + dığı/dığım … hâlde · feʼl + ma + egalik + a rağmen · ot + a rağmen",
   "ex": [
    [
-    "Hasta olduğu halde işe geldi.",
+    "Hasta olduğu hâlde işe geldi.",
     "Kasal boʻlganiga qaramay ishga keldi."
    ],
    [
@@ -2032,14 +2032,14 @@
   ],
   "q": [
    [
-    "Bil___ halde söylemedi.",
+    "Bil___ hâlde söylemedi.",
     [
      "-diği",
      "-ip",
      "-ince"
     ],
     0,
-    "«bilganiga qaramay»: bildiği halde."
+    "«bilganiga qaramay»: bildiği hâlde."
    ],
    [
     "Çok yemesi___ rağmen zayıf.",
@@ -2062,14 +2062,14 @@
     "ot + -a rağmen: kara rağmen."
    ],
    [
-    "Söz ver___ halde gelmedin.",
+    "Söz ver___ hâlde gelmedin.",
     [
      "-diğin",
      "-dikçe",
      "-erek"
     ],
     0,
-    "sen: verdiğin halde."
+    "sen: verdiğin hâlde."
    ]
   ]
  },
@@ -2113,7 +2113,7 @@
     "«kelmoqchi edim»: gelecektim."
    ],
    [
-    "Evden çık___ yağmur başladı.",
+    "Evden çık___ yağmur başladı. (chiqmoqchi boʻlib turganda)",
     [
      "-acakken",
      "-ınca",
@@ -2136,7 +2136,7 @@
  },
  {
   "t": "Ehtimollik: -abilir, -mış olmalı, -sa gerek — «-sa kerak»",
-  "d": "Taxmin darajalari: Yağmur yağabilir (Yomgʻir yogʻishi mumkin). Yorulmuş olmalı (Charchagan boʻlsa kerak). Evde olsa gerek (Uyda boʻlsa kerak). -acaktır — kuchli taxmin: Şimdi varmıştır (Hozir yetib borgan boʻlsa kerak).",
+  "d": "Taxmin darajalari: Yağmur yağabilir (Yomgʻir yogʻishi mumkin). Yorulmuş olmalı (Charchagan boʻlsa kerak). Evde olsa gerek (Uyda boʻlsa kerak). -mıştır — kuchli taxmin: Şimdi varmıştır (Hozir yetib borgan boʻlsa kerak).",
   "f": "feʼl + abilir · feʼl + mış olmalı · feʼl/ot + sa gerek · feʼl + mıştır",
   "ex": [
    [
@@ -2184,7 +2184,7 @@
     "oʻtmishdagi taxmin: unutmuş olmalıyım."
    ],
    [
-    "Saat on oldu, çocuklar uyu___.",
+    "Saat on oldu, çocuklar uyu___. (uxlab qolgan boʻlsa kerak)",
     [
      "-muştur",
      "-sun",
@@ -2196,9 +2196,9 @@
   ]
  },
  {
-  "t": "Yordamchi feʼllar: -ıp durmak, -a kalmak, -ıvermek",
-  "d": "-ıp durmak — doim takrorlash: Sorup duruyor (Soʻrayveradi). -a kalmak — qotib qolish: Şaşırıp baka kaldım (Hayron boʻlib qarab qoldim). -ıvermek — tez, oson qilish: Kapıyı açıver (Eshikni ochib yubor).",
-  "f": "feʼl + ıp durmak · feʼl + a/e kalmak · feʼl + ıvermek / ivermek",
+  "t": "Yordamchi feʼllar: -ıp durmak, -akalmak, -ıvermek",
+  "d": "-ıp durmak — doim takrorlash: Sorup duruyor (Soʻrayveradi). -akalmak (qoʻshib yoziladi) — qotib qolish: Şaşırıp bakakaldım (Hayron boʻlib qarab qoldim). -ıvermek — tez, oson qilish: Kapıyı açıver (Eshikni ochib yubor).",
+  "f": "feʼl + ıp durmak · feʼl + akalmak / ekalmak · feʼl + ıvermek / ivermek",
   "ex": [
    [
     "Bebek sabahtan beri ağlayıp duruyor.",
@@ -2227,22 +2227,22 @@
    [
     "Çantamı tutu___ misin?",
     [
-     "-ver",
-     "-p dur",
-     "-a kal"
+     "-verir",
+     "-p durur",
+     "-akalır"
     ],
     0,
-    "tez, oson: tutuver."
+    "tez, oson: tutuverir misin?"
    ],
    [
-    "Şaşkınlıktan bak___ kaldım.",
+    "Şaşkınlıktan baka___.",
     [
-     "-a",
-     "-ıp",
-     "-arak"
+     "kaldım",
+     "durdum",
+     "verdim"
     ],
     0,
-    "bakakaldım — -a kalmak."
+    "qotib qolish: bakakaldım."
    ],
    [
     "Aynı şeyi söyleyip ___.",
@@ -2337,7 +2337,7 @@
   ],
   "q": [
    [
-    "Uyumak ___ film izledi.",
+    "Uyumak ___ film izledi. (uxlash oʻrniga)",
     [
      "yerine",
      "için",

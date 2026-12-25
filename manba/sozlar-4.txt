@@ -174,7 +174,7 @@ demir|temir|n
 altın|oltin|n
 gümüş|kumush|n
 cam|shisha (oyna)|n
-kağıt|qogʻoz|n
+kâğıt|qogʻoz|n
 plastik|plastik|n
 ahşap|yogʻoch|a
 pamuk|paxta|n
@@ -197,7 +197,7 @@ hoşça kal|xayr (qoluvchiga)|x
 güle güle|xayr (ketuvchiga)|x
 iyi geceler|xayrli tun|x
 iyi günler|xayrli kun|x
-kolay gelsin|ishingizga omad|x
+kolay gelsin|hormang, ishingizga omad|x
 buyurun|marhamat|x
 peki|xoʻp, mayli|x
 tabii|albatta|d

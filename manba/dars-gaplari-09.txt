@@ -9,7 +9,7 @@
 86|Bileti önceden almalısın.|Chiptani oldindan olishing kerak.
 86|Bunu sonradan öğrendim.|Buni keyinroq bildim.
 86|O sırada ben evde yoktum.|Oʻsha paytda men uyda yoʻq edim.
-86|Bu arada, yarın ne yapıyorsun?|Aytgancha, ertaga nima qilyapsan?
+86|Bu arada, yarın ne yapıyorsun?|Aytgancha, ertaga nima qilasan?
 86|Treni zamanında yakaladık.|Poyezdga oʻz vaqtida yetib oldik.
 86|İş neredeyse bitti.|Ish deyarli tugadi.
 86|Günümüzde herkesin telefonu var.|Bugungi kunda hammaning telefoni bor.
@@ -45,7 +45,7 @@
 88|Çekiç ve çivi lazım.|Bolgʻa va mix kerak.
 88|Makası nereye koydun?|Qaychini qayerga qoʻyding?
 88|Düzenli bir insansın.|Sen tartibli insonsan.
-88|Usta yarın gelecek, tamirci çağırdık.|Usta ertaga keladi, taʼmirchi chaqirdik.
+88|Tamirci çağırdık, yarın gelecek.|Usta chaqirdik, ertaga keladi.
 89|Hiç yurt dışına çıktın mı?|Hech chet elga chiqqanmisan?
 89|Seyahat acentesinden bilet aldık.|Sayyohlik agentligidan chipta oldik.
 89|Çift kişilik bir oda istiyorum.|Ikki kishilik xona xohlayman.
@@ -84,7 +84,7 @@
 91|Toplam fiyatı hesapladım.|Umumiy narxni hisobladim.
 91|Satıcı elmaları tarttı.|Sotuvchi olmalarni tortdi.
 91|Tartı yirmi kilo gösteriyor.|Tarozi yigirma kilo koʻrsatyapti.
-91|Sınıf başkanı seçildi.|U sinf sardori etib saylandi.
+91|Sınıf başkanı seçildi.|Sinf sardori saylandi.
 91|Otobüsü kaçırdım.|Avtobusni oʻtkazib yubordim.
 91|Kedi fareyi yakaladı.|Mushuk sichqonni tutib oldi.
 91|Topu havaya fırlattı.|Toʻpni havoga uloqtirdi.
@@ -98,7 +98,7 @@
 92|Öğretmen bu konuyu vurguladı.|Oʻqituvchi bu mavzuga urgʻu berdi.
 92|Belgede adınızı belirtin.|Hujjatda ismingizni koʻrsating.
 92|Bu kelimeyi tanımlar mısın?|Bu soʻzni taʼriflab bera olasanmi?
-92|Kitabı bir paragrafta özetle.|Kitobni bir xatboshida xulosala.
+92|Kitabı bir paragrafta özetle.|Kitobni bir xatboshida qisqacha bayon qil.
 92|Bu mektubu Türkçeye tercüme et.|Bu xatni turk tiliga tarjima qil.
 92|Bu kelimeyi nasıl telaffuz ediyorsun?|Bu soʻzni qanday talaffuz qilasan?
 92|Adını heceler misin?|Ismingni hijjalab berasanmi?

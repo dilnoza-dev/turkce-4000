@@ -22,7 +22,7 @@
 2|Annem ile geliyorum.|Onam bilan kelyapman.
 2|Hava kötü mü?|Havo yomonmi?
 2|Günaydın, nasılsın?|Xayrli tong, qalaysan?
-2|Tamam, yarın görüşelim.|Boʻpti, ertaga koʻrishamiz.
+2|Tamam, yarın görüşelim.|Boʻpti, ertaga koʻrishaylik.
 2|Az şeker lütfen.|Iltimos, shakar oz boʻlsin.
 2|O bir çocuk gibi gülüyor.|U boladek kulyapti.
 3|Bir, iki, üç, dört, beş.|Bir, ikki, uch, toʻrt, besh.
@@ -48,7 +48,7 @@
 4|Şimdi evdeyim, sonra okula gidiyorum.|Hozir uydaman, keyin maktabga boraman.
 4|Bugün hava güzel.|Bugun havo yaxshi.
 4|Dün okula gitmedim.|Kecha maktabga bormadim.
-4|Yarın ne yapıyorsun?|Ertaga nima qilyapsan?
+4|Yarın ne yapıyorsun?|Ertaga nima qilasan?
 4|Ben hep çay içiyorum.|Men doim choy ichaman.
 4|Bazen sinemaya gidiyoruz.|Baʼzan kinoga boramiz.
 4|Belki yarın gelirim.|Balki ertaga kelarman.

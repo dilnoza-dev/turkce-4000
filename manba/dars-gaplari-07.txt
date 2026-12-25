@@ -92,7 +92,7 @@
 71|Ne güzel bir tesadüf!|Qanday yaxshi tasodif!
 71|Sana bir sürprizim var.|Senga syurprizim bor.
 71|Beklenmedik bir misafir geldi.|Kutilmagan mehmon keldi.
-71|Yeni gelişmeler var mı?|Yangi rivojlanishlar bormi?
+71|Yeni gelişmeler var mı?|Yangi oʻzgarishlar bormi?
 72|Bu cihaz nasıl çalışıyor?|Bu qurilma qanday ishlaydi?
 72|Çamaşır makinesi bozuldu.|Kir yuvish mashinasi buzildi.
 72|Teknoloji çok hızlı gelişiyor.|Texnologiya juda tez rivojlanyapti.
@@ -105,8 +105,8 @@
 72|İnternet bağlantısı çok yavaş.|Internet ulanishi juda sekin.
 72|Bu sitenin kullanıcısı çok.|Bu saytning foydalanuvchilari koʻp.
 72|Hesabına giriş yap.|Akkauntingga kir.
-72|Yapay zeka hayatımızı değiştiriyor.|Sunʼiy intellekt hayotimizni oʻzgartiryapti.
-72|Yazıcıda kağıt kalmadı.|Printerda qogʻoz qolmadi.
+72|Yapay zekâ hayatımızı değiştiriyor.|Sunʼiy intellekt hayotimizni oʻzgartiryapti.
+72|Yazıcıda kâğıt kalmadı.|Printerda qogʻoz qolmadi.
 72|Bu robot temizlik yapıyor.|Bu robot tozalik qiladi.
 73|Bu konu kolay anlaşılmıyor.|Bu mavzu oson tushunilmaydi.
 73|Akşam arkadaşlarımla görüşeceğim.|Kechqurun doʻstlarim bilan koʻrishaman.
@@ -146,7 +146,7 @@
 75|Yorgunum ama yine de geleceğim.|Charchadim, lekin baribir kelaman.
 75|Sen çalışıyorsun, oysa o uyuyor.|Sen ishlayapsan, holbuki u uxlayapti.
 75|Ben çay severim, o ise kahve.|Men choyni yaxshi koʻraman, u esa qahvani.
-75|Hem Türkçe hem de İngilizce biliyor.|U ham turkcha, hamda inglizcha biladi.
+75|Hem Türkçe hem de İngilizce biliyor.|U ham turkcha, ham inglizcha biladi.
 75|Neyse, konuyu değiştirelim.|Xullas, mavzuni oʻzgartiraylik.
 75|Sonuçta herkes mutlu oldu.|Natijada hamma xursand boʻldi.
 75|Aniden yağmur başladı.|Toʻsatdan yomgʻir boshlandi.

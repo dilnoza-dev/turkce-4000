@@ -20,12 +20,12 @@
 102|İş yerinde çok baskı var.|Ish joyida bosim juda kuchli.
 102|Önümüzde büyük bir engel var.|Oldimizda katta toʻsiq bor.
 102|Şiddete hayır!|Zoʻravonlikka yoʻq!
-102|Cesaretin için teşekkürler.|Jasoratingiz uchun rahmat.
+102|Cesaretin için teşekkürler.|Jasorating uchun rahmat.
 102|Bu zafer hepimizin.|Bu gʻalaba hammamizniki.
 102|Yenilgiden ders çıkardık.|Magʻlubiyatdan saboq oldik.
 102|Annemin emeği çok büyük.|Onamning mehnati juda katta.
 102|Kitap okumaktan zevk alıyorum.|Kitob oʻqishdan zavq olaman.
-102|Akıl yaştan değil, baştandır.|Aql yoshda emas, boshda.
+102|Akıl yaşta değil, baştadır.|Aql yoshda emas, boshda.
 102|Vicdanım rahat.|Vijdonim toza.
 102|Kadere inanır mısın?|Taqdirga ishonasanmi?
 102|Ümidini kaybetme.|Umidingni yoʻqotma.
@@ -47,7 +47,7 @@
 103|Olumlu düşünmeye çalış.|Ijobiy fikrlashga harakat qil.
 103|Bu hastalık çok yaygın.|Bu kasallik juda keng tarqalgan.
 103|Olağanüstü bir toplantı yapıldı.|Favqulodda yigʻilish oʻtkazildi.
-103|Bu imkansız değil.|Bu imkonsiz emas.
+103|Bu imkânsız değil.|Bu imkonsiz emas.
 103|Bu para sahte!|Bu pul soxta!
 104|Klasik müzik dinlemeyi severim.|Klassik musiqa tinglashni yoqtiraman.
 104|Bu şarkı gençler arasında çok popüler.|Bu qoʻshiq yoshlar orasida juda ommabop.
@@ -98,7 +98,7 @@
 106|Göçmenler yeni bir hayat arıyor.|Muhojirlar yangi hayot qidiryapti.
 106|Öğrenciler protesto yaptı.|Talabalar norozilik namoyishi oʻtkazdi.
 106|Bu dernek yaşlılara yardım ediyor.|Bu uyushma keksalarga yordam beradi.
-106|İki ülke arasında işbirliği artıyor.|Ikki mamlakat oʻrtasida hamkorlik oshyapti.
+106|İki ülke arasında iş birliği artıyor.|Ikki mamlakat oʻrtasida hamkorlik oshyapti.
 107|Hukuk fakültesinde okuyorum.|Huquq fakultetida oʻqiyman.
 107|Dava üç yıl sürdü.|Sud ishi uch yil davom etdi.
 107|Tanık mahkemede konuştu.|Guvoh sudda gapirdi.
@@ -109,9 +109,9 @@
 107|Polis şüpheliyi tutukladı.|Politsiya gumondorni qamoqqa oldi.
 107|Beş yıl hapis cezası aldı.|Besh yillik qamoq jazosi oldi.
 107|Kanıt yoksa suçlu değildir.|Dalil boʻlmasa, aybdor emas.
-107|Komşular gürültüden şikayet etti.|Qoʻshnilar shovqindan shikoyat qildi.
+107|Komşular gürültüden şikâyet etti.|Qoʻshnilar shovqindan shikoyat qildi.
 107|Bu iş yasal mı?|Bu ish qonuniymi?
-107|Yasadışı göç bir sorun.|Noqonuniy migratsiya muammo.
+107|Yasa dışı göç bir sorun.|Noqonuniy migratsiya muammo.
 107|Hırsızlık her yerde suçtur.|Oʻgʻrilik hamma joyda jinoyat.
 108|Piyasada fiyatlar yükseliyor.|Bozorda narxlar koʻtarilyapti.
 108|Enflasyon herkesi etkiliyor.|Inflyatsiya hammaga taʼsir qilyapti.

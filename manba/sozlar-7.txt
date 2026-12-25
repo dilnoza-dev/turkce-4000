@@ -8,7 +8,7 @@ oy|ovoz (saylovda)|n
 yasa|qonun|n
 kanun|qonun|n
 mahkeme|sud|n
-hakim|sudya|n
+hâkim|sudya|n
 suç|jinoyat|n
 ceza|jazo; jarima|n
 asker|askar|n
@@ -46,7 +46,7 @@ eser|asar|n
 roman|roman|n
 şiir|sheʼr|n
 şair|shoir|n
-hikaye|hikoya|n
+hikâye|hikoya|n
 masal|ertak|n
 ressam|rassom|n
 heykel|haykal|n
@@ -90,11 +90,11 @@ olmaz|boʻlmaydi|x
 tabii ki|albatta|d
 aynen|xuddi shunday|x
 haklısın|haqsan|x
-emin misin|ishonchingiz komilmi|x
+emin misin|ishonching komilmi|x
 ne güzel|qanday yaxshi|x
 çok yaşa|salomat boʻl (aksirganda)|x
 sen de gör|sen ham koʻr (javob)|x
-başın sağ olsun|bosh sogʻligʻi tilayman|x
+başın sağ olsun|taʼziya bildiraman, bandalik|x
 gözün aydın|koʻzing yorugʻ boʻlsin|x
 hayırlı olsun|muborak boʻlsin|x
 iyi yolculuklar|oq yoʻl|x

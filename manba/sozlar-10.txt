@@ -15,7 +15,7 @@ sınava girmek|imtihon topshirmoq|v
 sınavı geçmek|imtihondan oʻtmoq|v
 sınıfta kalmak|sinfda qolmoq|v
 okul müdürü|maktab direktori|n
-rehber öğretmen|sinf rahbari|n
+rehber öğretmen|maktab psixologi, maslahatchi oʻqituvchi|n
 özel ders|repetitorlik|n
 uzaktan eğitim|masofaviy taʼlim|n
 sertifika|sertifikat|n
@@ -150,13 +150,13 @@ dolayısıyla|binobarin|d
 bu sebeple|shu sabab|d
 bu bakımdan|bu jihatdan|d
 öyleyse|unday boʻlsa|c
-o halde|unday holda|c
-aksi halde|aks holda|d
+o hâlde|unday holda|c
+aksi hâlde|aks holda|d
 bununla birlikte|shu bilan birga|d
 buna karşın|bunga qaramay|d
 ne var ki|biroq|c
-gerçi|garchi|c
-her ne kadar|qanchalik … boʻlsa ham|c
+gerçi|toʻgʻri, … (lekin)|c
+her ne kadar|garchi … boʻlsa ham|c
 iken|ekan, -ganda|c
 diye|deb|c
 üstüne üstlük|ustiga-ustak|d
@@ -220,7 +220,7 @@ orkestra|orkestr|n
 piyano|pianino|n
 gitar|gitara|n
 keman|skripka|n
-davul|baraban|n
+davul|nogʻora, baraban|n
 saz|saz (cholgʻu)|n
 dans etmek|raqs tushmoq|v
 sahnelemek|sahnalashtirmoq|v
@@ -335,7 +335,7 @@ pişmek|pishmoq|v
 tadına bakmak|tatib koʻrmoq|v
 taşmak|toshmoq|v
 # 137-dars: aql va fikrlash
-zeka|zakovat|n
+zekâ|zakovat|n
 zeki|zukko|a
 mantık|mantiq|n
 fikir yürütmek|mulohaza yuritmoq|v
@@ -386,7 +386,7 @@ sivrisinek|chivin|n
 karınca|chumoli|n
 örümcek|oʻrgimchak|n
 yengeç|qisqichbaqa|n
-köpekbalığı|akula|n
+köpek balığı|akula|n
 yunus|delfin|n
 penguen|pingvin|n
 fil|fil|n
@@ -422,7 +422,7 @@ akarsu|daryo, oqar suv|n
 alçakgönüllü|kamtar|a
 kibirli|kibrli|a
 bencil|xudbin|a
-fedakar|fidoyi|a
+fedakâr|fidoyi|a
 güvenilir|ishonchli|a
 sorumluluk sahibi|masʼuliyatli|a
 hırslı|shijoatli; ochkoʻz|a
@@ -540,7 +540,7 @@ yan etki|nojoʻya taʼsir|n
 iyileştirmek|davolamoq|v
 önlem almak|chora koʻrmoq|v
 hijyen|gigiyena|n
-el yıkamak|qoʻl yuvish|v
+el yıkamak|qoʻl yuvmoq|v
 maske|niqob|n
 karantina|karantin|n
 sağlık sigortası|tibbiy sugʻurta|n
@@ -552,7 +552,7 @@ nitelikli|malakali|a
 vasıfsız|malakasiz|a
 tam zamanlı|toʻliq stavkali|a
 yarı zamanlı|yarim stavkali|a
-uzaktan çalışmak|masofadan ishlash|v
+uzaktan çalışmak|masofadan ishlamoq|v
 işveren|ish beruvchi|n
 işçi hakları|ishchi huquqlari|n
 sendika|kasaba uyushmasi|n
@@ -593,7 +593,7 @@ heyecanlanmak|hayajonlanmoq|v
 korkmuş|qoʻrqib ketgan|a
 sinirli olmak|asabiy boʻlmoq|v
 öfkelenmek|gʻazablanmoq|v
-hüzün|mungʻ|n
+hüzün|mung, gʻam|n
 hüzünlü|mahzun|a
 neşe|shodlik|n
 coşku|jush, ishtiyoq|n
@@ -615,7 +615,7 @@ bir başka deyişle|boshqacha qilib aytganda|d
 kısaca söylemek gerekirse|qisqacha aytganda|d
 belirtmek gerekir ki|taʼkidlash kerakki|d
 ikinci olarak|ikkinchidan|d
-sonuç itibariyle|natija eʼtibori bilan|d
+sonuç itibarıyla|natija eʼtibori bilan|d
 genel anlamda|umumiy maʼnoda|d
 bu açıdan|bu jihatdan|d
 bu bağlamda|shu munosabat bilan|d

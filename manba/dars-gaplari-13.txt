@@ -57,7 +57,7 @@
 124|Kitapları rafa koy.|Kitoblarni javonga qoʻy.
 124|Belgeler çekmecede.|Hujjatlar tortmada.
 124|Gardırop çok büyük.|Kiyim shkafi juda katta.
-124|Kanepede uyuya kaldım.|Divanda uxlab qolibman.
+124|Kanepede uyuyakaldım.|Divanda uxlab qolibman.
 124|Çayı sehpaya koydu.|Choyni kichik stolga qoʻydi.
 124|Tost makinesinde ekmek kızarttım.|Tosterda non qizartirdim.
 124|Mutfakta aspiratör çalışıyor.|Oshxonada havo soʻrgich ishlayapti.
@@ -112,19 +112,19 @@
 128|Hastaydım, dolayısıyla gelemedim.|Kasal edim, binobarin kela olmadim.
 128|Bu sebeple toplantı ertelendi.|Shu sababli yigʻilish keyinga qoldirildi.
 128|Öyleyse yarın görüşelim.|Unday boʻlsa, ertaga koʻrishaylik.
-128|O halde hemen başlayalım.|Unday holda darhol boshlaylik.
-128|Acele et, aksi halde geç kalırız.|Shoshil, aks holda kechikamiz.
+128|O hâlde hemen başlayalım.|Unday holda darhol boshlaylik.
+128|Acele et, aksi hâlde geç kalırız.|Shoshil, aks holda kechikamiz.
 128|Bununla birlikte bazı sorunlar var.|Shu bilan birga baʼzi muammolar bor.
 128|Çok çalıştı, buna karşın kazanamadı.|Koʻp harakat qildi, bunga qaramay yuta olmadi.
 128|Güzel bir ev, ne var ki çok pahalı.|Chiroyli uy, biroq juda qimmat.
-128|Gerçi yorgunum ama geleceğim.|Garchi charchagan boʻlsam ham, kelaman.
-128|Öğrenci iken çok kitap okurdum.|Talaba ekanman, koʻp kitob oʻqirdim.
+128|Gerçi yorgunum ama geleceğim.|Toʻgʻri, charchaganman, lekin kelaman.
+128|Öğrenci iken çok kitap okurdum.|Talabalik paytimda koʻp kitob oʻqirdim.
 128|Gelecek diye bekledim.|Keladi deb kutdim.
 128|Yemek soğuk, üstüne üstlük tuzsuz.|Ovqat sovuq, ustiga-ustak tuzsiz.
 128|Bunun dışında bir sorun yok.|Bundan tashqari muammo yoʻq.
 128|Kaldı ki ben de haklıyım.|Qolaversa, men ham haqman.
 128|Gel, yeter ki geç kalma.|Kel, faqat kechikmasang bas.
-128|Her ne kadar zor olsa da başaracağız.|Qanchalik qiyin boʻlsa ham, uddalaymiz.
+128|Her ne kadar zor olsa da başaracağız.|Garchi qiyin boʻlsa ham, uddalaymiz.
 129|Ekoloji derslerini seviyorum.|Ekologiya darslarini yoqtiraman.
 129|Ekosistem çok hassastır.|Ekotizim juda nozik.
 129|Bu yıl yağış az oldu.|Bu yil yogʻingarchilik kam boʻldi.

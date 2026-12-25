@@ -76,7 +76,7 @@
 185|Askerler saldırıya karşı koydu.|Askarlar hujumga qarshilik koʻrsatdi.
 185|Araştırma ilginç sonuçlar ortaya koydu.|Tadqiqot qiziqarli natijalarni oʻrtaga qoʻydi.
 185|İkizleri birbirinden ayırt edemiyorum.|Egizaklarni bir-biridan farqlay olmayapman.
-185|Gazeteci skandalı açığa çıkardı.|Jurnalist janjalni fosh qildi.
+185|Gazeteci skandalı açığa çıkardı.|Jurnalist mojaroni fosh qildi.
 185|Bu uyarıyı göz ardı etmemeliyiz.|Bu ogohlantirishni eʼtiborsiz qoldirmasligimiz kerak.
 185|Masum olduğunu ispat etti.|Aybsiz ekanini isbotladi.
 186|Projemizi yarın jüriye sunacağız.|Loyihamizni ertaga hakamlar hayʼatiga taqdim etamiz.
@@ -133,7 +133,7 @@
 189|Derin bir iç çekti.|U chuqur xoʻrsindi.
 189|Şakaya herkes kahkaha attı.|Hazilga hamma qahqaha otib kuldi.
 189|Arkadaşımın güzel sesine imreniyorum.|Doʻstimning chiroyli ovoziga havas qilaman.
-189|Fareleri gördüğümde iğreniyorum.|Kalamushlarni koʻrganimda jirkanaman.
+189|Fareleri gördüğümde iğreniyorum.|Sichqonlarni koʻrganimda jirkanaman.
 189|Telefon çalınca irkildi.|Telefon jiringlaganda seskanib ketdi.
 189|At gürültüden ürktü.|Ot shovqindan hurkib ketdi.
 189|Annem geç kalınca kaygılanır.|Onam men kechiksam xavotirlanadi.
@@ -158,4 +158,4 @@
 190|Gençler teknolojiye yöneliyor.|Yoshlar texnologiyaga yuzlanyapti.
 190|Sınava odaklanman gerekiyor.|Imtihonga diqqatingni jamlashing kerak.
 190|Kitaba öyle dalmış ki beni duymadı.|Kitobga shunchalik berilib ketganki, meni eshitmadi.
-190|Kendi kendine bir şeyler mırıldanıyordu.|Oʻzicha nimalarnidir gʻoʻngʻillayotgan edi.
+190|Kendi kendine bir şeyler mırıldanıyordu.|Oʻzicha nimalarnidir gʻoʻldirayotgan edi.

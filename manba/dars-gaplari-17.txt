@@ -63,7 +63,7 @@
 164|Köyün pınarından buz gibi su içtik.|Qishloq bulogʻidan muzdek suv ichdik.
 164|İstanbul Boğazı iki kıtayı ayırır.|Istanbul boʻgʻozi ikki qitʼani ajratib turadi.
 164|Yeni baraj bölgeye elektrik sağlayacak.|Yangi toʻgʻon hududni elektr bilan taʼminlaydi.
-165|Okyanusta köpek balığı gördük.|Okeanda akula koʻrdik.
+165|Köyde hindi besliyoruz.|Qishloqda kurka boqamiz.
 165|Ahtapotun sekiz kolu vardır.|Sakkizoyoqning sakkizta qoʻli bor.
 165|Denizanası beni soktu.|Meduza meni chaqib oldi.
 165|Timsah nehrin kenarında güneşleniyordu.|Timsoh daryo boʻyida quyoshda toblanayotgan edi.
@@ -86,7 +86,7 @@
 166|Kahvaltıda tahinle pekmez yedik.|Nonushtada tahin va shinni yedik.
 166|Baklavanın yanında kaymak çok güzel olur.|Pahlava yonida qaymoq juda yaxshi boʻladi.
 166|Çorbaya biraz krema ekleyebilirsin.|Shoʻrvaga biroz qaymoq qoʻshishing mumkin.
-166|Lor peynirinden börek yaptım.|Tvorogdan burek pishirdim.
+166|Lor peynirinden börek yaptım.|Tvorogdan boʻrek pishirdim.
 166|Ekmeğe tereyağı sürdü.|Nonga sariyogʻ surtdi.
 166|Salataya zeytinyağı ekle.|Salatga zaytun moyi qoʻsh.
 166|Kıymayı soğanla kavur.|Qiymani piyoz bilan qovur.
@@ -143,7 +143,7 @@
 169|Arabanın yedek lastiği bagajda.|Mashinaning zaxira gʻildiragi yukxonada.
 169|Kazada arabada büyük hasar oluştu.|Avariyada mashina qattiq shikastlandi.
 169|Karı kürekle temizledik.|Qorni belkurak bilan tozaladik.
-170|Su donunca katı hale gelir.|Suv muzlaganda qattiq holatga keladi.
+170|Su donunca katı hâle gelir.|Suv muzlaganda qattiq holatga keladi.
 170|Bu plastik çok esnek.|Bu plastik juda egiluvchan.
 170|Dayanıklı bir çanta arıyorum.|Chidamli sumka qidiryapman.
 170|Bu bardaklar çok kırılgan, dikkatli taşı.|Bu stakanlar juda moʻrt, ehtiyot boʻlib olib bor.

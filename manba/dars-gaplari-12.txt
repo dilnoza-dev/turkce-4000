@@ -47,14 +47,14 @@
 113|Haber hızla yayıldı.|Xabar tez tarqaldi.
 113|Bu ilanları yaymak istiyoruz.|Bu eʼlonlarni tarqatmoqchimiz.
 113|Ağaçtaki kuşlar çoğaldı.|Daraxtdagi qushlar koʻpaydi.
-113|Herkese su sağlandı.|Hammaga suv bilan taʼminlandi.
+113|Herkese su sağlandı.|Hamma suv bilan taʼminlandi.
 114|Allah'a şükürler olsun.|Allohga shukrlar boʻlsin.
 114|Hz. Muhammed son peygamberdir.|Muhammad (s.a.v.) oxirgi paygʻambar.
 114|Her gün Kuran okuyor.|Har kuni Qurʼon oʻqiydi.
 114|Mahallemizde küçük bir mescit var.|Mahallamizda kichik masjid bor.
 114|İmam vaaz verdi.|Imom vaʼz aytdi.
 114|Dedem geçen yıl hacca gitti.|Bobom oʻtgan yili hajga bordi.
-114|Zekat vermek önemli bir ibadet.|Zakot berish muhim ibodat.
+114|Zekât vermek önemli bir ibadet.|Zakot berish muhim ibodat.
 114|Fakirlere sadaka verdi.|Kambagʻallarga sadaqa berdi.
 114|Yalan söylemek günahtır.|Yolgʻon gapirish gunoh.
 114|İyilik yapmak sevaptır.|Yaxshilik qilish savob.
@@ -73,7 +73,7 @@
 115|Cumhuriyetin kurucusu Atatürk'tür.|Respublika asoschisi Otaturk.
 115|Bağımsızlık günü bayramdır.|Mustaqillik kuni bayram.
 115|Şehitlerimizi unutmayacağız.|Shahidlarimizni unutmaymiz.
-115|Amir Temur büyük bir kahramandır.|Amir Temur buyuk qahramon.
+115|Emir Timur büyük bir kahramandır.|Amir Temur buyuk qahramon.
 115|Bu eski bir efsane.|Bu qadimiy afsona.
 115|Antik kentleri gezdik.|Qadimiy shaharlarni aylandik.
 115|Tarihsel miras korunmalı.|Tarixiy meros asralishi kerak.
