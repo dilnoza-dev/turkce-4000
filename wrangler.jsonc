@@ -7,8 +7,8 @@
   "compatibility_date": "2026-12-01",
   // Ilova fayllari shu papkadan beriladi, lekin har bir soʻrov avval Worker orqali oʻtadi.
   "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": true },
-  // Ruxsatlar saqlanadigan joy. id yozilmagan: Cloudflare birinchi joylashda oʻzi yaratadi.
-  "kv_namespaces": [{ "binding": "ACCESS" }],
+  // Ruxsatlar saqlanadigan joy. turkce-4000-access (Cloudflare oʻzi yaratgan), id doim shu boʻlib qoladi.
+  "kv_namespaces": [{ "binding": "ACCESS", "id": "cd8c2910c9454c2ca1392135632a96a7" }],
   "vars": { "GEMINI_MODEL": "gemini-flash-latest", "DAILY_LIMIT": "30" }
   // Maxfiy qiymatlar faylga yozilmaydi, Cloudflare panelidagi Settings → Variables and Secrets ga kiritiladi:
   //   ADMIN_PASSWORD — boshqaruv sahifasi paroli (kamida 8 belgi)
