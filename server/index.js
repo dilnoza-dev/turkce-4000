@@ -61,7 +61,7 @@ export default {
 
     if (!dev || dev.status !== 'ok') {
       if (p.startsWith('/api/')) return json({ error: 'ruxsat yoʻq' }, 403);
-      if (!dev) return html(askForm());
+      if (!dev) return html(askForm(t ? 'Bu qurilma roʻyxatda topilmadi. Qaytadan ruxsat soʻrang. (kod: T1)' : ''));
       if (dev.status === 'pending') return withCookie(html(waitPage(dev.name)), setCookie(COOKIE, t, 365));
       return html('<h1>Ruxsat berilmadi</h1><p>Ilova egasi bilan bogʻlaning.</p>', 403);
     }
