@@ -512,7 +512,7 @@ html:root{color-scheme:light;--ink:#1C1F24;--good-soft:#E3F6EA;--good-ink:#15803
 </section>
 
 <section id="v-tarjima" class="view" hidden>
-  <div><div class="eyebrow" id="tEyebrow">3-bosqich</div><h1 id="tTitle">Oʻzbekchadan turkchaga</h1><p class="muted small">Har bir darsning oʻz gaplari bor. Gapni oʻzbekchadan turkchaga yoki turkchadan oʻzbekchaga tarjima qiling. Bir nechta toʻgʻri variant boʻlishi mumkin, Claude ularni ham qabul qiladi.</p></div>
+  <div><div class="eyebrow" id="tEyebrow">3-bosqich</div><h1 id="tTitle">Oʻzbekchadan turkchaga</h1><p class="muted small">Har bir darsning oʻz gaplari bor. Gapni oʻzbekchadan turkchaga yoki turkchadan oʻzbekchaga tarjima qiling. Bir nechta toʻgʻri variant boʻlishi mumkin: ilova namuna bilan solishtirib xatolarni tushuntiradi, internet boʻlsa AI boshqa toʻgʻri variantlarni ham qabul qiladi.</p></div>
   <div class="row">
     <div class="seg" role="group" aria-label="Tarjima yoʻnalishi"><button type="button" data-tdir="uz2en" aria-pressed="true">Oʻzbekcha → Turkcha</button><button type="button" data-tdir="en2uz" aria-pressed="false">Turkcha → Oʻzbekcha</button></div>
   </div>
@@ -842,17 +842,35 @@ function verdict(score) {
   if (score >= 50) return ['mid', 'Yaxshi urinish, lekin xatolar bor.'];
   return ['low', 'Yana bir bor urinib koʻring.'];
 }
-const STOP = new Set(['a', 'an', 'the', 'to', 'of', 'in', 'on', 'at', 'is', 'am', 'are', 'and', 'it', 'i']);
+const STOP = new Set(['ve', 'ile', 'bir', 'bu', 'şu', 'o', 'de', 'da', 'ki', 'mi', 'mı', 'mu', 'mü', 'ama', 'için', 'gibi', 'çok', 'daha', 'en', 'ne', 'ya', 'hem', 'ise', 'diye']);
 
 /* ================= capabilities ================= */
 let sampleCap = null, ttsCap = null, dictCap = null, permCap = null;
+let AIN = 'Claude'; // claude.ai ichida — Claude, alohida ilovada — server orqali bepul AI (Gemini)
+const serverAi = {
+  async json(prompt) {
+    if (navigator.onLine === false) throw { code: 'offline' };
+    let r, d;
+    try { r = await fetch('/api/ai', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt }) }); d = await r.json(); }
+    catch (e) { throw { code: 'offline' }; }
+    if (!r.ok) throw { code: r.status === 429 ? 'limit' : 'server', msg: d && d.error };
+    const t = String(d.text || '').trim().replace(/^```(?:json)?\s*/, '').replace(/\s*```$/, '');
+    try { return JSON.parse(t); } catch (e) { throw { code: 'invalid_json' }; }
+  }
+};
+function probeServer() {
+  if (!/^https:$/.test(location.protocol) || /github\.io$/.test(location.hostname)) return;
+  fetch('/api/ping', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(d => {
+    if (d && d.ok && d.ai && !sampleCap) { sampleCap = serverAi; AIN = 'AI'; renderCaps(); refreshView(); }
+  }).catch(() => {});
+}
 let micMode = 'none'; // 'dictation' | 'webspeech' | 'none'
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 if (SR) micMode = 'webspeech';
 
 function initCaps() {
   const C = window.claude;
-  if (!C || typeof C.use !== 'function') { renderCaps(); return; }
+  if (!C || typeof C.use !== 'function') { renderCaps(); probeServer(); return; }
   const use = n => C.use(n).catch(() => null);
   use('sample').then(s => { sampleCap = s; renderCaps(); refreshView(); });
   use('tts').then(t => { ttsCap = t; renderCaps(); });
@@ -883,12 +901,15 @@ async function sampleGranted() {
 }
 function sampleErr(e) {
   const c = e && e.code;
-  if (['not_granted', 'sampling_disabled', 'not_declared', 'capability_disabled', 'capability_removed'].includes(c)) { sampleCap = null; renderCaps(); return 'Claude tahlili oʻchirilgan. Uni artifact menyusidagi Permissions boʻlimidan yoqishingiz mumkin.'; }
+  if (['not_granted', 'sampling_disabled', 'not_declared', 'capability_disabled', 'capability_removed'].includes(c)) { sampleCap = null; renderCaps(); return '' + AIN + ' tahlili oʻchirilgan. Uni artifact menyusidagi Permissions boʻlimidan yoqishingiz mumkin.'; }
+  if (c === 'offline') return 'Internet yoʻq: hozircha ilovaning oʻz tekshiruvi koʻrsatildi.';
+  if (c === 'limit') return (e.msg || 'Bugungi bepul AI chegarasi tugadi.') + ' Ilovaning oʻz tekshiruvi koʻrsatildi.';
+  if (c === 'server') return 'AI hozir javob bermadi, ilovaning oʻz tekshiruvi koʻrsatildi. Keyinroq qayta urinib koʻring.';
   if (c === 'rate_limited') return 'Hozir soʻrovlar juda koʻp. Bir ozdan keyin qayta urinib koʻring.';
-  if (c === 'invalid_json' || c === 'empty_completion') return 'Claude javobini oʻqib boʻlmadi. Qayta urinib koʻring.';
+  if (c === 'invalid_json' || c === 'empty_completion') return '' + AIN + ' javobini oʻqib boʻlmadi. Qayta urinib koʻring.';
   if (c === 'session_expired') return 'Claude.ai ga qayta kiring.';
   if (c === 'cancelled') return '';
-  return 'Claude bilan aloqa uzildi. Qayta urinib koʻring.';
+  return '' + AIN + ' bilan aloqa uzildi. Qayta urinib koʻring.';
 }
 const LEARNER = () => isBeg()
   ? 'The student is an absolute beginner (A0-A1): write the Uzbek explanations very simply, without grammar terms (or explain a term in plain words), and always show the correct Turkish.'
@@ -1067,7 +1088,7 @@ function renderCaps() {
   clear(box);
   const item = (ok, on, off) => h('span', { class: 'chip ' + (ok ? 'teal' : '') , text: ok ? on : off });
   box.append(
-    item(!!sampleCap, 'Claude tahlili: yoqilgan', 'Claude tahlili: mavjud emas'),
+    item(!!sampleCap, '' + AIN + ' tahlili: yoqilgan', '' + AIN + ' tahlili: mavjud emas'),
     item(micMode !== 'none', 'Mikrofon: bor', 'Mikrofon: mavjud emas'),
     item(canSpeak(), REC.idx && REC.idx.files && REC.idx.files.length ? 'Ovoz: yozib olingan' : ttsCap ? 'Ovoz: Claude' : 'Ovoz: brauzer', 'Ovoz: yoʻq')
   );
@@ -1273,7 +1294,7 @@ function renderWeak() {
   }
   if (weak.length) box.append(h('div', null, h('h3', { text: 'Koʻp xato qilinadigan soʻzlar' }), h('div', { class: 'chips' }, weak.map(x => h('button', { class: 'chip saffron', type: 'button', title: 'Eshitish', text: W[x.i][0] + ' — ' + W[x.i][1], onclick: () => speak(W[x.i][0]) })))));
   if (pron.length) box.append(h('div', null, h('h3', { text: 'Talaffuzda qiynalgan soʻzlar' }), h('div', { class: 'chips' }, pron.map(([w, c]) => h('button', { class: 'chip blue', type: 'button', title: 'Toʻgʻri talaffuzni eshitish', text: w + ' ×' + c, onclick: () => speak(w, 0.8) })))));
-  if (notes.length) box.append(h('div', null, h('h3', { text: 'Claude eslatmalari' }), h('ul', { class: 'notes' }, notes.map(nt => h('li', null,
+  if (notes.length) box.append(h('div', null, h('h3', { text: '' + AIN + ' eslatmalari' }), h('ul', { class: 'notes' }, notes.map(nt => h('li', null,
     nt.wrong || nt.right ? [h('s', { text: nt.wrong || '' }), nt.wrong && nt.right ? ' → ' : '', h('ins', { text: nt.right || '' }), nt.why ? h('div', { class: 'small muted', text: nt.why }) : null] : h('span', { text: nt.why || '' })
   )))));
 }
@@ -1584,7 +1605,7 @@ function focusChips(s, li) {
   return h('div', { class: 'chips' }, all.map(i => h('span', { class: 'chip ' + (focus.has(i) ? 'teal' : ''), text: W[i][0] + ' — ' + W[i][1] })));
 }
 function srcChip(s) {
-  if (s.src === 'claude') return h('span', { class: 'chip blue', text: 'Claude tuzgan gap' });
+  if (s.src === 'claude') return h('span', { class: 'chip blue', text: '' + AIN + ' tuzgan gap' });
   if (s.lesson) return h('span', { class: 'chip teal', text: s.lesson + '-dars gapi' });
   return h('span', { class: 'chip', text: 'Umumiy gap' });
 }
@@ -1599,14 +1620,14 @@ function renderFocusBar(boxId, name) {
   host.dataset.key = key;
   const box = clear(host);
   const sel = h('select', { id: boxId + '-sel', 'aria-label': 'Qaysi dars soʻzlari' });
-  const label = k => (k + 1) + '-dars · ' + lessonCount(k) + ' ta gap' + (state.gen[k] && state.gen[k].length ? ' + ' + state.gen[k].length + ' Claude' : '');
+  const label = k => (k + 1) + '-dars · ' + lessonCount(k) + ' ta gap' + (state.gen[k] && state.gen[k].length ? ' + ' + state.gen[k].length + ' ' + AIN + '' : '');
   for (let k = 0; k < maxLi; k++) sel.append(h('option', { value: k, text: label(k) }));
   if (li >= maxLi) sel.append(h('option', { value: li, text: label(li) }));
   sel.value = String(li);
   sel.addEventListener('change', () => { state.settings.focus = +sel.value; touch(); refreshView(); });
   box.append(h('label', { for: boxId + '-sel', text: 'Manba' }), sel);
   if (sampleCap) {
-    const b = h('button', { class: 'btn sm', type: 'button', disabled: genBusy, svg: ICON.spark }, genBusy ? 'Claude gap tuzmoqda…' : 'Claude yangi gaplar tuzsin');
+    const b = h('button', { class: 'btn sm', type: 'button', disabled: genBusy, svg: ICON.spark }, genBusy ? '' + AIN + ' gap tuzmoqda…' : '' + AIN + ' yangi gaplar tuzsin');
     b.addEventListener('click', () => generate(li, name));
     box.append(b);
   }
@@ -1723,12 +1744,12 @@ function renderGaplar() {
     )
   );
   body.append(card);
-  if (!sampleCap) body.append(h('p', { class: 'note', text: 'Hozir tayyor gaplar bazasi ishlatilmoqda. Claude ochiq boʻlsa, u siz oʻrgangan soʻzlardan yangi gaplar tuzib beradi.' }));
+  if (!sampleCap) body.append(h('p', { class: 'note', text: 'Hozir tayyor gaplar bazasi ishlatilmoqda. ' + AIN + ' ochiq boʻlsa, u siz oʻrgangan soʻzlardan yangi gaplar tuzib beradi.' }));
 }
 
 /* ================= stage 3: translation ================= */
 function aiBlock(title) {
-  const box = h('div', { class: 'ai', 'aria-live': 'polite' }, h('h3', null, h('span', { class: 'icon', svg: ICON.spark }), title), h('div', { class: 'row small muted' }, h('span', { class: 'dots' }, h('i'), h('i'), h('i')), 'Claude tekshirmoqda…'));
+  const box = h('div', { class: 'ai', 'aria-live': 'polite' }, h('h3', null, h('span', { class: 'icon', svg: ICON.spark }), title), h('div', { class: 'row small muted' }, h('span', { class: 'dots' }, h('i'), h('i'), h('i')), '' + AIN + ' tekshirmoqda…'));
   return box;
 }
 function fillAi(box, title, parts) { clear(box); box.append(h('h3', null, h('span', { class: 'icon', svg: ICON.spark }), title), ...parts.filter(Boolean)); }
@@ -1780,7 +1801,7 @@ function renderTarjima() {
     const rec = dayRec(); rec.s++; touch();
     renderTarjima();
     const al = align(tk(ref), tk(st.text));
-    if (al.score < 100 && sampleCap) runAi();
+    if (al.score < 100 && sampleCap && navigator.onLine !== false) runAi();
   }
   async function runAi() {
     st.ai = 'loading'; renderTarjima();
@@ -1808,6 +1829,8 @@ function renderTarjima() {
   }
   if (st.done) {
     const al = align(tk(ref), tk(st.text));
+    const ta2 = toUz ? null : trAnalyze(ref, st.text);
+    if (ta2) al.score = ta2.score;
     const aiDone = st.ai && st.ai !== 'loading';
     const ok = al.score >= 100 || (aiDone && st.ai.correct) || st.self === true;
     const selfCheck = toUz && al.score < 100 && !sampleCap;
@@ -1821,11 +1844,12 @@ function renderTarjima() {
     res.append(legend([['var(--good)', 'mos keldi'], ['var(--bad)', 'tushib qolgan yoki boshqacha'], ['var(--saffron)', 'ortiqcha yoki xato']]));
     const sp = spkBtn(s.en, 'Eshitish');
     if (sp) res.append(h('div', { class: 'row' }, h('span', { class: 'small muted', text: 'Turkcha gap:' }), sp, spkBtn(s.en, 'Sekin eshitish', 0.75)));
-    if (st.ai === 'loading') res.append(aiBlock('Claude tahlili'));
+    if (ta2 && al.score < 100 && !(aiDone && st.ai.correct)) { const ob = offlineBox(ta2); if (ob) res.append(ob); }
+    if (st.ai === 'loading') res.append(aiBlock('' + AIN + ' tahlili'));
     else if (st.ai) {
       const box = h('div', { class: 'ai' });
-      fillAi(box, 'Claude tahlili', [
-        st.ai.correct ? h('p', { class: 'feedback ok', text: 'Claude: javobingiz toʻgʻri.' }) : null,
+      fillAi(box, '' + AIN + ' tahlili', [
+        st.ai.correct ? h('p', { class: 'feedback ok', text: '' + AIN + ': javobingiz toʻgʻri.' }) : null,
         !st.ai.correct && st.ai.corrected ? h('div', null, h('div', { class: 'small muted', text: 'Toʻgʻrilangan variant:' }), h('div', { class: toUz ? 'uzs' : 'ens', lang: toUz ? 'uz' : 'tr', text: st.ai.corrected })) : null,
         mistakeList(st.ai.mistakes),
         st.ai.tip ? h('p', { class: 'note', text: 'Maslahat: ' + st.ai.tip }) : null
@@ -1835,8 +1859,8 @@ function renderTarjima() {
     else if (selfCheck && st.self === null) res.append(h('div', { class: 'row' },
       h('button', { class: 'btn', type: 'button', text: 'Toʻgʻri yozdim', onclick: () => { st.self = true; dayRec().c++; touch(); renderTarjima(); } }),
       h('button', { class: 'btn', type: 'button', text: 'Xato qildim', onclick: () => { st.self = false; renderTarjima(); } })));
-    else if (al.score < 100 && !sampleCap && !toUz) res.append(h('p', { class: 'note', text: 'Claude tahlili mavjud boʻlganda xatolaringiz oʻzbekcha tushuntiriladi va boshqacha toʻgʻri variantlar ham qabul qilinadi.' }));
-    else if (al.score < 100 && sampleCap) res.append(h('button', { class: 'btn sm', type: 'button', svg: ICON.spark, onclick: runAi }, 'Claude bilan tekshirish'));
+    else if (al.score < 100 && !sampleCap && !toUz) res.append(h('p', { class: 'note', text: 'Ilova javobingizni faqat namuna bilan solishtirdi. Boshqacha, lekin toʻgʻri tarjima ham boʻlishi mumkin: uni AI tahlili (internet bilan) tekshira oladi.' }));
+    else if (al.score < 100 && sampleCap) res.append(h('button', { class: 'btn sm', type: 'button', svg: ICON.spark, onclick: runAi }, '' + AIN + ' bilan tekshirish'));
   } else if (st.reveal) {
     res.append(h('div', null, h('div', { class: 'prompt-lbl', text: 'Javob' }), toUz
       ? h('div', { class: 'uzs', text: s.uz })
@@ -2052,10 +2076,10 @@ function renderTalaffuzResult() {
   );
   const missed = r.pairs.filter(p => p.t && !STOP.has(p.t)).slice(0, 6);
   if (missed.length) box.append(h('div', null, h('div', { class: 'prompt-lbl', text: 'Shu soʻzlarni qayta mashq qiling' }), h('div', { class: 'chips' }, missed.map(p => h('button', { class: 'chip blue', type: 'button', title: 'Eshitish', text: p.t + (p.u ? ' (eshitildi: ' + p.u + ')' : ''), onclick: () => speak(p.t, 0.8) })))));
-  if (st.ai === 'loading') box.append(aiBlock('Claude tahlili'));
+  if (st.ai === 'loading') box.append(aiBlock('' + AIN + ' tahlili'));
   else if (st.ai) {
     const ai = h('div', { class: 'ai' });
-    fillAi(ai, 'Claude tahlili', [
+    fillAi(ai, '' + AIN + ' tahlili', [
       st.ai.summary ? h('p', { text: st.ai.summary }) : null,
       st.ai.sounds.length ? h('div', null, h('div', { class: 'small muted', text: 'Tovushlar:' }), h('ul', null, st.ai.sounds.map(x => h('li', null, h('div', { class: 'pair' }, h('ins', { lang: 'tr', text: x.word }), x.heard ? h('span', { class: 'muted', text: ' · eshitildi: ' + x.heard }) : null), x.tip ? h('div', { text: x.tip }) : null)))) : null,
       st.ai.grammar.length ? h('div', null, h('div', { class: 'small muted', text: 'Grammatika:' }), mistakeList(st.ai.grammar)) : null,
@@ -2063,8 +2087,8 @@ function renderTalaffuzResult() {
     ]);
     box.append(ai);
   } else if (st.aiErr) box.append(h('p', { class: 'note warn', text: st.aiErr }));
-  else if (sampleCap) box.append(h('button', { class: 'btn sm', type: 'button', svg: ICON.spark, onclick: runPronAi }, 'Claude bilan tahlil qilish'));
-  else box.append(h('p', { class: 'note', text: 'Talaffuz va grammatika xatolarini batafsil tushuntirish Claude tahlili yoqilganda ishlaydi.' }));
+  else if (sampleCap) box.append(h('button', { class: 'btn sm', type: 'button', svg: ICON.spark, onclick: runPronAi }, '' + AIN + ' bilan tahlil qilish'));
+  else box.append(h('p', { class: 'note', text: 'Talaffuz va grammatika xatolarini batafsil tushuntirish ' + AIN + ' tahlili yoqilganda ishlaydi.' }));
 }
 
 /* ================= Ustoz bilan dars ================= */
@@ -2400,9 +2424,9 @@ function tTarjima(body, step) {
   const check = () => {
     const typed = ta.value.trim();
     if (!typed) { toast('Avval turkcha tarjimani yozing.'); ta.focus(); return; }
-    const al = align(toks(s.en), toks(typed)), ok = al.score >= 90;
+    const an = trAnalyze(s.en, typed), al = an.al, ok = an.score >= 90;
     if (!st.tries) mark('tarjima', ok);
-    st.tries++; st.res = { al, ok, typed };
+    st.tries++; st.res = { al, ok, typed, an };
     dayRec().s++; touch(); speak(s.en); renderUstoz();
   };
   const r = st.res;
@@ -2414,6 +2438,7 @@ function tTarjima(body, step) {
     r ? h('div', null,
       h('p', { class: 'feedback ' + (r.ok ? 'ok' : 'no'), text: r.ok ? pick(PRAISE) + ' Tarjimangiz toʻgʻri.' : 'Deyarli! Qizil rang bilan belgilangan soʻzlarga eʼtibor bering:' }),
       r.ok ? null : diffView(s.en, r.al.tm, 'miss'),
+      r.an && r.an.al.score < 100 ? offlineBox(r.an) : null,
       h('div', { class: 'row' }, h('span', { class: 'ens', lang: 'tr', text: s.en }), spkBtn(s.en, 'Eshitish'))) : null,
     h('div', { class: 'row' },
       r ? nextBtn('Davom etish ›') : h('button', { class: 'btn primary', type: 'button', text: 'Tekshirish', onclick: check }),
@@ -2644,6 +2669,103 @@ function grammarHints(text) {
   for (const [re, msg] of rules) if (re.test(t)) out.push(msg);
   return out;
 }
+// ---------- ilovaning oʻz tahlili (internetsiz): harf, imlo, qoʻshimcha va unli uygʻunligi
+const DEASC = s => s.replace(/[çğıöşü]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' })[c]);
+function lev(a, b) {
+  if (Math.abs(a.length - b.length) > 2) return 9;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+const SUF_TAGS = [
+  [/(ıyor|iyor|uyor|üyor)/, 'hozirgi zamon (-yapti)'], [/(acak|ecek|acağ|eceğ)/, 'kelasi zamon'], [/(mış|miş|muş|müş)/, 'eshitilgan oʻtgan zamon (-ibdi)'],
+  [/^(dı|di|du|dü|tı|ti|tu|tü)/, 'oʻtgan zamon (-di)'], [/(abil|ebil)/, '«-a olmoq»'], [/(malı|meli)/, 'majburiyat (-ishi kerak)'], [/(lar|ler)/, 'koʻplik (-lar)'],
+  [/(ndan|nden|dan|den|tan|ten)$/, 'chiqish kelishigi (-dan)'], [/(nda|nde|da|de|ta|te)$/, 'oʻrin kelishigi (-da)'], [/(nın|nin|nun|nün)$/, 'qaratqich kelishigi (-ning)'],
+  [/(sınız|siniz|sunuz|sünüz)$/, 'shaxs qoʻshimchasi (-siz)'], [/(sın|sin|sun|sün)$/, 'shaxs qoʻshimchasi (-san)'], [/(yım|yim|yum|yüm|ım|im|um|üm)$/, 'shaxs yoki egalik qoʻshimchasi (-man / -im)'], [/(yız|yiz|yuz|yüz|ız|iz|uz|üz)$/, 'shaxs qoʻshimchasi (-miz)'],
+  [/(na|ne|ya|ye|a|e)$/, 'joʻnalish kelishigi (-ga)'], [/(nı|ni|nu|nü|yı|yi|yu|yü|ı|i|u|ü)$/, 'tushum kelishigi (-ni) yoki egalik (-i)'], [/(mak|mek)$/, 'harakat nomi (-moq)']
+];
+const sufTag = x => { if (!x) return 'qoʻshimchasiz shakl'; for (const [re, t] of SUF_TAGS) if (re.test(x)) return t; return ''; };
+function wordDiff(t, u) { // t — kerakli soʻz, u — yozilgan soʻz
+  if (DEASC(t) === DEASC(u)) return { k: 'harf', w: 0.9, why: '«' + u + '» → «' + t + '»: turkcha harflarga eʼtibor bering (ç, ğ, ı, ö, ş, ü).' };
+  const lt = lemma(t);
+  const base = lt >= 0 ? trLow(W[lt][0]).replace(/(mak|mek)$/, '') : '', bm = base.slice(0, -1) + ({ k: 'ğ', p: 'b', t: 'd', ç: 'c' }[base.slice(-1)] || base.slice(-1));
+  const hasBase = x => base && !base.includes(' ') && (base.length >= 3 || x === base) && (x.startsWith(base) || x.startsWith(bm));
+  if (lt >= 0 && lt === lemma(u) && (hasBase(t) || hasBase(u)) && (t.startsWith(bm) || t.startsWith(base)) && (u.startsWith(bm) || u.startsWith(base)) && (base.length >= 3 || t === base || u === base)) {
+    let k = 0; while (k < t.length && k < u.length && t[k] === u[k]) k++;
+    const tt = sufTag(t.slice(k)), ut = sufTag(u.slice(k));
+    return { k: 'qoʻshimcha', w: 0.5, why: '«' + u + '» → «' + t + '»: soʻz toʻgʻri, qoʻshimchasi boshqa' + (tt ? '. Bu yerda ' + tt + ' kerak' : '') + (ut && ut !== tt ? ', siz ' + ut + ' yozdingiz' : '') + '.' };
+  }
+  if (t.length >= 4 && lev(t, u) <= (t.length >= 8 ? 2 : 1)) return { k: 'imlo', w: 0.8, why: '«' + u + '» → «' + t + '»: imlo xatosi.' };
+  return null;
+}
+let CORPUS = null, HARM_EX = null;
+function corpusHas(tok) {
+  if (!CORPUS) { CORPUS = new Set(); for (const x of BANK.concat(GENERAL)) for (const t of toks(x.en)) CORPUS.add(t); for (const w of W) for (const t of toks(w[0])) CORPUS.add(t); }
+  return CORPUS.has(tok);
+}
+const lastV = x => { const m = x.match(/[aeıioöuü](?=[^aeıioöuü]*$)/); return m ? m[0] : ''; };
+function stemOf(tok) {
+  const i = lemma(tok); if (i < 0) return null;
+  let w = trLow(W[i][0]); if (w.includes(' ')) return null;
+  w = w.replace(/(mak|mek)$/, '');
+  const mut = w.slice(0, -1) + ({ k: 'ğ', p: 'b', t: 'd', ç: 'c' }[w.slice(-1)] || w.slice(-1));
+  const st = tok.startsWith(w) ? w : tok.startsWith(mut) ? mut : null;
+  return st && st.length >= 2 && tok.length > st.length ? { st, suf: tok.slice(st.length) } : null;
+}
+function harmRaw(tok) {
+  const x = stemOf(tok); if (!x || /^(ki|ken|yken|leyin|daş|deş|ce|ca|çe|ça|yor)/.test(x.suf)) return null;
+  const v = lastV(x.st), m = x.suf.replace(/(y?ken|ki|leyin)$/, '').match(/[aeıioöuü]/); if (!v || !m || /[oö]/.test(m[0])) return null;
+  const sv = m[0], back = /[aıou]/.test(v);
+  const high = { a: 'ı', ı: 'ı', o: 'u', u: 'u', e: 'i', i: 'i', ö: 'ü', ü: 'ü' }[v];
+  const bad = /[aeıiuü]/.test(sv) && (/[aıu]/.test(sv) ? !back : back) || (/[ıiuü]/.test(sv) && sv !== high);
+  return bad ? x : null;
+}
+let HARM_OK = null;
+// Faqat lugʻatdagi gaplarda qoidaga mos qoʻshimcha bilan uchragan oʻzaklar tekshiriladi: notanish va istisno soʻzlar (saat, gol …) «xato» deyilmaydi.
+function harmonyHints(text) {
+  if (!HARM_EX) { HARM_EX = new Set(); HARM_OK = new Set(); for (const x of BANK.concat(GENERAL)) for (const t of toks(x.en)) { const r = harmRaw(t); if (r) HARM_EX.add(r.st); else { const y = stemOf(t); if (y) HARM_OK.add(y.st); } } }
+  const out = [];
+  for (const t of new Set(toks(text))) {
+    if (corpusHas(t)) continue;
+    const x = harmRaw(t);
+    if (x && !HARM_EX.has(x.st) && HARM_OK.has(x.st)) out.push('«' + t + '»: qoʻshimchadagi unli soʻzga mos kelmayotganga oʻxshaydi (unli uygʻunligi: kitap → kitaplar, ev → evler). Tekshirib koʻring.');
+  }
+  return out.slice(0, 2);
+}
+// Namuna bilan solishtirish: mos kelmagan soʻzlarni sababi bilan izohlaydi.
+function trAnalyze(ref, text) {
+  const T = toks(ref), U = toks(text), al = align(T, U), items = [];
+  let bonus = 0;
+  for (const p of subPairs(T, U, al.tm, al.um)) {
+    if (!p.t || !p.u) continue;
+    const d = wordDiff(p.t, p.u);
+    if (d) { items.push(Object.assign(d, { t: p.t, u: p.u })); bonus += d.w; }
+  }
+  const n = T.length, m = U.length;
+  const score = n + m ? Math.min(al.score >= 100 ? 100 : 99, Math.round(200 * (al.match + bonus) / (n + m))) : 0;
+  const expl = new Set(items.map(x => x.t)), explU = new Set(items.map(x => x.u));
+  const miss = T.filter((x, i) => !al.tm[i] && !expl.has(x)), extra = U.filter((x, i) => !al.um[i] && !explU.has(x));
+  const order = T.length === U.length && al.score < 100 && [...T].sort().join(' ') === [...U].sort().join(' ');
+  return { al, score, items, miss, extra, order, harm: al.score >= 100 ? [] : harmonyHints(U.filter(x => !explU.has(x)).join(' ')) };
+}
+function trMsgs(a) {
+  const out = [];
+  if (a.order) return ['Soʻzlar toʻgʻri, lekin tartibi xato. Turkchada feʼl odatda gap oxirida keladi.'];
+  out.push(...a.items.slice(0, 4).map(x => x.why));
+  if (a.miss.length) out.push('Tushib qolgan yoki xato yozilgan: ' + a.miss.slice(0, 6).join(', ') + '.');
+  if (a.extra.length) out.push('Ortiqcha yoki notoʻgʻri: ' + a.extra.slice(0, 6).join(', ') + '.');
+  out.push(...a.harm);
+  return out;
+}
+function offlineBox(a, title) {
+  const ms = trMsgs(a);
+  if (!ms.length) return null;
+  return h('div', { class: 'ai' }, h('div', { class: 'prompt-lbl', text: title || 'Ilova tahlili' }), h('ul', { class: 'small', style: 'margin:6px 0 0;padding-left:18px' }, ms.map(x => h('li', { text: x }))));
+}
 function checkTask(task, raw) {
   const ans = String(raw == null ? '' : raw).trim();
   const r = { score: 0, v: 'no', msgs: [], expected: null };
@@ -2662,6 +2784,15 @@ function checkTask(task, raw) {
   }
   if (task.t === 'dict' || task.t === 'uz2en' || task.t === 'en2uz') {
     const toUz = task.t === 'en2uz', exp = toUz ? task.uz : task.en, tk = toUz ? toksUz : toks;
+    if (!toUz) {
+      const a = trAnalyze(exp, ans);
+      r.score = a.score / 100; r.expected = exp;
+      r.v = a.score >= 92 ? 'ok' : a.score >= 60 ? 'part' : 'no';
+      if (a.score < 100) r.msgs.push(...trMsgs(a));
+      if (task.t === 'uz2en' && r.v === 'part') r.msgs.push('Boshqacha, lekin toʻgʻri tarjima ham boʻlishi mumkin: ilova faqat namuna bilan solishtiradi.');
+      r.msgs.push(...grammarHints(ans).slice(0, 2));
+      return r;
+    }
     const T = tk(exp), U = tk(ans), al = align(T, U);
     r.score = al.score / 100; r.expected = exp;
     r.v = al.score >= 92 ? 'ok' : al.score >= 60 ? 'part' : 'no';
@@ -2672,7 +2803,6 @@ function checkTask(task, raw) {
         if (miss.length) r.msgs.push('Tushib qolgan yoki xato yozilgan: ' + miss.slice(0, 6).join(', ') + '.');
         if (extra.length) r.msgs.push('Ortiqcha yoki notoʻgʻri: ' + extra.slice(0, 6).join(', ') + '.');
       }
-      if (!toUz && miss.some(x => /^(a|an|the)$/.test(x))) r.msgs.push('Artikl (a / an / the) ni unutmang.');
       if (task.t === 'uz2en' && r.v === 'part') r.msgs.push('Boshqacha, lekin toʻgʻri tarjima ham boʻlishi mumkin.');
     }
     if (!toUz) r.msgs.push(...grammarHints(ans).slice(0, 2));
@@ -2682,15 +2812,18 @@ function checkTask(task, raw) {
     const idxs = new Set(analyze(ans).idxs);
     const used = task.words.filter(w => { const i = IDX.get(trLow(w)); return i != null ? idxs.has(i) : new RegExp('\\b' + escapeRe(w) + '\\b', 'i').test(ans); });
     const words = ans.split(/\s+/).filter(Boolean), tokens = toks(ans);
-    const english = tokens.length > 0 && tokens.filter(x => lemma(x) >= 0 || STOP.has(x)).length / tokens.length >= 0.6;
-    const fmt = /^["']?[A-Z]/.test(ans) && /[.!?]["']?$/.test(ans);
-    const gram = grammarHints(ans);
-    r.score = clamp((task.words.length ? (used.length ? 0.5 : 0) : 0.5) + (words.length >= task.min ? 0.2 : 0) + (english ? 0.2 : 0) + (fmt ? 0.1 : 0) - 0.15 * gram.length, 0, 1);
+    const isKnown = x => lemma(x) >= 0 || STOP.has(x) || corpusHas(x) || /^\d/.test(x);
+    const unknown = [...new Set(tokens.filter(x => !isKnown(x)))];
+    const english = tokens.length > 0 && tokens.filter(isKnown).length / tokens.length >= 0.6;
+    const fmt = /^["'«]?[A-ZÇĞİÖŞÜ]/.test(ans) && /[.!?…]["'»]?$/.test(ans);
+    const gram = grammarHints(ans).concat(english ? harmonyHints(ans) : []);
+    r.score = clamp((task.words.length ? (used.length ? 0.5 : 0) : 0.5) + (words.length >= task.min ? 0.2 : 0) + (english ? 0.2 : 0) + (fmt ? 0.1 : 0) - 0.1 * gram.length, 0, 1);
     r.v = r.score >= 0.85 ? 'ok' : r.score >= 0.5 ? 'part' : 'no';
     if (task.words.length && !used.length) r.msgs.push('Berilgan soʻzlardan birortasi ishlatilmagan: ' + task.words.join(', ') + '.');
     else if (used.length) r.msgs.push('Ishlatilgan soʻz: ' + used.join(', ') + ' ✓');
     if (words.length < task.min) r.msgs.push('Gap juda qisqa: kamida ' + task.min + ' ta soʻz yozing.');
     if (!english) r.msgs.push('Gap turkcha emasga oʻxshaydi yoki notanish soʻzlar koʻp.');
+    else if (unknown.length) r.msgs.push('Bu soʻzlar lugʻatimda yoʻq, ularni tekshira olmadim (xato degani emas): ' + unknown.slice(0, 5).join(', ') + '.');
     if (!fmt) r.msgs.push('Gapni bosh harf bilan boshlang va oxiriga nuqta qoʻying.');
     r.msgs.push(...gram);
     return r;
@@ -2737,10 +2870,11 @@ async function submitHw(hw) {
   await wait(400);
   let ai = false;
   if (sampleCap) {
-    hwv.steps.push('Claude bilan chuqur tahlil…'); renderVazifa();
-    try { ai = (await aiReview(hw, answers, res)) > 0; hwv.steps[hwv.steps.length - 1] = ai ? 'Claude javoblarni chuqur tahlil qildi' : 'Claude tahlili kerak boʻlmadi'; }
-    catch (e) { hwv.steps[hwv.steps.length - 1] = 'Claude tahlili ishlamadi, oddiy tekshiruv natijasi koʻrsatiladi'; }
+    hwv.steps.push('' + AIN + ' bilan chuqur tahlil…'); renderVazifa();
+    try { ai = (await aiReview(hw, answers, res)) > 0; hwv.steps[hwv.steps.length - 1] = ai ? '' + AIN + ' javoblarni chuqur tahlil qildi' : '' + AIN + ' tahlili kerak boʻlmadi'; }
+    catch (e) { hwv.steps[hwv.steps.length - 1] = '' + AIN + ' tahlili ishlamadi, oddiy tekshiruv natijasi koʻrsatiladi'; }
   }
+  if (!ai) hwv.steps.push('Ilova oʻzi tekshirdi: soʻzlar, harflar, qoʻshimchalar va unli uygʻunligi. Erkin yozgan gapingiz maʼnosini toʻliq faqat AI tekshira oladi, ilova tekshira olmagan joyini ochiq aytadi.');
   const score = Math.round(100 * res.reduce((s, r) => s + r.score, 0) / res.length);
   hw.sub = { answers, res: res.map(r => ({ score: Math.round(r.score * 100), v: r.v, msgs: r.msgs, expected: r.expected, ai: r.ai || null })), score, day: today(), ai, tries: ((hw.sub && hw.sub.tries) || 0) + 1 };
   const rec = dayRec(); rec.a += res.length; rec.c += res.filter(r => r.v === 'ok').length;
@@ -2828,7 +2962,7 @@ function hwResults(body, hw) {
     h('div', { class: 'prompt-lbl', text: 'Natija' + (s.tries > 1 ? ' · ' + s.tries + '-urinish' : '') }),
     h('div', { class: 'score ' + pctLevel(s.score) }, h('b', { text: s.score + '%' }), h('span', { class: 'muted', text: dayName(s.day) + ' kuni topshirildi' })),
     h('div', { class: 'livescore lg' }, h('span', { class: 'ok', text: '✓ ' + n('ok') }), h('span', { class: 'p-mid', text: '½ ' + n('part') }), h('span', { class: 'no', text: '✗ ' + (n('no') + n('empty')) })),
-    s.ai ? h('span', { class: 'chip blue', text: 'Claude ham tekshirdi' }) : null,
+    s.ai ? h('span', { class: 'chip blue', text: '' + AIN + ' ham tekshirdi' }) : null,
     agentSay(s.score >= 90 ? 'Aʼlo! Deyarli hammasi toʻgʻri. Shunday davom eting.' : s.score >= 70 ? 'Yaxshi ish! Pastda xato va qisman toʻgʻri javoblarni koʻrib chiqing.' : 'Xatolar bor, bu normal holat. Har bir topshiriq ostidagi izohni oʻqing va «Qayta bajarish» ni bosing.'),
     h('div', { class: 'row' },
       h('button', { class: 'btn primary', type: 'button', text: 'Qayta bajarish', onclick: () => { hwv.redo = true; hwv.steps = []; renderVazifa(); window.scrollTo(0, 0); } }),
@@ -2845,7 +2979,7 @@ function hwResults(body, hw) {
       !showDiff && r.expected && r.v !== 'ok' ? h('div', null, h('span', { class: 'small muted', text: 'Toʻgʻri javob: ' }), h('b', { text: r.expected })) : null,
       t.t === 'dict' || t.t === 'uz2en' ? h('div', { class: 'row' }, spkBtn(t.en, 'Toʻgʻri javobni eshitish')) : null,
       r.msgs.length ? h('ul', { class: 'hwmsgs' }, r.msgs.map(m => h('li', { text: m }))) : null,
-      r.ai ? h('div', { class: 'tipbox' }, h('div', { class: 'prompt-lbl', text: 'Claude izohi' }), r.ai.uz ? h('p', { class: 'gtext', text: r.ai.uz }) : null, r.ai.corrected ? h('div', null, h('span', { class: 'small muted', text: 'Toʻgʻrilangan: ' }), h('b', { text: r.ai.corrected })) : null) : null));
+      r.ai ? h('div', { class: 'tipbox' }, h('div', { class: 'prompt-lbl', text: '' + AIN + ' izohi' }), r.ai.uz ? h('p', { class: 'gtext', text: r.ai.uz }) : null, r.ai.corrected ? h('div', null, h('span', { class: 'small muted', text: 'Toʻgʻrilangan: ' }), h('b', { text: r.ai.corrected })) : null) : null));
   });
 }
 

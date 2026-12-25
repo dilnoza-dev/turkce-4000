@@ -1,0 +1,10 @@
+manba/
+server/
+wrangler.jsonc
+README.md
+.git
+.gitignore
+.assetsignore
+test.html
+.venv/
+.nojekyll
