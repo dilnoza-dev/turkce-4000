@@ -85,6 +85,7 @@ ${body}
 const sw = `// Avtomatik yaratilgan: node manba/ilova.js. Qoʻlda tahrir qilmang.
 const CORE = 'turkce4000-core-${version}';
 const AUDIO = 'turkce4000-audio-${audioVersion}';
+const VOICE = 'turkce4000-voice-1';
 // Telefon xotirasini band qilmaslik uchun faqat oxirgi eshitilgan shuncha ovoz fayli saqlanadi (bir necha MB).
 const AUDIO_KEEP = 16;
 const CORE_FILES = ['./', 'index.html', 'words.json', 'sentences.json', 'grammatika.json', 'audio/index.json', 'manifest.webmanifest',
@@ -95,7 +96,7 @@ self.addEventListener('install', e => {
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k.startsWith('turkce4000-') && k !== CORE && k !== AUDIO).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => k.startsWith('turkce4000-') && k !== CORE && k !== AUDIO && k !== VOICE).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 async function trimAudio(c) {
@@ -117,6 +118,17 @@ self.addEventListener('fetch', e => {
       }
       const res = await fetch(req);
       if (res.ok) e.waitUntil(c.put(req, res.clone()).then(() => trimAudio(c)).catch(() => {}));
+      return res;
+    }));
+    return;
+  }
+  // Google ovozi: bir marta eshitilgani telefonda saqlanadi (oxirgi 150 tasi)
+  if (url.origin === location.origin && url.pathname === '/api/ovoz') {
+    e.respondWith(caches.open(VOICE).then(async c => {
+      const hit = await c.match(req);
+      if (hit) return hit;
+      const res = await fetch(req);
+      if (res.ok) e.waitUntil(c.put(req, res.clone()).then(async () => { const k = await c.keys(); for (const x of k.slice(0, Math.max(0, k.length - 150))) await c.delete(x); }).catch(() => {}));
       return res;
     }));
     return;

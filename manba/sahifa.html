@@ -846,6 +846,7 @@ const STOP = new Set(['ve', 'ile', 'bir', 'bu', 'şu', 'o', 'de', 'da', 'ki', 'm
 
 /* ================= capabilities ================= */
 let sampleCap = null, ttsCap = null, dictCap = null, permCap = null;
+const SRV = { voice: null, offTill: 0, bufs: new Map() }; // serverdagi tabiiy turkcha ovoz (Google)
 let AIN = 'Claude'; // claude.ai ichida — Claude, alohida ilovada — server orqali bepul AI (Gemini)
 const serverAi = {
   async json(prompt) {
@@ -862,6 +863,7 @@ function probeServer() {
   if (!/^https:$/.test(location.protocol) || /github\.io$/.test(location.hostname)) return;
   fetch('/api/ping', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(d => {
     if (d && d.ok && d.ai && !sampleCap) { sampleCap = serverAi; AIN = 'AI'; renderCaps(); refreshView(); }
+    if (d && d.ok && d.tts) { SRV.voice = d.tts; renderCaps(); }
   }).catch(() => {});
 }
 let micMode = 'none'; // 'dictation' | 'webspeech' | 'none'
@@ -954,7 +956,7 @@ function audioCtx() {
   return REC.ctx;
 }
 function unlockAudio() {
-  if (!REC.idx) return;
+  if (!REC.idx && !SRV.voice) return;
   const c = audioCtx(); if (!c) return;
   if (c.state === 'suspended') c.resume().catch(() => {});
   try { const s = c.createBufferSource(); s.buffer = c.createBuffer(1, 1, 22050); s.connect(c.destination); s.start(0); } catch (e) { /* ignore */ }
@@ -1005,6 +1007,35 @@ function stretch(x, sr, rate) {
   }
   return out.subarray(0, end);
 }
+function startPcm(c, pcm, sr, rate) {
+  stopClip();
+  const x = stretch(pcm, sr, rate || 1), s = c.createBufferSource();
+  s.buffer = c.createBuffer(1, x.length, sr); s.buffer.getChannelData(0).set(x);
+  s.connect(c.destination); s.start(0); REC.cur = s;
+}
+// Google ovozi: serverdan tayyor yozuv keladi. false = ishlamadi, boshqa ovozga oʻtiladi
+async function playServer(text, rate) {
+  const c = audioCtx(); if (!c || Date.now() < SRV.offTill) return false;
+  const tok = REC.tok;
+  try {
+    if (c.state === 'suspended') await c.resume();
+    const k = String(text).trim();
+    let p = SRV.bufs.get(k);
+    if (!p) {
+      const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 7000);
+      p = fetch('/api/ovoz?v=' + SRV.voice + '&t=' + encodeURIComponent(k), { signal: ac.signal })
+        .then(r => { if (!r.ok) { if (r.status === 503) SRV.offTill = Date.now() + 5 * 60000; throw new Error('HTTP ' + r.status); } return r.arrayBuffer(); })
+        .then(ab => new Promise((res, rej) => { const q = c.decodeAudioData(ab, res, rej); if (q && q.then) q.then(res, rej); }))
+        .finally(() => clearTimeout(tm));
+      p.catch(() => SRV.bufs.delete(k));
+      SRV.bufs.set(k, p);
+      if (SRV.bufs.size > 30) SRV.bufs.delete(SRV.bufs.keys().next().value);
+    }
+    const buf = await p;
+    if (tok === REC.tok) startPcm(c, buf.getChannelData(0), buf.sampleRate, rate);
+    return true;
+  } catch (err) { return tok !== REC.tok; }
+}
 async function playClip(e, rate) {
   const c = audioCtx(); if (!c) return false;
   const tok = ++REC.tok;
@@ -1012,14 +1043,8 @@ async function playClip(e, rate) {
     if (c.state === 'suspended') await c.resume();
     const buf = await loadBuf(e[0]);
     if (tok !== REC.tok) return true;
-    stopClip();
-    const s = c.createBufferSource();
     const from = Math.floor(e[1] * buf.sampleRate), to = Math.min(buf.length, Math.ceil((e[1] + e[2]) * buf.sampleRate));
-    const pcm = stretch(buf.getChannelData(0).subarray(from, to), buf.sampleRate, rate || 1);
-    s.buffer = c.createBuffer(1, pcm.length, buf.sampleRate); s.buffer.getChannelData(0).set(pcm);
-    s.connect(c.destination);
-    s.start(0);
-    REC.cur = s;
+    startPcm(c, buf.getChannelData(0).subarray(from, to), buf.sampleRate, rate);
     return true;
   } catch (err) { return false; }
 }
@@ -1038,7 +1063,7 @@ function loadAudioIndex() {
 
 const canSpeak = () => !!REC.idx || !!ttsCap || ('speechSynthesis' in window);
 const hasVoice = text => !!clipFor(text) || !!ttsCap || ('speechSynthesis' in window);
-// Tartib: claude.ai ichida Claude ovozi, telefonda qurilmaning turkcha ovozi, u boʻlmasa yozib olingan turkcha ovoz.
+// Tartib: claude.ai ichida Claude ovozi, alohida ilovada Google ovozi (egasi tanlagan boʻlsa), keyin qurilmaning turkcha ovozi, u boʻlmasa yozib olingan turkcha ovoz.
 function speak(text, rate) {
   if (!text) return;
   rate = Math.max(0.45, (rate || 1) * spd());
@@ -1057,6 +1082,10 @@ function speak(text, rate) {
       if (c === 'not_granted' || c === 'unavailable') { ttsCap = null; renderCaps(); }
       device();
     });
+  } else if (SRV.voice && state.settings.voice !== 'browser') {
+    if ('speechSynthesis' in window) { try { speechSynthesis.cancel(); } catch (x) { /* ignore */ } }
+    stopClip();
+    playServer(text, rate).then(ok => { if (!ok) device(); });
   } else device();
 }
 function spkBtn(text, label, rate) {
@@ -1114,7 +1143,7 @@ function renderHeader() {
 }
 function renderSettings() {
   renderCaps();
-  $('#voiceRow').hidden = !(sampleCap || ttsCap); // Claude ovozi faqat claude.ai ichida kerak
+  $('#voiceRow').hidden = !(ttsCap || SRV.voice); // Claude ovozi faqat claude.ai ichida kerak
 }
 $('#setBack').addEventListener('click', () => go(prevView && prevView !== 'sozlamalar' ? prevView : 'bosh'));
 function renderCaps() {
@@ -1124,8 +1153,9 @@ function renderCaps() {
   box.append(
     item(!!sampleCap, '' + AIN + ' tahlili: yoqilgan', '' + AIN + ' tahlili: mavjud emas'),
     item(micMode !== 'none', 'Mikrofon: bor', 'Mikrofon: mavjud emas'),
-    item(canSpeak(), ttsCap && state.settings.voice !== 'browser' ? 'Ovoz: Claude (turkcha)' : trVoice ? 'Ovoz: qurilmaning turkcha ovozi' : REC.idx && REC.idx.files.length ? 'Ovoz: yozib olingan turkcha' : 'Ovoz: qurilma ovozi', 'Ovoz: yoʻq')
+    item(canSpeak(), ttsCap && state.settings.voice !== 'browser' ? 'Ovoz: Claude (turkcha)' : SRV.voice && state.settings.voice !== 'browser' ? 'Ovoz: tabiiy turkcha (Google)' : trVoice ? 'Ovoz: qurilmaning turkcha ovozi' : REC.idx && REC.idx.files.length ? 'Ovoz: yozib olingan turkcha' : 'Ovoz: qurilma ovozi', 'Ovoz: yoʻq')
   );
+  if (SRV.voice) { $('#voiceRow').hidden = false; $('[data-voice="auto"]').textContent = 'Tabiiy ovoz'; }
   $$('[data-voice]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.voice === state.settings.voice)));
   $$('[data-spd]').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.spd === spd())));
   $$('[data-lvl]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lvl === (isBeg() ? 'beginner' : 'intermediate'))));

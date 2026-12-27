@@ -1,4 +1,5 @@
 import { INSTALL_CSS, INSTALL_JS } from './ornatish.js';
+import { ovoz, sample, prepare, setVoice, voiceOf, adminBox } from './ovoz.js';
 // Türkçe 4000 — kirish nazorati va AI proksi (QORALAMA).
 // Oqim: odam saytni ochadi → ismini yozib ruxsat soʻraydi → egasi /admin da tasdiqlaydi
 // → shu qurilma (cookie) ilovani ochadi. Havolani boshqaga bersa ham, u yana ruxsat soʻrashi kerak.
@@ -39,6 +40,7 @@ async function getDev(env, t) { return t ? env.ACCESS.get('dev:' + t, 'json') : 
 async function putDev(env, t, d) { await env.ACCESS.put('dev:' + t, JSON.stringify(d)); }
 
 export default {
+  async scheduled(ev, env, ctx) { ctx.waitUntil(prepare(env)); },
   async fetch(req, env) {
     const url = new URL(req.url);
     const p = url.pathname;
@@ -73,7 +75,8 @@ export default {
       return html('<h1>Ruxsat berilmadi</h1><p>Ilova egasi bilan bogʻlaning.</p>', 403);
     }
 
-    if (p === '/api/ping') return json({ ok: true, ai: !!env.GEMINI_KEY });
+    if (p === '/api/ping') return json({ ok: true, ai: !!env.GEMINI_KEY, tts: await voiceOf(env) });
+    if (p === '/api/ovoz') return ovoz(env, url);
     if (p === '/api/ai' && req.method === 'POST') return ai(req, env, t, dev);
 
     const res = await env.ASSETS.fetch(req); // ruxsati bor qurilma — ilova fayllari
@@ -114,6 +117,13 @@ async function admin(req, env, url) {
     return new Response(null, { status: 303, headers: { location: '/admin', 'set-cookie': setCookie('adm', await adminToken(env), 30) } });
   }
   if (!ok) return ahtml(loginForm());
+  if (url.pathname === '/admin/ovoz') return sample(env, url);
+  if (req.method === 'POST' && url.pathname === '/admin/ovoz-tanlash') {
+    const o = req.headers.get('origin'); if (o && o !== url.origin) return ahtml('<h1>Ruxsat yoʻq</h1>', 403);
+    const v = String((await req.formData()).get('v') || '');
+    await setVoice(env, v);
+    return new Response(null, { status: 303, headers: { location: '/admin?m=' + encodeURIComponent(v ? 'Ovoz tanlandi ✓' : 'Google ovozi oʻchirildi') } });
+  }
   if (req.method === 'POST' && url.pathname === '/admin/holat') {
     const o = req.headers.get('origin'); if (o && o !== url.origin) return ahtml('<h1>Ruxsat yoʻq</h1>', 403);
     const f = await req.formData();
@@ -139,7 +149,7 @@ async function admin(req, env, url) {
   rows.sort((a, b) => a.o - b.o || b.at - a.at);
   const usage = +(await env.ACCESS.get(`use:${today()}`) || 0);
   const m = url.searchParams.get('m');
-  return ahtml(`<h1>Ruxsatlar</h1>${m ? `<p class="ok">${esc(m)}</p>` : ''}<p>Bugun jami AI tekshiruvlari: <b>${usage}</b></p><table><tr><th>Kim</th><th>Holat</th><th>Bugun</th><th></th></tr>${rows.map(r => r.h).join('') || '<tr><td colspan=4>Hali soʻrov yoʻq</td></tr>'}</table>`);
+  return ahtml(`<h1>Ruxsatlar</h1>${m ? `<p class="ok">${esc(m)}</p>` : ''}<p>Bugun jami AI tekshiruvlari: <b>${usage}</b></p><table><tr><th>Kim</th><th>Holat</th><th>Bugun</th><th></th></tr>${rows.map(r => r.h).join('') || '<tr><td colspan=4>Hali soʻrov yoʻq</td></tr>'}</table>${await adminBox(env)}`);
 }
 async function adminToken(env) { // paroldan hosil qilingan, parolni oʻzgartirsangiz eski kirishlar bekor boʻladi
   const h = await crypto.subtle.digest('SHA-256', enc.encode('adm:' + (env.ADMIN_PASSWORD || '')));
