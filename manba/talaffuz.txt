@@ -36,7 +36,7 @@ büyük|/byˈjyk/
 küçük|/kyˈtʃyk/
 yeni|/jeˈni/
 eski|/esˈki/
-tamam|/ˈtamam/
+tamam|/taˈmam/
 günaydın|/gynajˈdɯn/
 sıfır|/sɯˈfɯɾ/
 bir|/biɾ/
@@ -612,7 +612,7 @@ bile|/ˈbile/
 kadar|/kaˈdaɾ/
 göre|/ˈgœɾe/
 gerek|/geˈɾek/
-lazım|/laˈzɯm/
+lazım|/ˈlazɯm/
 biraz|/biˈɾaz/
 hemen|/ˈhemen/
 yine|/ˈjine/
@@ -1000,7 +1000,7 @@ kesinlikle|/kesinˈlikle/
 galiba|/gaˈliba/
 kabul etmek|/kaˈbul etˈmek/
 sahip|/saˈhip/
-kimse|/kimˈse/
+kimse|/ˈkimse/
 takip etmek|/taˈkip etˈmek/
 dikkat|/dikˈkat/
 bence|/ˈbendʒe/
@@ -1131,7 +1131,7 @@ zemin|/zeˈmin/
 tavan|/taˈvan/
 bodrum|/bodˈɾum/
 ısıtma|/ɯsɯtˈma/
-klima|/kliˈma/
+klima|/ˈklima/
 musluk|/musˈluk/
 elektrik|/elektˈɾik/
 doğalgaz|/doalˈgaz/
@@ -1238,13 +1238,13 @@ dudak|/duˈdak/
 çene|/tʃeˈne/
 yanak|/jaˈnak/
 nefes|/neˈfes/
-lise|/liˈse/
+lise|/ˈlise/
 ilkokul|/ilkoˈkul/
 fakülte|/fakylˈte/
 bölüm|/bœˈlym/
 öğrenci yurdu|/œːɾenˈdʒi juɾˈdu/
 burs|/buɾs/
-diploma|/diploˈma/
+diploma|/dipˈloma/
 mezun olmak|/meˈzun olˈmak/
 kaydolmak|/kajdolˈmak/
 devam|/deˈvam/
@@ -1706,7 +1706,7 @@ geçmiş|/getʃˈmiʃ/
 gelecekte|/geledʒekˈte/
 eskiden|/eskiˈden/
 önceden|/œndʒeˈden/
-sonradan|/sonɾaˈdan/
+sonradan|/ˈsonɾadan/
 o sırada|/o sɯɾaˈda/
 bu arada|/bu aɾaˈda/
 zamanında|/zamanɯnˈda/
@@ -2097,7 +2097,7 @@ civarında|/dʒivaɾɯnˈda/
 itibaren|/itibaˈɾen/
 üzerinden|/yzeɾinˈden/
 aracılığıyla|/aɾadʒɯlɯˈɯjla/
-durmadan|/duɾmaˈdan/
+durmadan|/ˈduɾmadan/
 siyaset|/sijaˈset/
 iktidar|/iktiˈdaɾ/
 muhalefet|/muhaleˈfet/
@@ -2138,7 +2138,7 @@ kanıt|/kaˈnɯt/
 şikâyet etmek|/ʃikjaˈjet etˈmek/
 yasal|/jaˈsal/
 yasa dışı|/jaˈsa dɯˈʃɯ/
-piyasa|/pijaˈsa/
+piyasa|/piˈjasa/
 artış|/aɾˈtɯʃ/
 enflasyon|/enflasˈjon/
 kriz|/kɾiz/
@@ -2284,7 +2284,7 @@ Osmanlı|/osmanˈlɯ/
 padişah|/padiˈʃah/
 sultan|/sulˈtan/
 kral|/kɾal/
-kraliçe|/kɾaliˈtʃe/
+kraliçe|/kɾaˈlitʃe/
 saltanat|/saltaˈnat/
 fetih|/feˈtih/
 fethetmek|/fethetˈmek/
@@ -2541,7 +2541,7 @@ kesin|/keˈsin/
 dolayısıyla|/dolajɯˈsɯjla/
 bu sebeple|/bu sebepˈle/
 bu bakımdan|/bu bakɯmˈdan/
-öyleyse|/œjlejˈse/
+öyleyse|/ˈœjlejse/
 o hâlde|/o halˈde/
 aksi hâlde|/akˈsi halˈde/
 bununla birlikte|/buˈnunla biɾˈlikte/
@@ -2851,7 +2851,7 @@ göz göre göre|/gœz ˈgœɾe ˈgœɾe/
 el ele|/el eˈle/
 dört gözle beklemek|/dœɾt gœzˈle bekleˈmek/
 eli kulağında|/eˈli kulaɯnˈda/
-hayırdır|/hajɯɾˈdɯɾ/
+hayırdır|/haˈjɯɾdɯɾ/
 pes etmek|/pes etˈmek/
 iş işten geçmek|/iʃ iʃˈten getʃˈmek/
 taş çatlasa|/taʃ tʃatlaˈsa/
@@ -3070,7 +3070,7 @@ vade|/vaˈde/
 bakiye|/bakiˈje/
 makbuz|/makˈbuz/
 dekont|/deˈkont/
-poliçe|/poliˈtʃe/
+poliçe|/poˈlitʃe/
 teminat|/temiˈnat/
 güvence|/gyvenˈdʒe/
 hibe|/hiˈbe/
@@ -3304,7 +3304,7 @@ sirke|/siɾˈke/
 turşu|/tuɾˈʃu/
 pekmez|/pekˈmez/
 kaymak|/kajˈmak/
-krema|/kɾeˈma/
+krema|/ˈkɾema/
 lor|/loɾ/
 tereyağı|/teɾejaˈɯ/
 zeytinyağı|/zejtinjaˈɯ/
@@ -3327,7 +3327,7 @@ açma|/atʃˈma/
 helva|/helˈva/
 aşure|/aʃuˈɾe/
 köfte|/kœfˈte/
-pirzola|/piɾzoˈla/
+pirzola|/piɾˈzola/
 biftek|/bifˈtek/
 tavuk göğsü|/taˈvuk gœːˈsy/
 hamsi|/hamˈsi/
@@ -3338,7 +3338,7 @@ fasulye|/faˈsulje/
 makarna|/maˈkaɾna/
 yoğurt|/joˈuɾt/
 yiyecek|/jijeˈdʒek/
-avize|/aviˈze/
+avize|/aˈvize/
 yorgan|/joɾˈgan/
 çarşaf|/tʃaɾˈʃaf/
 nevresim|/nevɾeˈsim/
@@ -3361,7 +3361,7 @@ boru|/boˈɾu/
 gereç|/geˈɾetʃ/
 edevat|/edeˈvat/
 tornavida|/toɾnaviˈda/
-pense|/penˈse/
+pense|/ˈpense/
 testere|/testeˈɾe/
 matkap|/matˈkap/
 vida|/viˈda/
@@ -3626,7 +3626,7 @@ ayar|/aˈjaɾ/
 taktik|/takˈtik/
 mizah|/miˈzah/
 felaket|/felaˈket/
-mola|/moˈla/
+mola|/ˈmola/
 isabet|/isaˈbet/
 kazı|/kaˈzɯ/
 ikamet|/ikaˈmet/

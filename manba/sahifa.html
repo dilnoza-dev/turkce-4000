@@ -552,13 +552,13 @@ html:root{color-scheme:light;--ink:#1C1F24;--good-soft:#E3F6EA;--good-ink:#15803
   </div>
   <div class="card set-card">
     <h2>Ovoz</h2>
-    <p class="small muted"><span data-n="words">4000</span> ta soʻz va gaplar brauzer yoki Claude ovozi bilan turkcha aytiladi (telefonda turkcha ovoz oʻrnatilgan boʻlishi kerak).</p>
+    <p class="small muted"><span data-n="words">4000</span> ta soʻz va gaplar faqat turkcha ovozda aytiladi: qurilmaning turkcha ovozi bilan, u boʻlmasa yozib olingan turkcha ovoz bilan.</p>
     <div class="row" style="margin-bottom:10px"><span class="small muted" style="min-width:120px">Ovoz tezligi</span>
       <div class="seg" role="group" aria-label="Ovoz tezligi"><button type="button" data-spd="0.5" aria-pressed="false">Juda sekin</button><button type="button" data-spd="0.7" aria-pressed="true">Sekin</button><button type="button" data-spd="1" aria-pressed="false">Odatiy</button></div></div>
     <div id="voiceRow" hidden>
       <p class="small muted" style="margin-bottom:8px">Qaysi ovoz ishlatilishini shu yerda tanlang.</p>
       <div class="row"><span class="small muted" style="min-width:120px">Yangi gaplar ovozi</span>
-      <div class="seg" role="group" aria-label="Ovoz manbai"><button type="button" data-voice="auto" aria-pressed="true">Claude ovozi</button><button type="button" data-voice="browser" aria-pressed="false">Brauzer ovozi</button></div>
+      <div class="seg" role="group" aria-label="Ovoz manbai"><button type="button" data-voice="auto" aria-pressed="true">Claude ovozi</button><button type="button" data-voice="browser" aria-pressed="false">Qurilma ovozi</button></div>
     </div>
     </div>
   </div>
@@ -569,7 +569,7 @@ html:root{color-scheme:light;--ink:#1C1F24;--good-soft:#E3F6EA;--good-ink:#15803
   </div>
   <div class="card set-card">
     <h2>Mualliflik va litsenziyalar</h2>
-    <p class="small muted">Ovoz: brauzer va Claude ovozi. Talaffuz yozuvi turkcha imlo qoidalaridan avtomatik tuzilgan. Shriftlar: SIL Open Font License. Soʻzlar, tarjimalar, gaplar va grammatika shu ilova uchun yozilgan.</p>
+    <p class="small muted">Ovoz: qurilmaning turkcha ovozi va yozib olingan turkcha ovoz (Piper, «fettah», CC0). Talaffuz yozuvi turkcha imlo va urgʻu qoidalaridan tuzilgan. Shriftlar: SIL Open Font License. Soʻzlar, tarjimalar, gaplar va grammatika shu ilova uchun yozilgan.</p>
   </div>
 </section>
 
@@ -917,25 +917,33 @@ const LEARNER = () => isBeg()
 function askClaude(prompt) { return sampleCap.json(prompt, { modelTier: 'default', effort: 'low' }); }
 
 /* ---------- speech out ---------- */
-let enVoice = null;
+// Faqat turkcha ovoz tanlanadi: boshqa tildagi ovoz turkcha matnni oʻz aksenti bilan oʻqiydi.
+let trVoice = null;
+const isTrVoice = v => /^tr([-_]|$)/i.test(v.lang || '');
 function pickVoice() {
   if (!('speechSynthesis' in window)) return;
-  const vs = speechSynthesis.getVoices();
-  enVoice = vs.find(v => /^en[-_]US/i.test(v.lang) && /google|samantha|aria|jenny|natural/i.test(v.name)) || vs.find(v => /^en[-_]US/i.test(v.lang)) || vs.find(v => /^en/i.test(v.lang)) || null;
+  const vs = speechSynthesis.getVoices().filter(isTrVoice);
+  trVoice = vs.find(v => /premium|enhanced|natural|neural/i.test(v.name)) || vs.find(v => /google|yelda|emel|ahmet/i.test(v.name)) || vs[0] || null;
 }
 if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', pickVoice); }
-function browserSpeak(text, rate) {
-  if (!('speechSynthesis' in window)) { toast('Bu brauzerda ovoz chiqarish ishlamaydi.'); return; }
+const NO_TR = 'Bu qurilmada turkcha ovoz topilmadi. Telefon sozlamalarida «Matnni nutqqa aylantirish» boʻlimidan turkcha (Türkçe) ovozni oʻrnating.';
+// fail: qurilma ovozi ishlamasa chaqiriladi (yozib olingan turkcha ovozga oʻtish uchun)
+function browserSpeak(text, rate, fail) {
+  const no = () => { if (fail) fail(); else toast(NO_TR); };
+  if (!('speechSynthesis' in window)) { no(); return; }
+  if (!trVoice) pickVoice();
+  if (!trVoice && speechSynthesis.getVoices().length) { no(); return; }
   try {
-    speechSynthesis.cancel();
+    speechSynthesis.cancel(); stopClip();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'tr-TR'; u.rate = (rate || 1);
-    if (enVoice) u.voice = enVoice;
+    if (trVoice) u.voice = trVoice;
+    u.onerror = e => { if (!/interrupted|canceled/.test(e.error || '')) no(); };
     speechSynthesis.speak(u);
-  } catch (e) { toast('Ovozni chiqarib boʻlmadi.'); }
+  } catch (e) { no(); }
 }
 /* ---------- recorded audio: works in every viewer, the Claude mobile app included ---------- */
-const REC = { idx: null, map: new Map(), slow: new Map(), ctx: null, bufs: new Map(), cur: null, tok: 0 };
+const REC = { idx: null, map: new Map(), ctx: null, bufs: new Map(), cur: null, tok: 0 };
 function audioCtx() {
   if (!REC.ctx) {
     const AC = window.AudioContext || window.webkitAudioContext;
@@ -964,12 +972,39 @@ function loadBuf(fi) {
   if (REC.bufs.size > 4) REC.bufs.delete(REC.bufs.keys().next().value);
   return p;
 }
-function clipFor(text, slow) {
+function clipFor(text) {
   if (!REC.idx || !text) return null;
   const k = String(text).trim();
-  return (slow && REC.slow.get(k)) || REC.map.get(k) || null;
+  return REC.map.get(k) || REC.map.get(trLow(k)) || null;
 }
 function stopClip() { if (REC.cur) { try { REC.cur.stop(); } catch (e) { /* ignore */ } REC.cur = null; } }
+// Ovoz balandligini oʻzgartirmasdan sekinlashtirish (WSOLA): boʻlaklar eng mos joyidan ustma-ust qoʻyiladi
+function stretch(x, sr, rate) {
+  const win = Math.round(sr * 0.03) & ~1, hop = win / 2, seek = Math.round(sr * 0.008);
+  if (Math.abs(rate - 1) < 0.03 || x.length < win * 3) return x;
+  const out = new Float32Array(Math.ceil(x.length / rate) + win);
+  let prev = 0, end = 0;
+  for (let k = 0; ; k++) {
+    const at = Math.round(k * hop * rate);
+    if (at + win + seek >= x.length) break;
+    let best = at;
+    if (k) {
+      const want = prev + hop; let top = -Infinity;
+      for (let p = Math.max(0, at - seek); p <= at + seek; p += 2) {
+        let c = 0, n = 1e-6;
+        for (let q = 0; q < hop && want + q < x.length; q += 4) { c += x[want + q] * x[p + q]; n += x[p + q] * x[p + q]; }
+        c /= Math.sqrt(n);
+        if (c > top) { top = c; best = p; }
+      }
+    }
+    for (let q = 0; q < win; q++) {
+      const g = k || q >= hop ? 0.5 - 0.5 * Math.cos(2 * Math.PI * q / win) : 1;
+      out[k * hop + q] += x[best + q] * g;
+    }
+    prev = best; end = k * hop + win;
+  }
+  return out.subarray(0, end);
+}
 async function playClip(e, rate) {
   const c = audioCtx(); if (!c) return false;
   const tok = ++REC.tok;
@@ -979,9 +1014,11 @@ async function playClip(e, rate) {
     if (tok !== REC.tok) return true;
     stopClip();
     const s = c.createBufferSource();
-    s.buffer = buf; s.playbackRate.value = rate || 1;
+    const from = Math.floor(e[1] * buf.sampleRate), to = Math.min(buf.length, Math.ceil((e[1] + e[2]) * buf.sampleRate));
+    const pcm = stretch(buf.getChannelData(0).subarray(from, to), buf.sampleRate, rate || 1);
+    s.buffer = c.createBuffer(1, pcm.length, buf.sampleRate); s.buffer.getChannelData(0).set(pcm);
     s.connect(c.destination);
-    s.start(0, e[1], Math.max(0.05, Math.min(e[2], buf.duration - e[1])));
+    s.start(0);
     REC.cur = s;
     return true;
   } catch (err) { return false; }
@@ -992,8 +1029,8 @@ function loadAudioIndex() {
   return fetch('audio/index.json').then(r => r.ok ? r.json() : null).then(ix => {
     if (!ix || !Array.isArray(ix.files) || !audioCtx()) return;
     REC.idx = ix;
-    W.forEach((w, i) => { if (ix.w && ix.w[i]) REC.map.set(w[0], ix.w[i]); });
-    BANK.forEach((s, i) => { if (ix.s && ix.s[i]) REC.map.set(s.en, ix.s[i]); if (ix.ss && ix.ss[i]) REC.slow.set(s.en, ix.ss[i]); });
+    W.forEach((w, i) => { if (ix.w && ix.w[i]) { REC.map.set(w[0], ix.w[i]); if (!REC.map.has(trLow(w[0]))) REC.map.set(trLow(w[0]), ix.w[i]); } });
+    BANK.forEach((s, i) => { if (ix.s && ix.s[i]) REC.map.set(s.en, ix.s[i]); });
     for (const [t, e] of Object.entries(ix.x || {})) if (!REC.map.has(t)) REC.map.set(t, e);
     renderGuides(); renderCaps(); refreshView();
   }).catch(() => {});
@@ -1001,29 +1038,26 @@ function loadAudioIndex() {
 
 const canSpeak = () => !!REC.idx || !!ttsCap || ('speechSynthesis' in window);
 const hasVoice = text => !!clipFor(text) || !!ttsCap || ('speechSynthesis' in window);
+// Tartib: claude.ai ichida Claude ovozi, telefonda qurilmaning turkcha ovozi, u boʻlmasa yozib olingan turkcha ovoz.
 function speak(text, rate) {
   if (!text) return;
-  const slow = !!(rate && rate < 1);
-  const e = clipFor(text, slow);
-  if (e) {
-    const r = slow && !REC.slow.has(String(text).trim()) ? 0.85 : 1;
-    if ('speechSynthesis' in window) { try { speechSynthesis.cancel(); } catch (x) { /* ignore */ } }
-    playClip(e, r).then(ok => { if (!ok) speakSynth(text, rate); });
-    return;
-  }
-  speakSynth(text, rate);
-}
-function speakSynth(text, rate) {
-  if (!ttsCap && !('speechSynthesis' in window)) { toast('Bu gap uchun ovoz yozilmagan, bu qurilmada avtomatik ovoz ham yoʻq.'); return; }
   rate = Math.max(0.45, (rate || 1) * spd());
+  REC.tok++;
+  const e = clipFor(text);
+  const recorded = e ? () => playClip(e, rate).then(ok => { if (!ok) toast('Ovozni yuklab boʻlmadi. Internetni tekshiring.'); }) : null;
+  const device = () => {
+    if (recorded && !trVoice) pickVoice();
+    if (recorded && !trVoice) recorded(); else browserSpeak(text, rate, recorded);
+  };
   if (ttsCap && state.settings.voice !== 'browser') {
+    stopClip();
     ttsCap.speak(text, { language: 'tr', rate }).catch(e => {
       const c = e && e.code;
       if (c === 'stopped') return;
       if (c === 'not_granted' || c === 'unavailable') { ttsCap = null; renderCaps(); }
-      browserSpeak(text, rate);
+      device();
     });
-  } else browserSpeak(text, rate);
+  } else device();
 }
 function spkBtn(text, label, rate) {
   if (!hasVoice(text)) return null;
@@ -1090,7 +1124,7 @@ function renderCaps() {
   box.append(
     item(!!sampleCap, '' + AIN + ' tahlili: yoqilgan', '' + AIN + ' tahlili: mavjud emas'),
     item(micMode !== 'none', 'Mikrofon: bor', 'Mikrofon: mavjud emas'),
-    item(canSpeak(), REC.idx && REC.idx.files && REC.idx.files.length ? 'Ovoz: yozib olingan' : ttsCap ? 'Ovoz: Claude' : 'Ovoz: brauzer', 'Ovoz: yoʻq')
+    item(canSpeak(), ttsCap && state.settings.voice !== 'browser' ? 'Ovoz: Claude (turkcha)' : trVoice ? 'Ovoz: qurilmaning turkcha ovozi' : REC.idx && REC.idx.files.length ? 'Ovoz: yozib olingan turkcha' : 'Ovoz: qurilma ovozi', 'Ovoz: yoʻq')
   );
   $$('[data-voice]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.voice === state.settings.voice)));
   $$('[data-spd]').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.spd === spd())));
@@ -2306,7 +2340,7 @@ function tTanish(body, step) {
     ex ? h('div', { class: 'tipbox' }, h('div', { class: 'prompt-lbl', text: 'Misol' }), h('div', { class: 'row' }, hlSentence(ex.en, [w]), spkBtn(ex.en, 'Misolni eshitish')), h('div', { class: 'small muted', text: ex.uz })) : null,
     askBox('word', w, 'Ustozdan soʻrash: bu soʻz qanday ishlatiladi?'),
     h('div', { class: 'row' },
-      h('button', { class: 'btn', type: 'button', text: 'Sekin, keyin tez eshitish', onclick: () => { speak(d[0], 0.75); clearTimeout(tTimer); tTimer = setTimeout(() => speak(d[0]), 1600); } }),
+      h('button', { class: 'btn', type: 'button', text: 'Sekin, keyin tez eshitish', onclick: () => { speak(d[0], 0.75); clearTimeout(tTimer); tTimer = setTimeout(() => speak(d[0]), 2300); } }),
       st.i > 0 ? h('button', { class: 'btn ghost', type: 'button', text: '‹ Oldingi soʻz', onclick: () => { st.i--; renderUstoz(); } }) : null,
       nextBtn(last ? 'Tekshiruvga oʻtish ›' : 'Keyingi soʻz ›', last ? tNext : () => { st.i++; tch.ask = null; renderUstoz(); window.scrollTo(0, 0); }))));
   if (st.said !== st.i) { st.said = st.i; tTimer = setTimeout(() => { if (tch.st === st) speak(d[0]); }, 300); }
